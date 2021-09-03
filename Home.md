@@ -1,10 +1,10 @@
 SEBHC Wiki
 
-Purpose
+SEBHC Purpose
 
-Documentation
+Heathkit Documentation
 
-Software
+Heathkit Software
 
 External links
 
