@@ -6,7 +6,7 @@ Mission is to extend the life of the original Heathkit computers by:
 * [Reproducing and modernizing as much hardware](https://sebhc.github.io/sebhc/pcbs/pcbs.html) as possible
 
 #### Games
-[Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games)<br>
+[Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
 
 ### External links
 [Norberto Collado's Heathkit Site](http://koyado.com/Heathkit/Welcome.html)<br>
