@@ -1,8 +1,8 @@
-### Norberto Collado memory map:<br>
+### Norberto Collado I/O port memory map
 
 ![Memory Map Norberto](https://github.com/sebhc/sebhc/blob/master/wiki/memory%20map/MemoryMap2.png)
 
-### From Terry Gulczynski:
+### From Terry Gulczynski
 via SEBHC forums
 
 Prior to XCON/8, there were two ROMs used, a version of PAM/8 and the H17ROM:
@@ -34,7 +34,7 @@ Finally, when PAM/37 is added, the mix is simplified a bit.  First, PAM/37 (4K) 
 1800-1FFFH - XCON/8 upper half, which is H17ROM @ correct address (6-8K)
 
 
-### From Lee Hart:
+### From Lee Hart
 via SEBHC forums
 
 I'm not familiar enough with the H8 memory map, but it is similar enough the H89 memory map for the same software to work on both. And I *am* familiar with the H89 map. So let me describe that.
