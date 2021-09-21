@@ -22,8 +22,8 @@ Track 79- side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes<b
 Total disk image size = 80 tracks * 2 sides * 2560 bytes = 409,600 bytes
 
 ### DISK IMAGING UTILITIES
-H89LDR by Dwight Elvy<br>
-H8DUtility by Les Bird with modifications by Darrell Pelan<br>
+[H89LDR](https://github.com/sebhc/sebhc/blob/master/software/Utilities/H89LDR9.zip) by Dwight Elvy<br>
+[H8D Utility](https://github.com/sebhc/sebhc/blob/master/software/Utilities/H8DUtility.zip) by Les Bird with modifications by Darrell Pelan<br>
 
 
 # Disk Imaging Steps
