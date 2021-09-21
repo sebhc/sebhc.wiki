@@ -23,7 +23,7 @@ Total disk image size = 80 tracks * 2 sides * 2560 bytes = 409,600 bytes
 
 ### DISK IMAGING UTILITIES
 H89LDR by Dwight Elvy<br>
-H8DUtility by Les Bird with modifications by Darrel Palen<br>
+H8DUtility by Les Bird with modifications by Darrell Pelan<br>
 
 
 # Disk Imaging Steps
