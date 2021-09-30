@@ -9,7 +9,7 @@
 ### H89
 * [MTR88 ROM LISTING](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/Heath_595-2349_MTR-88_Listing.pdf) (444-??)
 * MTR89 ROM LISTING (444-74) [1](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-89-1.pdf) [2](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-89-2.pdf) [3](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-89-3.pdf)
-* MTR90 ROM LISTING (444-84) [1](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-90-1.pdf) [2](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-90-2.pdf) [3](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-90-3.pdf) [4](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-90-4.pdf)
+* [MTR90 ROM LISTING](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/MTR-90.pdf) (444-84)
 
 ### H17
 * [H17 ROM LISTING](https://github.com/sebhc/sebhc/blob/master/wiki/ROM-LISTINGS/HOS1SL_2_07_SYDD.PDF) (444-19)
