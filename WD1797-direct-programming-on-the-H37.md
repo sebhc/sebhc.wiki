@@ -1,4 +1,4 @@
-The H37/Z89-37 uses the Western Digital WD1797 disk controller chip. It is possible to directly program the chip by-passing the ROM. The advantage to doing this is so that copies of a disk can be read sector-by-sector and track-by-track and transmitted over a serial port thereby creating an image of the disk.
+The H37/Z89-37 uses the Western Digital WD1797 disk controller chip. It is possible to directly program the chip by-passing the ROM. The advantage to doing this is so that copies of a disk can be read sector-by-sector and track-by-track and transmitted over a serial port thereby creating an image of the disk. Additionally by-passing the ROM and programming the WD1797 directly allows to read and create images of other soft-sector formats such as for the PC and Z100 platform.
 
 On this Wiki page I will document the steps necessary to accomplish this task.
 
