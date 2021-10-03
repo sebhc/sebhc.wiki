@@ -4,6 +4,11 @@ On this Wiki page I will document the steps necessary to accomplish this task.
 
 [WD1797 Data Sheet](https://github.com/sebhc/sebhc/blob/master/wiki/WD1797/FD179X-02_Data_Sheet_May1980.pdf)
 
+### GOTCHA'S
+* When sending a command to FD.CMD always make sure the latch has been switched to command/data (CALL H37CMD) mode otherwise the system will sit doing nothing waiting for an INT4.
+* Make sure to set the return address before issuing a command to FD.CMD (LXI H,<adr> SHLD BLKICW) so when the command is complete and INT4 is triggered it knows where to return to.
+* Make sure the drive is selected (CALL SELDRV) before stepping or reading otherwise the system will sit and do nothing.
+
 ### CONSTANTS
 ```
 **      H37DEF - H37 DISK CONTROLLER DEFINITIONS
