@@ -17,8 +17,10 @@ Mission is to extend the life of the original Heathkit computers by:
 #### Ellis Computing
 #### Evryware
 #### Heath/Zenith
+#### HUG
 #### Magnolia Micro Systems
 #### Microsoft
+#### Mix Software
 #### Peachtree
 #### SigmaSoft
 #### Softstuff
