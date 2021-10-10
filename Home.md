@@ -11,7 +11,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [TM100-4 Product Specs](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-4_Product_Specifications_Dec79.pdf)<br>
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
-### Software Disk Images
+### Software Disk Images (Original Copies)
 #### DG Electronics
 #### Digital Research
 #### Ellis Computing
