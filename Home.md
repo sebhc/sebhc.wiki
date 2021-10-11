@@ -14,10 +14,17 @@ Mission is to extend the life of the original Heathkit computers by:
 ### Software Disk Images (Originals)
 #### DG Electronics
 #### Digital Research
+CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
+CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 #### Ellis Computing
 #### Evryware
 #### Heath/Zenith
-#### HUG
+HDOS 1.6 hard sector<br>
+HDOS 2.0 hard sector<br>
+HDOS 2.0 (HOS-5-UP) hard sector<br>
+#### HUG LIBRARY
+885-1010 Description here<br>
+885-xxxx Description here<br>
 #### Magnolia Micro Systems
 #### Microsoft
 #### Mix Software
@@ -28,6 +35,8 @@ Mission is to extend the life of the original Heathkit computers by:
 
 ### Games
 [Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
+
+### Utilities
 
 ### External links
 [Norberto Collado's Heathkit Site](http://koyado.com/Heathkit/Welcome.html)<br>
