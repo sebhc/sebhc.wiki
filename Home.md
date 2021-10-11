@@ -25,6 +25,8 @@ HDOS 2.0 (HOS-5-UP) hard sector<br>
 #### HUG LIBRARY
 885-1010 Description here<br>
 885-xxxx Description here<br>
+#### Livingston Logic Labs
+BIOS80 hard sector
 #### Magnolia Micro Systems
 #### Microsoft
 #### Mix Software
