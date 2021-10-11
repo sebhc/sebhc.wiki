@@ -30,7 +30,9 @@ BIOS80 hard sector
 #### Magnolia Micro Systems
 #### Microsoft
 #### Mix Software
+#### Newline Software
 #### Peachtree
+#### Robert Wesson
 #### SigmaSoft
 #### Softstuff
 #### SoftTech Microsystems (UCSD Pascal)
