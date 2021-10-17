@@ -4,21 +4,21 @@ Disk imaging is where a real floppy disk is transferred to a PC via a serial por
 ### H8D FORMAT
 For Heathkit computers a hard sector floppy contains 10 sectors, each sector is 256 bytes. The H8D format is described below:
 ```
-Track 0 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-Track 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-..up to track 39..<br>
-Track 39- 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
+Track 0 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+Track 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+..up to track 39..
+Track 39- 10 sectors - 256 bytes each - total track size = 2560 bytes
 Total disk image size = 40 tracks * 2560 bytes = 102,400 bytes
 ```
 Heathkit computers also supported disks with 2 sides and up to 80 tracks for a total size of 409,600 bytes. These disk images are described below:
 ```
-Track 0 - side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-Track 0 - side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-Track 1 - side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-Track 1 - side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-..up to track 79..<br>
-Track 79- side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
-Track 79- side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes<br>
+Track 0 - side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+Track 0 - side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+Track 1 - side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+Track 1 - side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+..up to track 79..
+Track 79- side 1 - 10 sectors - 256 bytes each - total track size = 2560 bytes
+Track 79- side 2 - 10 sectors - 256 bytes each - total track size = 2560 bytes
 Total disk image size = 80 tracks * 2 sides * 2560 bytes = 409,600 bytes
 ```
 ### H37 FORMAT
@@ -29,38 +29,38 @@ Soft sector formats for Heathkit computers have a variety of different parameter
 * ZDOS, Double density, One or Two sided, 40 track, 8 sectors per track, 512 bytes per sector.
 * MSDOS, Double density, One or Two sided, 40 track, 9 sectors per track, 512 bytes per sector.
 ```
-Track 0 - side 1 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes<br>
-Track 0 - side 2 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes<br>
-Track 1 - side 1 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes<br>
-Track 1 - side 2 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes<br>
-..up to track 79..<br>
-<br>
-[32 bytes appended to end of disk data]<br>
-SPT=aa SSZ=bbbb TRK=cc SID=d eee<br>
-where<br>
-[aa]  = 05,08,09,10,16<br>
-[bbbb]= 0256,0512,1024<br>
-[cc]  = 40,80<br>
-[d]   = 1,2<br>
-[eee] = FM,MFM<br>
-<br>
-Total disk image size:<br>
-2560 x 40 track x 1 side = 102,400 bytes<br>
-2560 x 40 track x 2 side = 204,800 bytes<br>
-2560 x 80 track x 1 side = 204,800 bytes<br>
-2560 x 80 track x 2 side = 409,600 bytes<br>
-4096 x 40 track x 1 side = 163,840 bytes<br>
-4096 x 40 track x 2 side = 327,680 bytes<br>
-4096 x 80 track x 1 side = 327,680 bytes<br>
-4096 x 80 track x 2 side = 655,360 bytes<br>
-4608 x 40 track x 1 side = 184,320 bytes<br>
-4608 x 40 track x 2 side = 368,640 bytes<br>
-4608 x 80 track x 1 side = 368,640 bytes<br>
-4608 x 80 track x 2 side = 737,280 bytes<br>
-5120 x 40 track x 1 side = 204,800 bytes<br>
-5120 x 40 track x 2 side = 409,600 bytes<br>
-5120 x 80 track x 1 side = 409,600 bytes<br>
-5120 x 80 track x 2 side = 819,200 bytes<br>
+Track 0 - side 1 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes
+Track 0 - side 2 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes
+Track 1 - side 1 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes
+Track 1 - side 2 - <n> sectors - <n> bytes each - total track size = 2560,4096,4608,5120 bytes
+..up to track 79..
+
+[32 bytes appended to end of disk data]
+SPT=aa SSZ=bbbb TRK=cc SID=d eee
+where
+[aa]  = 05,08,09,10,16
+[bbbb]= 0256,0512,1024
+[cc]  = 40,80
+[d]   = 1,2
+[eee] = FM,MFM
+
+Total disk image size:
+2560 x 40 track x 1 side = 102,400 bytes
+2560 x 40 track x 2 side = 204,800 bytes
+2560 x 80 track x 1 side = 204,800 bytes
+2560 x 80 track x 2 side = 409,600 bytes
+4096 x 40 track x 1 side = 163,840 bytes
+4096 x 40 track x 2 side = 327,680 bytes
+4096 x 80 track x 1 side = 327,680 bytes
+4096 x 80 track x 2 side = 655,360 bytes
+4608 x 40 track x 1 side = 184,320 bytes
+4608 x 40 track x 2 side = 368,640 bytes
+4608 x 80 track x 1 side = 368,640 bytes
+4608 x 80 track x 2 side = 737,280 bytes
+5120 x 40 track x 1 side = 204,800 bytes
+5120 x 40 track x 2 side = 409,600 bytes
+5120 x 80 track x 1 side = 409,600 bytes
+5120 x 80 track x 2 side = 819,200 bytes
 ```
 ### DISK IMAGING UTILITIES
 [H89LDR](https://github.com/sebhc/sebhc/blob/master/software/Utilities/H89LDR9.zip) by Dwight Elvy<br>
