@@ -301,3 +301,131 @@ READL2  EQU     *
         STC                     ERROR, SET CARRY FLAG
         RET
 ```
+### FORMAT TRACK USING FDC.WTT
+```
+* FORMAT TRACK USING DDTT PARAMETERS
+FMTTRK  EQU     *
+        MVI     A,1
+        STA     DDSEC           START SECTOR 1
+        LDA     CURTRK
+        STA     DDTRK
+        LDA     SIDE            0 OR 1
+        STA     DDSID
+        LXI     D,SECBUF
+* BUILD DD SECTOR BUFFER
+FMTTR1  EQU     *
+        LXI     H,DDTT
+        MOV     A,M
+        INX     H
+        MOV     C,M
+        INX     H
+        CALL    WDAT            TRACK HEADER
+FMTDD0  EQU     *
+        LXI     H,DDTTA         SECTOR DATA
+FMTDD1  EQU     *
+        MOV     A,M
+        INX     H
+        MOV     C,M
+        INX     H
+        MOV     B,A
+        ORA     C
+        JZ      FMTDD2          END OF SECTOR DATA
+        MOV     A,B
+        CALL    WDAT
+        JMP     FMTDD1
+FMTDD2  EQU     *
+        LDA     SPERT           SECTORS PER TRACK
+        INR     A
+        MOV     C,A
+        LDA     DDSEC           GET CURRENT SECTOR
+        INR     A               INCREMENT TO NEXT SECTOR
+        STA     DDSEC
+        CMP     C               REACHED LAST SECTOR?
+        JNZ     FMTDD0          NO, SO DO ANOTHER
+* WRITE THE TRACK
+WRTTRK  EQU     *
+        LDA     CONCMD          DS0+CON.MO+CON.EI+CON.MFM
+        ORI     CON.DRQ         ADD DRQ
+        OUT     DK.CON          EXECUTE COMMAND
+        MVI     A,FDC.WTT+FDF.DLF
+        MOV     L,A
+        LDA     SIDE            0 OR 1
+        RAL                     IF 1 THEN RAL=FDF.SS1
+        ORA     L               ADD SIDE SELECT TO CMD
+        LXI     H,WRTTR3        JUMP TO WRTTR3 WHEN DONE
+        SHLD    BLKICW
+        LXI     H,WRTTR2
+        LXI     D,SECBUF
+        LXI     B,0
+        OUT     FD.CMD          EXECUTE COMMAND
+WRTTR2  EQU     *
+        HLT
+        LDAX    D
+        OUT     FD.DAT
+        INX     D
+        INX     B
+        PCHL
+WRTTR3  EQU     *
+        MVI     A,150           WRITE GATE DELAY
+WRTTR4  DCR     A
+        JNZ     WRTTR4
+        LDA     CONCMD
+        OUT     DK.CON
+        XRA     A
+        LHLD    RDCNT
+        MOV     A,H
+        CMP     B
+        JNZ     WRTTRE
+        MOV     A,L
+        CMP     C
+        RZ
+* WRITE ERROR RETURN WITH CARRY SET
+WRTTRE  EQU     *
+        STC
+        RET
+* REPEAT WRITE (A) INTO (DE) FOR (C) TIMES
+WDAT    STAX    D
+        INX     D
+        DCR     C
+        JNZ     WDAT
+        RET
+```
+#### FORMAT PARAMETERS FOR DOUBLE/SINGLE DENSITY
+```
+* DOUBLE DENSITY PARAMETERS
+DDTT    DB      04EH,40         GAP
+DDTTA   DB      0,12
+        DB      0F5H,3
+        DB      0FEH,1          SECTOR HEADER
+DDTRK   DB      0,1
+DDSID   DB      0,1
+DDSEC   DB      0,1
+DDSIZ   DB      1,1
+        DB      0F7H,1          GENERATE 2 CRC BYTES
+        DB      04EH,22
+        DB      0,12
+        DB      0F5H,3
+        DB      0FBH,1          DATA HEADER
+DDDP1   DB      0AAH,128        SECTOR DATA
+DDDP2   DB      0AAH,128
+        DB      0F7H,1          GENERATE 2 CRC BYTES
+        DB      04EH,43         GAP
+        DB      0,0
+* SINGLE DENSITY PARAMETERS
+SDTT    DB      0FFH,32
+SDTTA   DB      0,6
+        DB      0FEH,1
+SDTRK   DB      0,1
+SDSID   DB      0,1
+SDSEC   DB      0,1
+SDSIZ   DB      1,1
+        DB      0F7H,1
+        DB      0FFH,11
+        DB      0,6
+        DB      0FBH,1
+SDDP1   DB      0E5H,128
+SDDP2   DB      0E5H,128
+        DB      0F7H,1
+        DB      0FFH,16
+        DB      0,0
+```
