@@ -12,7 +12,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
 ### H8DUTILITY
-[H8D Utility 3](https://sebhc.github.io)<br>
+H8DUtility 3 [Win x64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
 ### Software Disk Images (Originals)
 #### DG Electronics
 #### Digital Research
