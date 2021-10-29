@@ -12,7 +12,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
 ### H8DUTILITY
-H8DUtility 3 [Win x64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
+H8DUtility 3 [WinX64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
 ### Software Disk Images (Originals)
 #### DG Electronics
 #### Digital Research
@@ -25,8 +25,7 @@ HDOS 1.6 hard sector<br>
 HDOS 2.0 hard sector<br>
 HDOS 2.0 (HOS-5-UP) hard sector<br>
 #### HUG LIBRARY
-885-1010 Description here<br>
-885-xxxx Description here<br>
+885-1010<br>
 #### Livingston Logic Labs
 BIOS80 hard sector
 #### Magnolia Micro Systems
