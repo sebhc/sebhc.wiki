@@ -22,9 +22,7 @@ CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 #### Ellis Computing
 #### Evryware
 #### Heath/Zenith
-HDOS 1.6 hard sector<br>
-HDOS 2.0 hard sector<br>
-HDOS 2.0 (HOS-5-UP) hard sector<br>
+<a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
 #### HUG LIBRARY
 885-1010<br>
 #### Livingston Logic Labs
