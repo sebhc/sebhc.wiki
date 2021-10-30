@@ -13,7 +13,7 @@ Mission is to extend the life of the original Heathkit computers by:
 
 ### H8DUTILITY
 H8DUtility 3 [WinX64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
-### Software Disk Images (Originals)
+### Software Disk Images (Originals) - coming soon
 #### DG Electronics
 #### Digital Research
 CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
