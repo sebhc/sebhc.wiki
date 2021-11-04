@@ -30,6 +30,11 @@ CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 <a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
 #### HUG LIBRARY
 885-1010<br>
+#### JRT (Jim Russell Tyson)
+[JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
+[JRT PASCAL DISK 2](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
+[JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
+[JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
 #### Livingston Logic Labs
 BIOS80 hard sector
 #### Magnolia Micro Systems
