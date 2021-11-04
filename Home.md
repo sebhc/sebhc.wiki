@@ -12,7 +12,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
 ### H8DUTILITY
-H8DUtility 3 [WinX64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
+H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITY3PC/H8DUtility3-WinX64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITYV3macOS/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 [H37IMGR.H8D](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR (also has H8DIMGR2 on it)<br>
 ### Software Disk Images (Originals) - coming soon
