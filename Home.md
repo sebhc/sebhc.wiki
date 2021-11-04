@@ -14,6 +14,7 @@ Mission is to extend the life of the original Heathkit computers by:
 ### H8DUTILITY
 H8DUtility 3 [WinX64](https://drive.google.com/file/d/1vowALjLfLOH1x5o_tOkI3iFHSJBKvHkN/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1_T_GeS0kXWbVVBNCi9pJsvN_2614xfzA/view?usp=sharing)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
+[H37IMGR.H8D](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR (also has H8DIMGR2 on it)<br>
 ### Software Disk Images (Originals) - coming soon
 #### DG Electronics
 #### Digital Research
