@@ -21,6 +21,10 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
 CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 #### Ellis Computing
+[NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D) hard sector<br>
+[NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D) hard sector<br>
+[NAVADA FORTRAN](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D) hard sector<br>
+[NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D) hard sector
 #### Evryware
 #### Heath/Zenith
 <a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
