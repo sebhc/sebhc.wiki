@@ -15,29 +15,32 @@ Mission is to extend the life of the original Heathkit computers by:
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITY3PC/H8DUtility3-WinX64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITYV3macOS/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 [H37IMGR.H8D](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR (also has H8DIMGR2 on it)<br>
-### Software Disk Images (Originals) - coming soon
+### Software Disk Images
+#### BOOTABLES
+[CP/M 2.2.03 H17/H37 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D)<br>
+[CP/M 2.2.03 H17 BIOS80 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-BIOS80-BOOT_00CF9358.H8D)
 #### DG Electronics
 #### Digital Research
 CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
 CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 #### Ellis Computing
-[NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D) hard sector<br>
-[NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D) hard sector<br>
-[NAVADA FORTRAN](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D) hard sector<br>
-[NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D) hard sector
+[NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D) hard sector<br>
+[NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D) hard sector<br>
+[NAVADA FORTRAN](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D) hard sector<br>
+[NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D) hard sector
 #### Evryware
 #### Heath/Zenith
 <a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
 #### HUG LIBRARY
 885-1010<br>
 #### JRT (Jim Russell Tyson)
-[JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
-[JRT PASCAL DISK 2](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
-[JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
-[JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
+[JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
+[JRT PASCAL DISK 2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
+[JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
+[JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
 #### Livingston Logic Labs
-[BIOS80 V4 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/LLL/CPM-BIOS80-V4.H8D) - [DOCUMENTATION](https://sebhc.github.io/sebhc/documentation/software/cpm/BIOS-80_Disk_Modification.pdf)<br>
-[BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/LLL/CPM-BIOS80-V5.H8D)<br>
+[BIOS80 V4 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V4_0098513F.H8D) - [DOCUMENTATION](https://sebhc.github.io/sebhc/documentation/software/cpm/BIOS-80_Disk_Modification.pdf)<br>
+[BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V5_00BDA4D3.H8D)<br>
 #### Magnolia Micro Systems
 #### Microsoft
 #### Mix Software
