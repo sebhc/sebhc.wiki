@@ -36,7 +36,8 @@ CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
 [JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
 [JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
 #### Livingston Logic Labs
-BIOS80 hard sector
+[BIOS80 V4 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/LLL/CPM-BIOS80-V4.H8D)<br>
+[BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/LLL/CPM-BIOS80-V5.H8D)<br>
 #### Magnolia Micro Systems
 #### Microsoft
 #### Mix Software
