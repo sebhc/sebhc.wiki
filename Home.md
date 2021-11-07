@@ -22,8 +22,15 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 #### DG Electronics
 [DG ELECTRONICS 32K CP/M 2.2.03](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)<br>
 #### Digital Research
-CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
-CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
+[CP/M 2.2.02 DISTRIBUTION 1/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-1_008FC7F6.H8D)<br>
+[CP/M 2.2.02 DISTRIBUTION 2/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-2_00D4E08A.H8D)<br>
+[CP/M 2.2.03 DISTRIBUTION 1/3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-03-DISTRIBUTION-1_009FE350.H8D)<br>
+[CP/M 2.2.03 DISTRIBUTION 2/3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-03-DISTRIBUTION-2_00E5393B.H8D)<br>
+[CP/M 2.2.03 DISTRIBUTION 3/3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-03-DISTRIBUTION-3_00C5393E.H8D)<br>
+[CP/M 2.2.04 DISTRIBUTION 1/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-1_00982F7E.H8D)<br>
+[CP/M 2.2.04 DISTRIBUTION 2/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-2_00DB5A27.H8D)<br>
+[CP/M 2.2.04 DISTRIBUTION 3/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-3_00B33498.H8D)<br>
+[CP/M 2.2.04 DISTRIBUTION 4/4 SETUP DISK](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-4-SETUP_0091CA45.H8D)<br>
 #### Ellis Computing
 [NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D) hard sector<br>
 [NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D) hard sector<br>
