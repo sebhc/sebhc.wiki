@@ -20,6 +20,7 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [CP/M 2.2.03 H17/H37 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D)<br>
 [CP/M 2.2.03 H17 BIOS80 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-BIOS80-BOOT_00CF9358.H8D)
 #### DG Electronics
+[DG ELECTRONICS 32K CP/M 2.2.03](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)<br>
 #### Digital Research
 CP/M 2.2.03 (Distribution hard sector: 1, 2, 3)<br>
 CP/M 2.2.04 (Distribution hard sector: Setup, 1, 2, 3)<br>
