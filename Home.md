@@ -11,6 +11,9 @@ Mission is to extend the life of the original Heathkit computers by:
 [TM100-4 Product Specs](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-4_Product_Specifications_Dec79.pdf)<br>
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
+### SIEMENS
+[FD100-5 JUMPERS](https://github.com/sebhc/sebhc/blob/master/wiki/SIEMENS/Siemens-FD100-5-jumpers.png)<br>
+
 ### H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITY3PC/H8DUtility3-WinX64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITYV3macOS/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
