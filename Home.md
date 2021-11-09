@@ -1,3 +1,6 @@
+#### How to contribute
+See [this page](https://github.com/sebhc/sebhc/wiki/How-To-Contribute) to learn how to contribute to the Wiki
+
 ### [SEBHC](https://sebhc.github.io/sebhc/index.html) (Society of Eight Bit Heathkit Computerists)
 
 Mission is to extend the life of the original Heathkit computers by:
