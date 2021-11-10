@@ -48,7 +48,7 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 #### Heath/Zenith
 <a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
 #### HUG LIBRARY
-885-1010<br>
+See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder<br>
 #### JRT (Jim Russell Tyson)
 [JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
 [JRT PASCAL DISK 2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
