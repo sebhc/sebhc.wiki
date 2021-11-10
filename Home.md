@@ -93,6 +93,9 @@ BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documenta
 [BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V5_00BDA4D3.H8D) - DOCUMENTATION<br>
 ### Magnolia Micro Systems
 ### Microsoft
+##### FORTRAN-80
+[HDOS FORTRAN-80](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-80-COPYRIGHT-C-BY-MICROSOFT-1980-890-08-0_008747EE.H8D)<br>
+[HDOS FORTRAN SAMPLE PROGRAMS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-SAMPLE-PROGRAMS-890-60-0_006CF0C4.H8D)
 ### Mix Software
 ### Newline Software
 ### Peachtree
@@ -108,6 +111,10 @@ BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documenta
 ### WALT BILOFSKY
 ##### PIE FULL SCREEN EDITOR
 [PIE V1.5C HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/PIE-TM-1-5C-FULL-SCREEN-EDITOR-C-1980-WALT-BILOFSKY_00745B94.H8D)
+##### C-80 V3.0
+[C-80 DISK 1 COMPILER](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-COMPILER-DISK-1-C-1983-WALT-BILOFSKY_00910114.H8D)<br>
+[C-80 DISK 2 LIBRARY](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-LIBRARY-DISK-2-C-1983-WALT-BILOFSKY_00697911.H8D)<br>
+[C-80 MATHPAK FLOATS LONGS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-MATHPAK-FLOATS-LONGS-C-1983-WALT-BILOFSKY_007216D6.H8D)
 ### XTRASOFT
 ##### TOUCH TYPING TUTOR
 [TOUCH TYPING TUTOR](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/XTRASOFT/TOUCH-TYPING-TUTOR-COPYRIGHT-C-BY-XTRASOFT-INC_007029D1.H8D)
