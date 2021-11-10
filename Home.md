@@ -46,7 +46,14 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D) hard sector
 #### Evryware
 #### Heath/Zenith
-<a href="https://github.com/sebhc/sebhc/tree/master/diskimages5/HEATH">Heath Software Page</a><br>
+##### HDOS 1.0
+[HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
+##### HDOS 1.5
+[HDOS 1.5 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-03-00-COPYRIGHT-C-HEATH-CO-1979-890-1-3_0087AB25.H8D)
+##### HDOS 2.0
+[HDOS 2.0 DISK 1/3 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-ISSUE-50-06-00-COPYRIGHT-C-HEATH-CO-1980-890-64_008C5D3E.H8D)<br>
+[HDOS 2.0 DISK 2/3 TOOLS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-SOFTWARE-TOOLS-COPYRIGHT-C-HEATH-CO-1980-890-103_0068171A.H8D)<br>
+[HDOS 2.0 DISK 3/3 DRIVER SOURCE](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-DRIVER-SOURCE-COPYRIGHT-C-HEATH-CO-1980-890-104_0060A29A.H8D)
 #### HUG LIBRARY
 See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder<br>
 #### JRT (Jim Russell Tyson)
