@@ -68,6 +68,7 @@ See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES
 [JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
 [JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
 ### Livingston Logic Labs
+##### BIOS 80
 BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documentation/software/cpm/BIOS-80_Disk_Modification.pdf)<br>
 [BIOS80 V4 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V4_0098513F.H8D) - DOCUMENTATION<br>
 [BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V5_00BDA4D3.H8D) - DOCUMENTATION<br>
