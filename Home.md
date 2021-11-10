@@ -68,7 +68,13 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [HDOS 2.0 DISK 2/3 TOOLS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-SOFTWARE-TOOLS-COPYRIGHT-C-HEATH-CO-1980-890-103_0068171A.H8D)<br>
 [HDOS 2.0 DISK 3/3 DRIVER SOURCE](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-DRIVER-SOURCE-COPYRIGHT-C-HEATH-CO-1980-890-104_0060A29A.H8D)
 ### HUG LIBRARY
-See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder<br>
+See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder
+### JAMES GILLOGLY
+##### TEXT FORMATTER
+[TEXT FORMATTER HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JAMESGILLOGLY/TEXT-FORMATTER-C-1980-DR-JAMES-GILLOGLY_00796C4B.H8D)
+### JOE GARGIULO
+##### SPACE ODYSSEY
+[SPACE ODYSSEY V1.0 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JOEGARGIULO/SPACE-ODYSSEY-I-VER-1-0-COPYRIGHT-C-1982-BY-JOE-GARGIULO_009D0237.H8D)
 ### JRT (Jim Russell Tyson)
 ##### JRT PASCAL
 [JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
@@ -90,8 +96,13 @@ BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documenta
 [INVADERS GAME](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ROBERTWESSON/INVADERS-ACTION-VIDEO-GAME-C-1981-ROBERT-WESSON_00790F3C.H8D)
 ### SigmaSoft
 ### Softstuff
+##### 9503 COMPUTERIZED PHONE SYSTEM
+[CPS DISK 1 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-266-3-CPS-DISK-1-C-1982-HEATH-CO_008DE3DB.H8D)
+[CPS DISK 2 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-267-3-CPS-DISK-2-C-1982-HEATH-CO_007C7929.H8D)
 ### SoftTech Microsystems (UCSD Pascal)
-
+### XTRASOFT
+##### TOUCH TYPING TUTOR
+[TOUCH TYPING TUTOR](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/XTRASOFT/TOUCH-TYPING-TUTOR-COPYRIGHT-C-BY-XTRASOFT-INC_007029D1.H8D)
 ### Games
 [Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
 
