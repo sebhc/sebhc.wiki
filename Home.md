@@ -7,26 +7,27 @@ Mission is to extend the life of the original Heathkit computers by:
 * [Preserving as much documentation](https://sebhc.github.io/sebhc/documentation.html) as possible
 * [Reproducing and modernizing as much hardware](https://sebhc.github.io/sebhc/pcbs/pcbs.html) as possible
 
-### Tandon Drive Documentation
+## FLOPPY DRIVES
+##### Tandon Drive Documentation
 [TM100-1 Operating and Service Manual](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-1_TM100-2_48TPI_Operating_and_Service_Manuals_1983.pdf)<br>
 [TM100-3/4 Service Manual](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-3_3M_4_4M_Service_Manual_Jul81.pdf)<br>
 [TM100-4 Product Specs](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-4_Product_Specifications_Dec79.pdf)<br>
 [TM100 96/100 TPI Operating and Service](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100_96_100_TPI_Operating_And_Service_Manual_1979.pdf)<br>
 
-### SIEMENS
+##### SIEMENS
 [FD100-5 JUMPERS](https://github.com/sebhc/sebhc/blob/master/wiki/SIEMENS/Siemens-FD100-5-jumpers.png)<br>
 
-### H8DUTILITY
+## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITY3PC/H8DUtility3-WinX64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITYV3macOS/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 [H37IMGR.H8D](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR (also has H8DIMGR2 on it)<br>
-### Software Disk Images
-#### BOOTABLES
+## SOFTWARE
+### BOOTABLES
 [CP/M 2.2.03 H17/H37 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D)<br>
 [CP/M 2.2.03 H17 BIOS80 BOOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-BIOS80-BOOT_00CF9358.H8D)
-#### DG Electronics
+### DG Electronics
 [DG ELECTRONICS 32K CP/M 2.2.03](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)<br>
-#### Digital Research
+### Digital Research
 ##### CP/M 2.2.02
 [CP/M 2.2.02 DISTRIBUTION 1/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-1_008FC7F6.H8D)<br>
 [CP/M 2.2.02 DISTRIBUTION 2/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-2_00D4E08A.H8D)<br>
@@ -39,13 +40,17 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [CP/M 2.2.04 DISTRIBUTION 2/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-2_00DB5A27.H8D)<br>
 [CP/M 2.2.04 DISTRIBUTION 3/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-3_00B33498.H8D)<br>
 [CP/M 2.2.04 DISTRIBUTION 4/4 SETUP DISK](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-4-SETUP_0091CA45.H8D)<br>
-#### Ellis Computing
-[NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D) hard sector<br>
-[NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D) hard sector<br>
-[NAVADA FORTRAN](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D) hard sector<br>
-[NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D) hard sector
-#### Evryware
-#### Heath/Zenith
+### Ellis Computing
+##### NAVADA COBOL
+[NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D)
+##### NAVADA EDIT
+[NAVADA EDIT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-EDIT-02609_010E733E.H8D)
+##### NAVADA FORTRAN
+[NAVADA FORTRAN](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D)
+##### NAVADA PILOT
+[NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D)
+### Evryware
+### Heath/Zenith
 ##### HDOS 1.0
 [HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
 ##### HDOS 1.5
@@ -54,33 +59,34 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [HDOS 2.0 DISK 1/3 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-ISSUE-50-06-00-COPYRIGHT-C-HEATH-CO-1980-890-64_008C5D3E.H8D)<br>
 [HDOS 2.0 DISK 2/3 TOOLS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-SOFTWARE-TOOLS-COPYRIGHT-C-HEATH-CO-1980-890-103_0068171A.H8D)<br>
 [HDOS 2.0 DISK 3/3 DRIVER SOURCE](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-DRIVER-SOURCE-COPYRIGHT-C-HEATH-CO-1980-890-104_0060A29A.H8D)
-#### HUG LIBRARY
+### HUG LIBRARY
 See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder<br>
-#### JRT (Jim Russell Tyson)
+### JRT (Jim Russell Tyson)
+##### JRT PASCAL
 [JRT PASCAL DISK 1](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK1_0097831D.H8D) hard sector<br>
 [JRT PASCAL DISK 2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
 [JRT PASCAL DISK 3](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
 [JRT PASCAL DISK 1 DUP](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
-#### Livingston Logic Labs
+### Livingston Logic Labs
 BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documentation/software/cpm/BIOS-80_Disk_Modification.pdf)<br>
 [BIOS80 V4 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V4_0098513F.H8D) - DOCUMENTATION<br>
 [BIOS80 V5 DISTRIBUTION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V5_00BDA4D3.H8D) - DOCUMENTATION<br>
-#### Magnolia Micro Systems
-#### Microsoft
-#### Mix Software
-#### Newline Software
-#### Peachtree
-#### Robert Wesson
-#### SigmaSoft
-#### Softstuff
-#### SoftTech Microsystems (UCSD Pascal)
+### Magnolia Micro Systems
+### Microsoft
+### Mix Software
+### Newline Software
+### Peachtree
+### Robert Wesson
+### SigmaSoft
+### Softstuff
+### SoftTech Microsystems (UCSD Pascal)
 
 ### Games
 [Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
 
 ### Utilities
 
-### External links
+## External links
 [Norberto Collado's Heathkit Site](http://koyado.com/Heathkit/Welcome.html)<br>
 [Mark Garlanger's Heathkit Site](http://heathkit.garlanger.com/)
 
