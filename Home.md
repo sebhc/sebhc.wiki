@@ -50,6 +50,14 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ##### NAVADA PILOT
 [NAVADA PILOT](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D)
 ### Evryware
+##### INVASION
+[INVASION V1.2 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/INVASION-VER-1-2-C-OPYRIGHT-DAVE-MURRY-1981_00FF9385.H8D)
+##### MISSILE CONTROL
+[MISSILE CONTROL V1.2A](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/MISSILE-CONTROL-VER-1-2A-C-OPYRIGHT-DAVE-MURRY-1981_009B40A8.H8D)
+##### YWING I
+
+##### YWING II
+[YWING II V1.0](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/Y-WING-II-VER-1-0-C-OPYRIGHT-DAVE-BARRY-MURRY-1982_00B7ADE4.H8D)
 ### Heath/Zenith
 ##### HDOS 1.0
 [HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
