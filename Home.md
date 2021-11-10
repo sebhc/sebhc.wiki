@@ -28,6 +28,11 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ### DG Electronics
 [DG ELECTRONICS 32K CP/M 2.2.03](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)<br>
 ### Digital Research
+##### PASCAL MT
+[PASCAL-MT V5.5 DISK 1 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-1-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 2 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-2-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 3 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-3-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 4 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-4-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)
 ##### CP/M 2.2.02
 [CP/M 2.2.02 DISTRIBUTION 1/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-1_008FC7F6.H8D)<br>
 [CP/M 2.2.02 DISTRIBUTION 2/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-2_00D4E08A.H8D)<br>
@@ -100,6 +105,8 @@ BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documenta
 [CPS DISK 1 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-266-3-CPS-DISK-1-C-1982-HEATH-CO_008DE3DB.H8D)<br>
 [CPS DISK 2 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-267-3-CPS-DISK-2-C-1982-HEATH-CO_007C7929.H8D)
 ### SoftTech Microsystems (UCSD Pascal)
+### WALT BILOFSKY
+##### PIE FULL SCREEN EDITOR
 ### XTRASOFT
 ##### TOUCH TYPING TUTOR
 [TOUCH TYPING TUTOR](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/XTRASOFT/TOUCH-TYPING-TUTOR-COPYRIGHT-C-BY-XTRASOFT-INC_007029D1.H8D)
