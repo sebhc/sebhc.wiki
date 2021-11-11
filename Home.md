@@ -68,9 +68,9 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ##### HDOS 1.0 #50-00-00
 [HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
 ##### HDOS 1.X #50-03-00
-[HDOS 1.5 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-03-00-COPYRIGHT-C-HEATH-CO-1979-890-1-3_0087AB25.H8D)
+[HDOS 1.X SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-03-00-COPYRIGHT-C-HEATH-CO-1979-890-1-3_0087AB25.H8D)
 ##### HDOS 1.5 #50-04-00
-[HDOS 1.6 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-04-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
+[HDOS 1.5 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-04-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
 ##### HDOS 1.6 #50-05-00
 [HDOS 1.6 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-05-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
 ##### HDOS 2.0 #50-06-00
