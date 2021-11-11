@@ -65,15 +65,15 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ##### YWING II
 [YWING II V1.0 CP/M AND HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/Y-WING-II-VER-1-0-C-OPYRIGHT-DAVE-BARRY-MURRY-1982_00B7ADE4.H8D)
 ### Heath/Zenith
-##### HDOS 1.0 ISSUE #50-00
+##### HDOS 1.0 #50-00-00
 [HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
-##### HDOS 1.5 ISSUE #50-03
+##### HDOS 1.X #50-03-00
 [HDOS 1.5 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-03-00-COPYRIGHT-C-HEATH-CO-1979-890-1-3_0087AB25.H8D)
-##### HDOS 1.6 ISSUE #50-04
+##### HDOS 1.5 #50-04-00
 [HDOS 1.6 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-04-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
-##### HDOS 1.6 ISSUE #50-05
+##### HDOS 1.6 #50-05-00
 [HDOS 1.6 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-05-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
-##### HDOS 2.0 ISSUE #50-06
+##### HDOS 2.0 #50-06-00
 [HDOS 2.0 DISK 1/3 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-ISSUE-50-06-00-COPYRIGHT-C-HEATH-CO-1980-890-64_008C5D3E.H8D)<br>
 [HDOS 2.0 DISK 2/3 TOOLS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-SOFTWARE-TOOLS-COPYRIGHT-C-HEATH-CO-1980-890-103_0068171A.H8D)<br>
 [HDOS 2.0 DISK 3/3 DRIVER SOURCE](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-DRIVER-SOURCE-COPYRIGHT-C-HEATH-CO-1980-890-104_0060A29A.H8D)
