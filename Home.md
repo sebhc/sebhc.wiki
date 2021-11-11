@@ -28,11 +28,6 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ### DG Electronics
 [DG ELECTRONICS 32K CP/M 2.2.03](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)<br>
 ### Digital Research
-##### PASCAL MT
-[PASCAL-MT V5.5 DISK 1 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-1-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
-[PASCAL-MT V5.5 DISK 2 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-2-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
-[PASCAL-MT V5.5 DISK 3 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-3-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
-[PASCAL-MT V5.5 DISK 4 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-4-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)
 ##### CP/M 2.2.02
 [CP/M 2.2.02 DISTRIBUTION 1/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-1_008FC7F6.H8D)<br>
 [CP/M 2.2.02 DISTRIBUTION 2/2](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-2_00D4E08A.H8D)<br>
@@ -45,6 +40,11 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [CP/M 2.2.04 DISTRIBUTION 2/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-2_00DB5A27.H8D)<br>
 [CP/M 2.2.04 DISTRIBUTION 3/4](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-3_00B33498.H8D)<br>
 [CP/M 2.2.04 DISTRIBUTION 4/4 SETUP DISK](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-04-DISTRIBUTION-4-SETUP_0091CA45.H8D)<br>
+##### PASCAL MT
+[PASCAL-MT V5.5 DISK 1 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-1-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 2 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-2-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 3 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-3-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
+[PASCAL-MT V5.5 DISK 4 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-4-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)
 ### Ellis Computing
 ##### NAVADA COBOL
 [NAVADA COBOL](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D)
@@ -67,7 +67,7 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 ### Heath/Zenith
 ##### HDOS 1.0 #50-00-00
 [HDOS 1.0 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
-##### HDOS 1.X #50-03-00
+##### HDOS 1.4 #50-03-00
 [HDOS 1.X SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-03-00-COPYRIGHT-C-HEATH-CO-1979-890-1-3_0087AB25.H8D)
 ##### HDOS 1.5 #50-04-00
 [HDOS 1.5 SYSTEM](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-5-ISSUE-50-04-00-COPYRIGHT-C-HEATH-CO-1979-890-1-4_0089AAED.H8D)
