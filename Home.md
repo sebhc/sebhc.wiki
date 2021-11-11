@@ -79,6 +79,8 @@ H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtilit
 [HDOS 2.0 DISK 3/3 DRIVER SOURCE](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-2-0-DRIVER-SOURCE-COPYRIGHT-C-HEATH-CO-1980-890-104_0060A29A.H8D)
 ### HUG LIBRARY
 See the [HUG LIBRARY](https://github.com/sebhc/sebhc/tree/master/wiki/DISKIMAGES/HUG) folder
+### HUGHES HOYLE III
+[A GALACTIC EXPERIENCE HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HUGHSHOYLEIII/A-GALACTIC-EXPERIENCE-C-COPYRIGHT-HUGHES-HOYLE-III-1981_00A5C76D.H8D)
 ### JAMES GILLOGLY
 ##### TEXT FORMATTER
 [TEXT FORMATTER HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JAMESGILLOGLY/TEXT-FORMATTER-C-1980-DR-JAMES-GILLOGLY_00796C4B.H8D)
