@@ -18,14 +18,14 @@ Mission is to extend the life of the original Heathkit computers by:
 [FD100-5 JUMPERS](https://github.com/sebhc/sebhc/blob/master/wiki/SIEMENS/Siemens-FD100-5-jumpers.png)<br>
 
 ## H8DUTILITY
-H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITY3PC/H8DUtility3-WinX64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/H8DUTILITYV3macOS/H8DUtility3macOS.zip)<br>
+H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
-[H37IMGR.H8D](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR (also has H8DIMGR2 on it)<br>
+[H37IMGR and H8DIMGR3](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_009DDB5F.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR or H8DIMGR3<br>
 ## SOFTWARE
 ### BOOTABLES
 CP/M 2.2.03 H17/H37 BOOT DISK [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-64K-H17-H37-BOOT_00A3A2A6.H37)<br>
 CP/M 2.2.03 H17 BIOS80 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-BIOS80-BOOT_00CF9358.H8D)<br>
-HDOS 2 H37IMGR AND H8DIMGR2 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS2-H37IMGR.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/HDOS-2-H37-BOOT-H37IMGR-AND-H8DIMGR2_01324E56.H37)
+HDOS 2 H37IMGR AND H8DIMGR3 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_009DDB5F.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_0096EA5B.H37)
 ### APOGEE SOFTWARE
 ##### GRAVITRON
 GRAVITRON 1 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/APOGEE/GRAVITRON-C-1983-WILLIAM-GARTELMANN-JR-APOGEE-SOFTWARE_0075AD5C.H8D)
