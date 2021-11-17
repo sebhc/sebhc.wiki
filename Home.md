@@ -17,6 +17,9 @@ Mission is to extend the life of the original Heathkit computers by:
 ##### SIEMENS
 [FD100-5 JUMPERS](https://github.com/sebhc/sebhc/blob/master/wiki/SIEMENS/Siemens-FD100-5-jumpers.png)<br>
 
+##### HITACHI
+[HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
+
 ## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
