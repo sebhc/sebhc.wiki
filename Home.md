@@ -36,7 +36,7 @@ GRAVITRON 1 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/
 ##### TURBO PASCAL V3
 TURBO PASCAL DISK 1 CP/M [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/BORLAND/CPM-TURBOPASCAL3-1_00BCF79E.H8D)<br>
 TURBO PASCAL DISK 2 CP/M [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/BORLAND/CPM-TURBOPASCAL3-2_00E119D8.H8D)
-### DG Electronics
+### DG ELECTRONICS
 ##### CP/M 2.2.03
 DG ELECTRONICS 32K CP/M 2.2.03 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/DG100256-32K-DGELECTRONICS-CPM-V220-SER2-237-1042-1S40T_00A5228F.H8D)
 ##### DG SUPER89
@@ -45,7 +45,7 @@ SUPER89 DISK SYSTEM EMU V1.1 [H37](https://github.com/sebhc/sebhc/blob/master/wi
 SYSCMD SOURCE 1 OF 2 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/SYSCMD-PLUS-SOURCE-FILES-1-OF-2-C-1981-D-G-ELECTRONICS_006E98E8.H8D)<br>
 SYSCMD SOURCE 2 OF 2 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/SYSCMD-PLUS-SOURCE-FILES-2-OF-2-C-1981-D-G-ELECTRONICS_0060DF22.H8D)<br>
 SYSCMD SYSTEM HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DG/SYSCMD-PLUS-SYSTEM-COMMAND-PROGRAM-C-1981-D-G-ELECTRONICS_007A2A8C.H8D)
-### Digital Research
+### DIGITAL RESEARCH
 ##### CP/M 2.2.02
 CP/M 2.2.02 DISTRIBUTION 1/2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-1_008FC7F6.H8D)<br>
 CP/M 2.2.02 DISTRIBUTION 2/2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/CPM-2-2-02-DISTRIBUTION-2_00D4E08A.H8D)<br>
@@ -63,7 +63,7 @@ PASCAL-MT V5.5 DISK 1 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki
 PASCAL-MT V5.5 DISK 2 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-2-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
 PASCAL-MT V5.5 DISK 3 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-3-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)<br>
 PASCAL-MT V5.5 DISK 4 HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/DIGITALRESEARCH/PASCAL-MT-V5-5-HDOS-DISK-4-C-1982-DIGITAL-RESEARCH_009F9B2A.H8D)
-### Ellis Computing
+### ELLIS COMPUTING
 ##### NAVADA COBOL
 NAVADA COBOL [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-COBOL-06733_00C117A8.H8D)
 ##### NAVADA EDIT
@@ -72,7 +72,7 @@ NAVADA EDIT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELL
 NAVADA FORTRAN [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-FORTRAN-06994_00C0E0EB.H8D)
 ##### NAVADA PILOT
 NAVADA PILOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ELLIS/CPM-ELLIS-NEVADA-PILOT-02150_00BA8DF9.H8D)
-### Evryware
+### EVRYWARE
 ##### INVASION
 INVASION V1.2 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/INVASION-VER-1-2-C-OPYRIGHT-DAVE-MURRY-1981_00FF9385.H8D)
 ##### MISSILE CONTROL
@@ -82,7 +82,7 @@ MISSILE CONTROL V1.2A CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/ma
 YWING I V1.0A CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/Y-WING-FIGHTER-VER-1-0A-C-OPYRIGHT-DAVE-MURRY-1981_00BF54AC.H8D)
 ##### YWING II
 YWING II V1.0 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/EVRYWARE/Y-WING-II-VER-1-0-C-OPYRIGHT-DAVE-BARRY-MURRY-1982_00B7ADE4.H8D)
-### Heath/Zenith
+### HEATH/ZENITH
 ##### HDOS 1.0 #50-00-00
 HDOS 1.0 SYSTEM [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/HEATH/HDOS-1-0-ISSUE-50-00-00-COPYRIGHT-C-HEATH-CO-1978-890-1_0088A3E0.H8D)
 ##### HDOS 1.4 #50-03-00
@@ -122,18 +122,18 @@ JRT PASCAL DISK 1 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAG
 JRT PASCAL DISK 2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK2_00C728D6.H8D) hard sector<br>
 JRT PASCAL DISK 3 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK3_00DFE210.H8D) hard sector<br>
 JRT PASCAL DISK 1 WORKING COPY [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/JRT/CPM-JRT-PASCAL-DISK4_0097831D.H8D) hard sector<br>
-### Livingston Logic Labs
+### LIVINGSTON LOGIC LABS
 ##### BIOS 80
 BIOS80 V3 DISTRIBUTION - [DOCUMENTATION](https://sebhc.github.io/sebhc/documentation/software/cpm/BIOS-80_Disk_Modification.pdf)<br>
 BIOS80 V4 DISTRIBUTION [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V4_0098513F.H8D) - DOCUMENTATION<br>
 BIOS80 V5 DISTRIBUTION [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LLL/CPM-BIOS80-V5_00BDA4D3.H8D) - DOCUMENTATION<br>
-### Magnolia Micro Systems
+### MAGNOLIA MICRO SYSTEMS
 CP/M MMS SYSTEM 2.2 Z37 CORVUS [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MAGNOLIA/CPM-MMS-SYSTEM-2-2-Z17-Z37-Z47-CORVUS_082EE329.H37)
-### MicroPro
+### MICROPRO
 ##### SUPERSORT
 CP/M SUPERSORT DISK 1 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROPRO/CPM-SUPERSORT-DISK1-SN00023596-2-02_01AF5A80.H37)<br>
 CP/M SUPERSORT DISK 2 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROPRO/CPM-SUPERSORT-DISK2-SN00023596-2-02_01AC8183.H37)
-### Microsoft
+### MICROSOFT
 ##### BASIC80
 CP/M BASIC-80 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/CPM-BASIC80-SN000-00013630-0-04_010E647C.H37)
 ##### MBASIC
@@ -141,22 +141,22 @@ HDOS MBASIC [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIC
 ##### FORTRAN-80
 HDOS FORTRAN-80 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-80-COPYRIGHT-C-BY-MICROSOFT-1980-890-08-0_008747EE.H8D)<br>
 HDOS FORTRAN SAMPLE PROGRAMS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-SAMPLE-PROGRAMS-890-60-0_006CF0C4.H8D)
-### Mix Software
+### MIX SOFTWARE
 ##### MIX C COMPILER
 CP/M MIX C V2.0.1 DISK 1 DSDD [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIX/CPM-MIX-C-COMPILER-V201-DISK1-SN2406041488411-DSDD_01E6D32D.H37)<br>
 CP/M MIX C V2.0.1 DISK 2 DSDD [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIX/CPM-MIX-C-COMPILER-V201-DISK2-SN2406041488411-DSDD_03182B1E.H37)
-### Newline Software
-### Peachtree
+### NEWLINE SOFTWARE
+### PEACHTREE
 ##### GENERAL LEDGER
 CP/M GENERAL LEDGER PROGRAM DISK 2S80T [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/PEACHTREE/CPM-GENERAL-LEDGER-PROGRAM-SN193-00020702-8-05-2S80T_0685096D.H37)<br>
 CP/M GENERAL LEDGER DATA DISK 2S80T [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/PEACHTREE/CPM-GENERAL-LEDGER-DATA-SN193-00020702-8-05-2S80T_08B5DAA4.H37)
-### Robert Wesson
+### ROBERT WESSON
 ##### INVADERS
 INVADERS HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ROBERTWESSON/INVADERS-ACTION-VIDEO-GAME-C-1981-ROBERT-WESSON_00790F3C.H8D)
 ##### MUNCHKIN
 MUNCHKIN HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/ROBERTWESSON/MUNCHKIN-COPYRIGHT-C-1981-ROBERT-WESSON_0074C19C.H8D)
-### SigmaSoft
-### Softstuff
+### SIGMASOFT
+### SOFTSTUFF
 ##### 8004 SORT
 SORT HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SF-8004-SORT-COPYRIGHT-1980-ROBERT-MORGAN_00676140.H8D)
 ##### 9000 SCREEN EDITOR (PIE)
@@ -172,7 +172,7 @@ INVENTORY HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/
 ##### 9503 COMPUTERIZED PHONE SYSTEM
 CPS DISK 1 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-266-3-CPS-DISK-1-C-1982-HEATH-CO_008DE3DB.H8D)<br>
 CPS DISK 2 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-267-3-CPS-DISK-2-C-1982-HEATH-CO_007C7929.H8D)
-### SoftTech Microsystems (UCSD Pascal)
+### SOFTTECH MICROSYSTEMS (UCSD Pascal)
 ### WALT BILOFSKY
 ##### PIE FULL SCREEN EDITOR
 PIE V1.5C HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/PIE-TM-1-5C-FULL-SCREEN-EDITOR-C-1980-WALT-BILOFSKY_00745B94.H8D)
@@ -188,12 +188,12 @@ REACH MODEM FILE TRANSFER HDOS [H17](https://github.com/sebhc/sebhc/blob/master/
 ### XTRASOFT
 ##### TOUCH TYPING TUTOR
 TOUCH TYPING TUTOR HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/XTRASOFT/TOUCH-TYPING-TUTOR-COPYRIGHT-C-BY-XTRASOFT-INC_007029D1.H8D)
-### Games
+### GAMES
 [Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
 
-### Utilities
+### UTILITIES
 
-## External links
+## EXTERNAL LINKS
 [Norberto Collado's Heathkit Site](http://koyado.com/Heathkit/Welcome.html)<br>
 [Mark Garlanger's Heathkit Site](http://heathkit.garlanger.com/)
 
