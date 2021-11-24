@@ -7,6 +7,11 @@ Mission is to extend the life of the original Heathkit computers by:
 * [Preserving as much documentation](https://sebhc.github.io/sebhc/documentation.html) as possible
 * [Reproducing and modernizing as much hardware](https://sebhc.github.io/sebhc/pcbs/pcbs.html) as possible
 
+##### REMark Magazine
+[REMark Magazines Archive](http://www.vtda.org/pubs/REMark/)
+##### REMarks Newsletters
+[REMarks Newsletters by Glenn Roberts](https://sebhc.github.io/sebhc/REMarks/index.html)
+
 ## FLOPPY DRIVES
 ##### Tandon Drive Documentation
 [TM100-1 Operating and Service Manual](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-1_TM100-2_48TPI_Operating_and_Service_Manuals_1983.pdf)<br>
