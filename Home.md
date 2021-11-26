@@ -28,7 +28,7 @@ Mission is to extend the life of the original Heathkit computers by:
 ## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.01/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
-[H37IMGR and H8DIMGR3](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_009DDB5F.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR or H8DIMGR3<br>
+[H37IMGR and H8DIMGR4](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) disk image - burn this to a H17 disk and boot then run H37IMGR or H8DIMGR4<br>
 ## SOFTWARE
 ### BOOTABLES
 CP/M 2.2.03 H17/H37 BOOT DISK [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-64K-H17-H37-BOOT_00A3A2A6.H37)<br>
