@@ -25,6 +25,16 @@ Mission is to extend the life of the original Heathkit computers by:
 ##### HITACHI
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
+## H8-5 CASSETTE TAPE
+Discussions about cassette tape format and H8-5 cassette tape interface card<br>
+
+[H8 cassette tape software discussion](https://groups.google.com/g/sebhc/c/eyIw6Oe-wjA)<br>
+[GitHub - Kansas City Standard/CUTS](https://github.com/privatezero/KCS)<br>
+[YouTube - H8-5 Audio Cables](https://youtu.be/cTAgo7ydkPE?list=PLAvOjNk-JGgVx_HrlbskfzjcPz1Bgzc2s)<br>
+[YouTube - does the cassette interface work?](https://youtu.be/g080UWv_V1s?list=PLAvOjNk-JGgVx_HrlbskfzjcPz1Bgzc2s)<br>
+[885-1009 HUG tape software WAV files](https://heathkit.garlanger.com/software/library/HUG/)<br>
+[885-1009 HUG tape contents PDF](https://heathkit.garlanger.com/software/library/HUG/docs/885-1009_Manual.pdf)<br>
+
 ## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.05/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.05/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
