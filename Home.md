@@ -26,7 +26,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
 ## H8DUTILITY
-H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.05/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
+H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
 ## H8DIMGR
