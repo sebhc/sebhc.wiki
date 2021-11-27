@@ -37,7 +37,7 @@ H19 Emulator with built-in H89 emulator [Win x64](https://drive.google.com/file/
 ### BOOTABLES
 CP/M 2.2.03 H17/H37 BOOT DISK [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-H37-BOOT_009872A2.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-64K-H17-H37-BOOT_00A3A2A6.H37)<br>
 CP/M 2.2.03 H17 BIOS80 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/LESBIRD/CPM-2-2-03-H17-BIOS80-BOOT_00CF9358.H8D)<br>
-HDOS 2 H37IMGR AND H8DIMGR3 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_009DDB5F.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_0096EA5B.H37)
+HDOS 2 H37IMGR AND H8DIMGR4 BOOT [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR3_0096EA5B.H37)
 ### APOGEE SOFTWARE
 ##### GRAVITRON
 GRAVITRON 1 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/APOGEE/GRAVITRON-C-1983-WILLIAM-GARTELMANN-JR-APOGEE-SOFTWARE_0075AD5C.H8D)
