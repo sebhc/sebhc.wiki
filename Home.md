@@ -12,6 +12,13 @@ Mission is to extend the life of the original Heathkit computers by:
 ##### REMarks Newsletters
 [REMarks Newsletters by Glenn Roberts](https://sebhc.github.io/sebhc/REMarks/index.html)
 
+## FLOPPY DISKS
+##### 5.25 Soft Sector
+Coleman's Military Surplus [50 Bulk](https://colemans.com/floppy-disks-50-disks) - $25 / [100 Bulk](https://colemans.com/floppy-disk-100-disks) - $40 / [500 Bulk](https://colemans.com/5-1-4-in-floppy-disks-500-disks) - $150<br>
+FloppyDisk.com [50 Bulk - $30](https://www.floppydisk.com/5point25)<br>
+##### 3.5 Soft Sector
+FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
+
 ## FLOPPY DRIVES
 ##### Tandon Drive Documentation
 [TM100-1 Operating and Service Manual](https://github.com/sebhc/sebhc/blob/master/wiki/Tandon/TM100-1_TM100-2_48TPI_Operating_and_Service_Manuals_1983.pdf)<br>
