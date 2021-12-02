@@ -15,7 +15,7 @@ Mission is to extend the life of the original Heathkit computers by:
 ## FLOPPY DISKS
 ##### 5.25 Soft Sector
 Coleman's Military Surplus [50 Bulk](https://colemans.com/floppy-disks-50-disks) - $25 / [100 Bulk](https://colemans.com/floppy-disk-100-disks) - $40 / [500 Bulk](https://colemans.com/5-1-4-in-floppy-disks-500-disks) - $150<br>
-FloppyDisk.com [50 Bulk - $30](https://www.floppydisk.com/5point25)<br>
+FloppyDisk.com [50 Bulk](https://www.floppydisk.com/5point25) - $30<br>
 ##### 3.5 Soft Sector
 FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 
