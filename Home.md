@@ -11,6 +11,10 @@ Mission is to extend the life of the original Heathkit computers by:
 [REMark Magazines Archive](http://www.vtda.org/pubs/REMark/)
 ##### REMarks Newsletters
 [REMarks Newsletters by Glenn Roberts](https://sebhc.github.io/sebhc/REMarks/index.html)
+##### Programming
+[Stan's Programmer Aids](https://sebhc.github.io/sebhc/documentation/supplemental/Stans_Programming_Aids.pdf)<br>
+[Dazzle Star Disassembler](https://sebhc.github.io/sebhc/software/DZ/DazzleStar.zip) - [README](https://sebhc.github.io/sebhc/software/DZ/DZREADME.TXT)<br>
+[H8/H89 Memory Map](https://sebhc.github.io/sebhc/memorymap.html)<br>
 
 ## FLOPPY DISKS
 ##### 5.25 Soft Sector
