@@ -212,7 +212,8 @@ TOUCH TYPING TUTOR HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DI
 [Heathkit Game Disk Images](https://github.com/sebhc/sebhc/tree/master/software/games#readme)<br>
 
 ### UTILITIES
-
+##### ABS TO H8T CONVERTER
+ABS TO H8T CONVERTER HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/GLENNROBERTS/ABSTOH8T.H8D)
 ## EXTERNAL LINKS
 [Norberto Collado's Heathkit Site](http://koyado.com/Heathkit/Welcome.html)<br>
 [Mark Garlanger's Heathkit Site](http://heathkit.garlanger.com/)
