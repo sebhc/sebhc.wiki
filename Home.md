@@ -41,7 +41,9 @@ H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
 ## H8DIMGR
-H8DIMGR source code [8080 ASM](https://github.com/lesbird/H8DIMGR)
+H8DIMGR source code GitHub [8080 ASM](https://github.com/lesbird/H8DIMGR)<br>
+HDOS BOOT DISK WITH ASM [0HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/0HDOS-2-0-ASM-SYSTEM-1S40T_02564D09.H8D)<br>
+HDOS DATA DISK WITH SOURCE FILES 2S80T [1HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/1HDOS-2-0-ASM-DEV-FILES-2S80T_0280DC9E.H8D)<br>
 ## H19/H89 EMULATOR
 H19 Emulator with built-in H89 emulator [Win x64](https://drive.google.com/file/d/1YX8RkTjk5FoRBjb042UCOVTpVowaDEUS/view?usp=sharing) - [Linux x64](https://drive.google.com/file/d/1h3z85AhV4UQaVv7SxAS1h_maQks-7-NL/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1oOrebWZIn25zHgRi1Q3yQLkxgjKuaLif/view?usp=sharing)
 ## SOFTWARE
