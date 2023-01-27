@@ -155,6 +155,14 @@ BIOS80 V5 DISTRIBUTION [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DIS
 ### MAGNOLIA MICRO SYSTEMS
 ##### MMS CP/M 2.2
 CP/M MMS SYSTEM 2.2 Z37 CORVUS [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MAGNOLIA/CPM-MMS-SYSTEM-2-2-Z17-Z37-Z47-CORVUS_082EE329.H37)
+### MANX SOFTWARE SYSTEMS
+##### AZTEC C
+HDOS AZTEC C DISK 1 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_C_HDOS_1_OF_2.H8D)
+HDOS AZTEC C DISK 2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_C_HDOS_2_OF_2.H8D)
+HDOS AZTEC C RELEASE NOTES [DOCUMENTATION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/Aztec_C_CPM_1.06D_Release_Notes.pdf)
+HDOS AZTEC CII DISK 1 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_CII_HDOS_1_OF_2.H8D)
+HDOS AZTEC CII DISK 2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_CII_HDOS_2_OF_2.H8D)
+HDOS AZTEC CII MANUAL [DOCUMENTATION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/Aztec_C_II_Z80_User_Manual_1.05_Sep83.pdf)
 ### MICROPRO
 ##### SUPERSORT
 CP/M SUPERSORT DISK 1 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROPRO/CPM-SUPERSORT-DISK1-SN00023596-2-02_01AF5A80.H37)<br>
