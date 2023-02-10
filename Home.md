@@ -38,6 +38,9 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### HITACHI
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
+## QUICK MEMORY TESTS
+XCON8: PC=030.003 MEM=050.000 GO,GO (TWICE)<br>
+
 ## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
