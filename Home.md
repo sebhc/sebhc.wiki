@@ -172,6 +172,10 @@ HDOS AZTEC C RELEASE NOTES [DOCUMENTATION](https://github.com/sebhc/sebhc/blob/m
 HDOS AZTEC CII DISK 1 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_CII_HDOS_1_OF_2.H8D)<br>
 HDOS AZTEC CII DISK 2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/AZTEC_CII_HDOS_2_OF_2.H8D)<br>
 HDOS AZTEC CII MANUAL [DOCUMENTATION](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/AZTEC/Aztec_C_II_Z80_User_Manual_1.05_Sep83.pdf)<br>
+### MICRO DOC
+##### GRAPH-PAC-II
+CP/M GRAPH-PAC-II DISK 1 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICRODOC/CPM-GP2-1_00C19CA2.H8D)<br>
+CP/M GRAPH-PAC-II DISK 2 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICRODOC/CPM-GP2-2_00B8C979.H8D)
 ### MICROPRO
 ##### SUPERSORT
 CP/M SUPERSORT DISK 1 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROPRO/CPM-SUPERSORT-DISK1-SN00023596-2-02_01AF5A80.H37)<br>
