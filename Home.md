@@ -40,6 +40,17 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### HITACHI
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
+## DOCUMENTATION
+##### H8
+[H8 ASSEMBLY ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Assembly%20Illustration%20Booklet%20Part%20of%20595-2013.pdf)<br>
+[H8 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Assembly%20Part%20595-2013.pdf)<br>
+[H8 OPERATION ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Operation%20Illustration%20Booklet%20Part%20of%20595-2014.pdf)<br>
+[H8 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Operation%20Part%20595-2014.pdf)<br>
+[H8 SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Operation%20Schematic%20Part%20of%20595-2014.pdf)<br>
+[H8 SOFTWARE REFERENCE MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Software%20Reference%20Manual%20Part%20595-2048-01.pdf)<br>
+[WH8 OPERATION SERVICE MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Part%20595-2149-01.pdf)<br>
+[WH8 OPERATION SERVICE MANUAL SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Schematic%20Part%20595-2149-01.pdf)<br>
+
 ## UPDATED HA8-6 SCHEMATIC
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
 
