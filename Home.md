@@ -50,7 +50,11 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [H8 SOFTWARE REFERENCE MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Software%20Reference%20Manual%20Part%20595-2048-01.pdf)<br>
 [WH8 OPERATION SERVICE MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Part%20595-2149-01.pdf)<br>
 [WH8 OPERATION SERVICE MANUAL SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Schematic%20Part%20595-2149-01.pdf)<br>
-
+[HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2.pdf)<br>
+##### HUG
+[THE WATZMAN/HUG H19 ROM](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/WATZMAN_H19_ROM.pdf)<br>
+##### NORTHWEST DIGITAL SYSTEMS
+[GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS.pdf)<br>
 ## UPDATED HA8-6 SCHEMATIC
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
 
