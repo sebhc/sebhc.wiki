@@ -56,6 +56,8 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATION.pdf)<br>
 ##### HUG
 [THE WATZMAN/HUG H19 ROM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/WATZMAN_H19_ROM.pdf)<br>
+##### ATG SYSTEMS
+[Super-19 ROM Upgrade](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/ATGSystems/Super19_Rev23.pdf)<br>
 ##### DG ELECTRONICS
 [HEARTBEAT COMPUTER SYSTEM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-HEARTBEAT-MANUAL.pdf)<br>
 [MMS CP/M H8 USER'S MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-MMS-CPM-H8-USERS-MANUAL.pdf)<br>
