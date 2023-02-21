@@ -51,6 +51,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [WH8 OPERATION SERVICE MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Part%20595-2149-01.pdf)<br>
 [WH8 OPERATION SERVICE MANUAL SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Schematic%20Part%20595-2149-01.pdf)<br>
 [HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2.pdf)<br>
+[HA8-3 COLOR GRAPHICS CARD](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-3-20230221.pdf)<br>
 ##### H29 TERMINAL
 [H29 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-ASSEMBLY.pdf)<br>
 [H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATION.pdf)<br>
