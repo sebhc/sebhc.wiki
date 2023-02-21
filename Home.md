@@ -55,6 +55,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### H29 TERMINAL
 [H29 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-ASSEMBLY.pdf)<br>
 [H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATION.pdf)<br>
+[H29 USERS TECHNICAL GUIDE (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/zenith-z29-users-technical-guide.pdf)<br>
 ##### HUG
 [THE WATZMAN/HUG H19 ROM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/WATZMAN_H19_ROM.pdf)<br>
 ##### ATG SYSTEMS
