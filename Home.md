@@ -63,6 +63,8 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### DG ELECTRONICS
 [HEARTBEAT COMPUTER SYSTEM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-HEARTBEAT-MANUAL.pdf)<br>
 [MMS CP/M H8 USER'S MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-MMS-CPM-H8-USERS-MANUAL.pdf)<br>
+##### MICRO DOC
+[GRAPH-PAC II (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPH-PAC-II-Documentation.pdf)<br>
 ##### NORTHWEST DIGITAL SYSTEMS
 [GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS.pdf)<br>
 ## UPDATED HA8-6 SCHEMATIC
