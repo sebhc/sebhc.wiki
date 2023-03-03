@@ -50,7 +50,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [H8 SOFTWARE REFERENCE MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Software%20Reference%20Manual%20Part%20595-2048-01.pdf)<br>
 [WH8 OPERATION SERVICE MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Part%20595-2149-01.pdf)<br>
 [WH8 OPERATION SERVICE MANUAL SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Schematic%20Part%20595-2149-01.pdf)<br>
-[HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2.pdf)<br>
+[HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2_20230303_0001.pdf)<br>
 [HA8-3 COLOR GRAPHICS CARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-3-20230221.pdf)<br>
 ##### H29 TERMINAL
 [H29 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-ASSEMBLY.pdf)<br>
@@ -61,8 +61,8 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### ATG SYSTEMS
 [SUPER-19 ROM UPGRADE FOR H19](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/ATGSystems/Super19_Rev23.pdf)<br>
 ##### DG ELECTRONICS
-[HEARTBEAT COMPUTER SYSTEM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-HEARTBEAT-MANUAL.pdf)<br>
-[MMS CP/M H8 USER'S MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-MMS-CPM-H8-USERS-MANUAL.pdf)<br>
+[HEARTBEAT COMPUTER SYSTEM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-HEARTBEAT-MANUAL_20230303_0001.pdf)<br>
+[MMS CP/M H8 USER'S MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-MMS-CPM-USERS-MANUAL_20230303_0001.pdf)<br>
 ##### MICRO DOC
 [GRAPH-PAC II (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPH-PAC-II-Documentation.pdf)<br>
 ##### NORTHWEST DIGITAL SYSTEMS
