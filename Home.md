@@ -71,7 +71,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
 
 ## DG-80 CPU
-[DG-80 Z80 CPU USERS MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG80-Z80-CPU.pdf)<br>
+[DG-80 Z80 CPU USERS MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG80-CPU-USERS-MANUAL_20230304_0001.pdf)<br>
 [DG-80 Z80 CPU SCHEMATIC (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG80-CPU-SCHEMATIC.jpg)<br>
 [DG-80-FP8 ROM V1.4 HEX AND BIN (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/ROMS/DG80-FP8-V14.zip)<br>
 [DG-80-FP8 ROM V1.5 HEX AND BIN (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/ROMS/DG80-FP8-V15.zip)<br>
