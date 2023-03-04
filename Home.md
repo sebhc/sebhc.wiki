@@ -73,6 +73,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ## DG-80 CPU
 [DG-80 Z80 CPU USERS MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG80-CPU-USERS-MANUAL_20230304_0001.pdf)<br>
 [DG-80 Z80 CPU SCHEMATIC (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG80-CPU-SCHEMATIC.jpg)<br>
+[DG-FP8 PANEL MONITOR USERS GUIDE (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-FP8-INSTRUCTION-MANUAL_20230304_0001.pdf)<br>
 [DG-80-FP8 ROM V1.4 HEX AND BIN (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/ROMS/DG80-FP8-V14.zip)<br>
 [DG-80-FP8 ROM V1.5 HEX AND BIN (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/ROMS/DG80-FP8-V15.zip)<br>
 [DG-64D 64K RAM BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG-64D-64K-Ram-Board-Manual.pdf)<br>
