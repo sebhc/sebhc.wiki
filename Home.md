@@ -63,7 +63,7 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [HA8-3 COLOR GRAPHICS CARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-3-20230221.pdf)<br>
 ##### H29 TERMINAL
 [H29 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-ASSEMBLY.pdf)<br>
-[H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATION.pdf)<br>
+[H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATIONS-MANUAL_20230305_0001.pdf)<br>
 [H29 USERS TECHNICAL GUIDE (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/zenith-z29-users-technical-guide.pdf)<br>
 ##### HUG
 [HUG SOFTWARE VOLUME 1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HUG-SOFTWARE-VOL1_20230305_0001.pdf)<br>
