@@ -57,6 +57,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 [H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATION.pdf)<br>
 [H29 USERS TECHNICAL GUIDE (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/zenith-z29-users-technical-guide.pdf)<br>
 ##### HUG
+[HUG SOFTWARE VOLUME 1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HUG-SOFTWARE-VOL1_20230305_0001.pdf)<br>
 [THE WATZMAN/HUG H19 ROM (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/WATZMAN_H19-ROM-20230304_0001.pdf)<br>
 ##### ATG SYSTEMS
 [SUPER-19 ROM UPGRADE FOR H19](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/ATGSystems/Super19_Rev23.pdf)<br>
