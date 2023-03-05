@@ -40,6 +40,13 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### HITACHI
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
+## SEBHC JOURNAL
+##### 1986
+VOLUME [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
+ [2](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL2-SEPT-1986_20230305_0001.pdf)
+ [3](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL3-OCT-1986_20230305_0001.pdf)
+ [4](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL4-NOV-1986_20230305_0001.pdf)
+ [5](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL5-DEC-1986_20230305_0001.pdf)
 ## DOCUMENTATION
 ##### H8
 [H8 ASSEMBLY ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Assembly%20Illustration%20Booklet%20Part%20of%20595-2013.pdf)<br>
