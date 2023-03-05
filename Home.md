@@ -47,6 +47,8 @@ VOLUME 1 ISSUES [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SE
  [3](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL3-OCT-1986_20230305_0001.pdf)
  [4](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL4-NOV-1986_20230305_0001.pdf)
  [5](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL5-DEC-1986_20230305_0001.pdf)
+<br>
+VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.garlanger.com/periodicals/SEBHC/)<br>
 ## DOCUMENTATION
 ##### H8
 [H8 ASSEMBLY ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8%20Assembly%20Illustration%20Booklet%20Part%20of%20595-2013.pdf)<br>
