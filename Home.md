@@ -42,7 +42,7 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 
 ## SEBHC JOURNAL
 ##### 1986
-VOLUME [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
+VOLUME 1 ISSUES [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
  [2](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL2-SEPT-1986_20230305_0001.pdf)
  [3](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL3-OCT-1986_20230305_0001.pdf)
  [4](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL4-NOV-1986_20230305_0001.pdf)
