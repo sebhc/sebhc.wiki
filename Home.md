@@ -75,6 +75,8 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [MMS CP/M H8 USER'S MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG-MMS-CPM-USERS-MANUAL_20230303_0001.pdf)<br>
 ##### MICRO DOC
 [GRAPH-PAC II (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPH-PAC-II-Documentation.pdf)<br>
+##### MICROSOFT
+[BASIC-80](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-BASIC-80_20230306_0001.pdf)<br>
 ##### NORTHWEST DIGITAL SYSTEMS
 [GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS_20230304_0001.pdf)<br>
 ## UPDATED HA8-6 SCHEMATIC
