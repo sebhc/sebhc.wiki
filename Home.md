@@ -40,6 +40,9 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### HITACHI
 [HFD516CI 5.25 HD](https://github.com/sebhc/sebhc/blob/master/wiki/HITACHI/HITACHI-516C-SPECS.png)<br>
 
+##### MITSUBISHI
+[M2896 Z-207-41](https://github.com/sebhc/sebhc/tree/master/wiki/MITSUBISHI)<br>
+
 ## SEBHC JOURNAL
 ##### 1986
 VOLUME 1 ISSUES [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
