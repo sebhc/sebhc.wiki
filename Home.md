@@ -43,6 +43,12 @@ FloppyDisk.com [50 Bulk](https://www.floppydisk.com) - $50
 ##### MITSUBISHI
 [M2896 Z-207-41](https://github.com/sebhc/sebhc/tree/master/wiki/MITSUBISHI)<br>
 
+## PARTS
+AMI S2350P SERIAL FOR H17 - $5.00/EA [AMI S2350P](https://www.bristolelectronics.com/s2350p-ami)<br>
+WD2797 FLOPPY DISK CONTROLLER FOR H37 - $15/EA [WD2797](https://www.bristolelectronics.com/wd2797a-pl-wdc)<br>
+2114 (1Kx4) STATIC RAM FOR 8/16K STATIC RAM BOARD - $6/EA [2114](https://www.jameco.com/z/2114N-2-Major-Brands-IC-2114N-2-CMOS-SRAM-4096-Bit-1024x4-200ns_38973.html)<br>
+4164 (64kx1) DYNAMIC RAM FOR 64K RAM BOARD - $3.25/EA [4164 DRAM](https://www.jameco.com/z/4164-120-Samsung-Electronics-IC-4164-120-NMOS-DRAM-64K-Bit-64K-x-1-120ns-w-Page-Mode_2290535.html)<br>
+H8 BUSS CONNECTORS FOR PLUGGING INTO 50 PIN H8 BUSS - $1.50/EA [1x26 PIN FEMALE](https://www.peconnectors.com/female-headers-pcb-1x-row-.100/hws10749/)<br>
 ## SEBHC JOURNAL
 ##### 1986
 VOLUME 1 ISSUES [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
