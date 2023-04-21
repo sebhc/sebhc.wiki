@@ -65,7 +65,8 @@ Total disk image size:
 ### DISK IMAGING UTILITIES
 [H89LDR](https://github.com/sebhc/sebhc/blob/master/software/Utilities/H89LDR9.zip) by Dwight Elvy<br>
 [H8D Utility](https://github.com/sebhc/sebhc/blob/master/software/Utilities/H8DUtility.zip) by Les Bird with modifications by Darrell Pelan<br>
-[Disk Image Utility](https://github.com/DarrellH89/DiskImageUtility) by Darrell Pelan for converting image formats to use with GoTek Floppy Emulators<br>
+[Disk Image Utility Github](https://github.com/DarrellH89/DiskImageUtility) by Darrell Pelan for converting image formats to use with GoTek Floppy Emulators<br>
+[Disk Image Utility Zip](https://github.com/DarrellH89/DiskImageUtility/blob/master/DiskUtility/Zip%20Files/DiskImageUtility%201.2a.zip) by Darrell Pelan for converting image formats (CP/M, HDOS, MS-DOS) to use with GoTek Floppy Emulators. Includes doc, FlashFloppy config files, test images<br>
 
 # Disk Imaging Steps
 
