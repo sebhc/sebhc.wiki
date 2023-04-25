@@ -3,5 +3,21 @@ We will use this page to track any interesting NABU creations and to help port s
 ##### NABU HOME PAGE
 [NABU HOME](https://nabu.ca)
 ##### NABU TECHNICAL SPECS
+<b>Z80 CPU</b> @ 3.58MHZ<br>
+<b>4K ROM</b> @ 0000H - 0FFFH<br>
+<b>64K DRAM</b> 8 CHIPS (64K x 1)<br>
+<b>TMS9918 GRAPHICS</b> WITH 16K DRAM AT:<br>
+DATA TRANSFER @ 0xA0H<br>
+LATCH ADDRESS @ 0xA1H<br>
+<b>AY3-8910 AUDIO</b> AT:<br>
+I/O PORT A @ 0x40H (WRITE DATA)<br>
+I/O PORT B @ 0x40H (READ DATA)<br>
+INT ENABLE @ 0x41H (LATCH ADDRESS)<br>
+<b>4 EXPANSION SLOTS</b> AT:<br>
+SLOT 1 @ PORT 0xC0 - 0xCF (INT 4)<br>
+SLOT 2 @ PORT 0xD0 - 0xDF (INT 5)<br>
+SLOT 3 @ PORT 0xE0 - 0xEF (INT 6)<br>
+SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
+<br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
