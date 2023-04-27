@@ -101,7 +101,8 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [DG-64D 64K RAM BOARD SCHEMATIC (PDF)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG-64D-64K-Ram-Board-Schematic.pdf)<br>
 ## QUICK MEMORY TESTS
 XCON8: PC=030.003 MEM=050.000 GO,GO (TWICE)<br>
-NON-XCON8: [H8 FRONT PANEL MEMORY TEST (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8MEMTEST.pdf)
+NON-XCON8: [H8 FRONT PANEL MEMORY TEST (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8MEMTEST.pdf)<br>
+H8 IS UP AND RUNNING TEST - [TXT](https://github.com/sebhc/sebhc/blob/master/wiki/H8/YOURH8ISUP.txt)
 ## H8DUTILITY
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
