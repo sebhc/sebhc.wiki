@@ -25,3 +25,6 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 ##### CABLE WIRING
 5 PIN MIDI PLUG - PLUG SIDE VIEW<br>
 ![5 PIN PLUG SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/MIDI-male-plug.png)<br>
+<br>
+RS-422 TO 5 PIN WIRING DIAGRAM USING DTECH DB9 BREAKOUT<br>
+![RS-422-TO-5PIN-DIN](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RS422-TO-5PIN-COLORED.png)<br>
