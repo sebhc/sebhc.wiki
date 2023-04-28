@@ -104,6 +104,7 @@ XCON8: PC=030.003 MEM=050.000 GO,GO (TWICE)<br>
 NON-XCON8: [H8 FRONT PANEL MEMORY TEST (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/H8MEMTEST.pdf)<br>
 H8 IS UP AND RUNNING TEST - [TXT](https://github.com/sebhc/sebhc/blob/master/wiki/H8/YOURH8ISUP.txt)
 ## H8DUTILITY
+H8DUtility 2 with Darrell Pelan mods [WinX64](https://github.com/sebhc/sebhc/blob/master/software/Utilities/h8dutility%20source%202.2.zip)<br>
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
 HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
