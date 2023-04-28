@@ -23,3 +23,5 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
 ##### CABLE WIRING
+5 PIN MIDI PLUG - PLUG SIDE VIEW<br>
+![5 PIN PLUG SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/MIDI-male-plug.png)<br>
