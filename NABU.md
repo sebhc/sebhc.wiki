@@ -1,9 +1,9 @@
 ## NABU COMPUTER PAGE
 ![NABU IN BOX](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2422.jpg)<br>
 We will use this page to track any interesting NABU creations and to help port some of the NABU games to HA8-3 and vice versa.
-##### OFFICIAL NABU HOME PAGE
+#### OFFICIAL NABU HOME PAGE
 [NABU HOME](https://nabu.ca)
-##### NABU TECHNICAL SPECS
+#### NABU TECHNICAL SPECS
 <b>Z80 CPU</b> @ 3.58MHZ<br>
 <b>4K ROM</b> @ 0000H - 0FFFH<br>
 <b>64K DRAM</b> 8 CHIPS (64K x 1)<br>
@@ -22,7 +22,7 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 <br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
-##### CABLE WIRING
+#### CABLE WIRING
 5 PIN MIDI PLUG - PLUG SIDE VIEW<br>
 ![5 PIN PLUG SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/MIDI-male-plug.png)<br>
 <br>
