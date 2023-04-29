@@ -23,8 +23,10 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
 #### CABLE WIRING
+![MIDI CABLE WIRES](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2444.jpg)<br>
 5 PIN MIDI PLUG - PLUG SIDE VIEW<br>
 ![5 PIN PLUG SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/MIDI-male-plug.png)<br>
 <br>
 RS-422 TO 5 PIN WIRING DIAGRAM USING DTECH DB9 BREAKOUT<br>
 ![RS-422-TO-5PIN-DIN](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RS422-TO-5PIN-COLORED.png)<br>
+![MIDI CABLE DB9](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2447.jpg)<br>
