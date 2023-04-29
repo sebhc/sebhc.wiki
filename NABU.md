@@ -29,4 +29,5 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 <br>
 RS-422 TO 5 PIN WIRING DIAGRAM USING DTECH DB9 BREAKOUT<br>
 ![RS-422-TO-5PIN-DIN](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RS422-TO-5PIN-COLORED.png)<br>
-![MIDI CABLE DB9](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2447.jpg)<br>
+![MIDI CABLE DB9](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2447.jpg)
+![MIDI CABLE DB9 WIRED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2448.jpg)
