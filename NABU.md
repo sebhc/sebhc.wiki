@@ -26,6 +26,9 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
 #### CABLE WIRING
+DTECH RS-422 USB ADAPTER - [AMAZON](https://www.amazon.com/Serial-Converter-Adapter-Supports-Windows/dp/B076WVFXN8)<br>
+MIDI CABLE - [AMAZON](https://www.amazon.com/Mellbree-Compatible-Keyboard-Sampler-External/dp/B093SX3R9T)<br>
+<br>
 ![MIDI CABLE WIRES](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2444.jpg)<br>
 5 PIN MIDI PLUG - PLUG SIDE VIEW<br>
 ![5 PIN PLUG SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/MIDI-male-plug.png)<br>
