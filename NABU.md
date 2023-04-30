@@ -1,5 +1,8 @@
 ## NABU COMPUTER PAGE
-![NABU IN BOX](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2422.jpg)<br>
+![NABU IN BOX](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2422.jpg)
+![OPENED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2449.jpg)
+![UP AND RUNNING](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2455.jpg)<br>
+<br>
 We will use this page to track any interesting NABU creations and to help port some of the NABU games to HA8-3 and vice versa.
 #### OFFICIAL NABU HOME PAGE
 [NABU HOME](https://nabu.ca)
