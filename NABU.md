@@ -6,9 +6,15 @@
 We will use this page to track any interesting NABU creations and to help port some of the NABU games to HA8-3 and vice versa.
 #### OFFICIAL NABU HOME PAGE
 [NABU HOME](https://nabu.ca)<br>
+#### NABU HOMEBREW DEVELOPMENT
+NABU DEV requires the nightly build of Z88DK. Below is a link to the nightly from May 2, 2023<br>
+[Z88DK TOOLSET FOR NABU DEV](http://nightly.z88dk.org/z88dk-win32-20230502-28111c7c3-20898.zip)<br>
 <br>
-NABU DEV requires the nightly build of Z88DK. Below is a link to the nightly from 05/02/2023<br>
-[Z88DK TOOLSET FOR NABU DEV](http://nightly.z88dk.org/z88dk-win32-20230502-28111c7c3-20898.zip)
+To compile a C program for NABU from the command line:<br>
+```
+zcc +nabu -vn --list -m -create-app -compiler=sdcc main.c -o "C:\NABU Segments\000001.nabu"
+```
+You must create the output folder, in this example "C:\NABU Segments", as the compiler will not create it for you<br>
 #### NABU TECHNICAL SPECS
 <b>Z80 CPU</b> @ 3.58MHZ<br>
 <b>4K ROM</b> @ 0000H - 0FFFH<br>
