@@ -11,3 +11,13 @@ I didn't try it with the H37 controller,  although I am reasonably certain it wi
 ![26 pin to 34 pin rewire 1](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/26%20pin%20to%2034%20pin.jpg)
 
 ![26 pin to 34 pin rewire 2](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/USB%20floppy%20rewire.jpg)
+
+#### 26 TO 34 PIN ADAPTER
+In 2023 Les Bird has developed a 26 pin to 34 pin adapter to simplify the process of using USB floppy drives with vintage computers. You can remove the USB adapter from the flex cable and plug the flex cable into the 26 to 34 pin adapter which turns the USB floppy drive into a 3.5" standard floppy disk drive with 34 pin connector and power plug.
+
+You can grab the Gerbers [here](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/FLOPPYUSB34PIN-GERBERS.zip) and send them to [JLCPCB](https://jlcpcb.com/) to have PCBs made. Use MOUSER part #[649-SLW26R-1C7LF](https://www.mouser.com/ProductDetail/649-SLW26R-1C7LF) for the ZIF connector and MOUSER part #[571-1718264](https://www.mouser.com/ProductDetail/571-1718264) for the 4 prong power plug.
+
+![26to34-4](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/image2.jpeg)<br>
+![26to34-1](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2485.jpg) 
+![26to34-2](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2486.jpg)
+![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2487.jpg) 
