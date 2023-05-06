@@ -20,4 +20,5 @@ You can grab the Gerbers [here](https://github.com/sebhc/sebhc/blob/master/wiki/
 ![26to34-4](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/image2.jpeg)<br>
 ![26to34-1](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2485.jpg) 
 ![26to34-2](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2486.jpg)
-![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2487.jpg) 
+![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/IMG_2487.jpg)<br>
+![26 to 34 KICAD VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/USBFloppyTo34Pin/26to34pin-adapter.png)
