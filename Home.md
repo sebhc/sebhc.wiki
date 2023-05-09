@@ -264,7 +264,7 @@ MUNCHKIN HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/R
 ##### 8004 SORT
 SORT HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SF-8004-SORT-COPYRIGHT-1980-ROBERT-MORGAN_00676140.H8D)
 ##### 9000 PIE EDITOR
-SCREEN EDITOR HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SF-9000-SCREEN-EDITOR-COPYRIGHT-1980-W-BILOFSKY-T-CROSLEY_00721E01.H8D)
+SCREEN EDITOR HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SF-9000-SCREEN-EDITOR-COPYRIGHT-1980-W-BILOFSKY-T-CROSLEY_00721E01.H8D) / [DOC](https://github.com/sebhc/sebhc/blob/master/documentation/supplemental/SoftStuff_Pie16.pdf)
 ##### 9001 TEXT FORMATTER
 TEXT FORMATTER HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SF-9001-TEXT-FORMATTER-COPYRIGHT-1980-DR-JAMES-J-GILLOGLY_00764C25.H8D)
 ##### 9003 CPS
@@ -278,7 +278,7 @@ CPS DISK 1 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/D
 CPS DISK 2 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/SOFTSTUFF/SOFTSTUFF-SF-9503-890-267-3-CPS-DISK-2-C-1982-HEATH-CO_007C7929.H8D)
 ### WALT BILOFSKY
 ##### PIE EDITOR
-PIE V1.5C HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/PIE-TM-1-5C-FULL-SCREEN-EDITOR-C-1980-WALT-BILOFSKY_00745B94.H8D) [DOC](https://github.com/sebhc/sebhc/blob/master/documentation/supplemental/SoftStuff_Pie16.pdf)
+PIE V1.5C HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/PIE-TM-1-5C-FULL-SCREEN-EDITOR-C-1980-WALT-BILOFSKY_00745B94.H8D) / [DOC](https://github.com/sebhc/sebhc/blob/master/documentation/supplemental/SoftStuff_Pie16.pdf)
 ##### C-80 V3.0
 C-80 DISK 1 COMPILER [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-COMPILER-DISK-1-C-1983-WALT-BILOFSKY_00910114.H8D)<br>
 C-80 DISK 2 LIBRARY [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-LIBRARY-DISK-2-C-1983-WALT-BILOFSKY_00697911.H8D)<br>
