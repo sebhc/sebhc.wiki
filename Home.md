@@ -280,11 +280,11 @@ CPS DISK 2 CP/M AND HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/D
 ##### PIE EDITOR
 PIE V1.5C HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/PIE-TM-1-5C-FULL-SCREEN-EDITOR-C-1980-WALT-BILOFSKY_00745B94.H8D) / [DOC](https://github.com/sebhc/sebhc/blob/master/documentation/supplemental/SoftStuff_Pie16.pdf)
 ##### C-80 V3.0
-C-80 DISK 1 COMPILER [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-COMPILER-DISK-1-C-1983-WALT-BILOFSKY_00910114.H8D)<br>
+C-80 DISK 1 COMPILER [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-COMPILER-DISK-1-C-1983-WALT-BILOFSKY_00910114.H8D) / [DOC](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SOFTWARE-TOOLWORKS-C80-VERS-3_20230311_0001.pdf)<br>
 C-80 DISK 2 LIBRARY [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-LIBRARY-DISK-2-C-1983-WALT-BILOFSKY_00697911.H8D)<br>
 C-80 MATHPAK FLOATS LONGS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-0-MATHPAK-FLOATS-LONGS-C-1983-WALT-BILOFSKY_007216D6.H8D)
 ##### C-80 V3.1
-C-80 DISK 1 COMPILER [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-1-COMPILER-DISK-1-C-1984-WALT-BILOFSKY_008E3471.H8D)<br>
+C-80 DISK 1 COMPILER [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-1-COMPILER-DISK-1-C-1984-WALT-BILOFSKY_008E3471.H8D) / [DOC](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SOFTWARE-TOOLWORKS-C80-31-COMPILER-RUNTIME-LIB_20230307_0001.pdf)<br>
 C-80 DISK 2 LIBRARY [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/C-80-3-1-LIBRARY-DISK-2-C-1984-WALT-BILOFSKY_00690FB9.H8D)
 ##### REACH MODEM
 REACH MODEM FILE TRANSFER HDOS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/REACH-MODEM-FILE-TRANSFER-C-1980-WALT-BILOFSKY_00670786.H8D)
