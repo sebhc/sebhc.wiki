@@ -17,6 +17,9 @@ Mission is to extend the life of the original Heathkit computers by:
 [Stan's Programmer Aids](https://sebhc.github.io/sebhc/documentation/supplemental/Stans_Programming_Aids.pdf)<br>
 [Dazzle Star Disassembler](https://sebhc.github.io/sebhc/software/DZ/DazzleStar.zip) - [README](https://sebhc.github.io/sebhc/software/DZ/DZREADME.TXT)<br>
 [H8/H89 Memory Map](https://sebhc.github.io/sebhc/memorymap.html)<br>
+##### C80 WORKING DISKS
+C80 V3.1 HDOS SYSTEM DISK (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-SYSTEM-DISK_00A0AB20.H8D) - BOOTABLE DISK WITH C80 AND PIE<br>
+C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-DATA-DISK_0497328B.H8D) - DATA DISK WITH INCLUDE AND LIB FILES
 ##### Douglas Miller Github repos for H8 monitor
 [Z80/Z180](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon/src)<br>
 [8080A](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon-80/src)
