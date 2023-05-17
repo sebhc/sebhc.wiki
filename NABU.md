@@ -25,6 +25,9 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 <br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
+#### LOCAL SERVER ON LINUX
+From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/1099848015298183318/1108451698034360340) "A word of warning for others who may be running somewhat back-level Linux systems.  Ubuntu 18.04 shipped with a version 4.x.x mono runtime.  Although this might appear to work, the "official" NABU server does not operate properly and nothing will load.  After updating to 6.12.0.182 things are copacetic.  Seems like a runtime level check would be a good addition to the server."
+
 #### NABU HOMEBREW DEVELOPMENT
 NABU DEV requires the nightly build of Z88DK. Below is a link to the nightly from May 2, 2023<br>
 [Z88DK TOOLSET FOR NABU DEV](http://nightly.z88dk.org/z88dk-win32-20230502-28111c7c3-20898.zip)<br>
