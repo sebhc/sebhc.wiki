@@ -2,6 +2,12 @@ F18A CLONE is a TMS9918 emulator running on a Tang Nano 9K FPGA<br>
 <br>
 For details and to download Gerbers see the Github page here: [F18A-CLONE GITHUB](https://github.com/lfantoniosi/tn9k_f18a/tree/main)<br>
 Amazon link for the Tang Nano 9K ($25): [Tang Nano 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T)<br>
+Video from Luis (RenderEng) on how he did it: [YouTube](https://www.youtube.com/watch?v=O00kkVG-j8U)<br>
+All Github files zipped up: [F18A Clone Github Main](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/tn9k_f18a-main.zip)<br>
+F18A Clone file stream for Tang Nano 9K: [tn9k_f18a.fs](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/tn9k_f18A.fs)<br>
+GoWin software for programming the Tang Nano 9K: [V1.9.8.11](https://drive.google.com/file/d/1lB1vCNhVgvPf0qITUEax5nn2ccpB3HWh/view?usp=sharing)<br>
+<br>
+Some HDMI TVs will not work with the F18A-CLONE. If you don't see any display from the F18A-CLONE try a different TV or a computer monitor with HDMI input. My 32" Samsung TV would NOT work but my 24" HP monitor works great.<br>
 <br>
 ![F18A-CLONE ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE.jpg)<br>
 ![F18A-CLONE ASSEMBLED 2](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE-ASSEMBLED1.jpg)<br>
