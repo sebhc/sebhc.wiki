@@ -1,4 +1,4 @@
-F18A CLONE is an emulator running on a Tang Nano 9K FPGA<br>
+F18A CLONE is a TMS9918 emulator running on a Tang Nano 9K FPGA<br>
 <br>
 For details and to download Gerbers see the Github page here: [F18A-CLONE GITHUB](https://github.com/lfantoniosi/tn9k_f18a/tree/main)<br>
 Amazon link for the Tang Nano 9K ($25): [Tang Nano 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T)<br>
