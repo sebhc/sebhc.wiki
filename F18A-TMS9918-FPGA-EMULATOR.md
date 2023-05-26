@@ -22,3 +22,12 @@ Test screen displays on HDMI port when programmed properly<br>
 <br>
 NABU screen on HDMI port<br>
 ![F18A-CLONE NABU SCREEN](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE-NABU-SCREEN.jpg)<br>
+<br>
+F18A CLONE on a HA8-3 Color Graphics Card<br>
+![F18 ON HA-8-3](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18-ON-HA-8-3.jpg)<br>
+<br>
+F18A CLONE on a HA8-3 Color Graphics Card with my extender card<br>
+![F18 ON HA-8-3 WITH EXTENDER](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18-ON-HA-8-3-WITH-EXTENDER.jpg)<br>
+<br>
+F18A CLONE color bars on HDMI from HA8-3 Color Graphics Card<br>
+![F18 HA-8-3 COLOR BARS ON HDMI](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18-HA-8-3-COLORBARS.jpg)<br>
