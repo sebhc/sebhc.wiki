@@ -17,6 +17,9 @@ Mission is to extend the life of the original Heathkit computers by:
 [Stan's Programmer Aids](https://sebhc.github.io/sebhc/documentation/supplemental/Stans_Programming_Aids.pdf)<br>
 [Dazzle Star Disassembler](https://sebhc.github.io/sebhc/software/DZ/DazzleStar.zip) - [README](https://sebhc.github.io/sebhc/software/DZ/DZREADME.TXT)<br>
 [H8/H89 Memory Map](https://sebhc.github.io/sebhc/memorymap.html)<br>
+##### HA-8-3 DEV DISKS
+HDOS 2 with ASM and PIE (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/0HDOS-2-0-ASM-SYSTEM-1S40T_0095491A.H8D)<br>
+DATA disk with all ACM and ASM source code files [H17 400K](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/HA-8-3-COLOR-GRAPHICS-BOARD-DISTRIBUTION-SOFTWARE-VER-1-0_006F4FC7.H8D)
 ##### C80 WORKING DISKS
 C80 V3.1 HDOS SYSTEM DISK (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-SYSTEM-DISK_04371172.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/H8DCATALOG-C80-SYSTEM.TXT) - Bootable disk with C80 V3.1 and PIE<br>
 C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-DATA-DISK_047B404D.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/H8DCATALOG-C80-DATA.TXT) - Data disk with include files, libs and tools
