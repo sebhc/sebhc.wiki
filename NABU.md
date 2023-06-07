@@ -23,6 +23,7 @@ SLOT 2 @ PORT 0xD0 - 0xDF (INT 5)<br>
 SLOT 3 @ PORT 0xE0 - 0xEF (INT 6)<br>
 SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 <br>
+[UNOFFICIAL NABU HOW-TO (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/howto.pdf)<br>
 [TECHNICAL MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_Computer_Technical_Manual_by_MJP-compressed.pdf)<br>
 [TECHNICAL SPECS (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/Nabu_PC_Technical_Specifications.pdf)<br>
 #### SERVER ISSUES ON LINUX
