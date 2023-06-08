@@ -2,5 +2,5 @@
 ![H8-17-V1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-17/H8-17-Silk.jpg)<br>
 <br>
 # H8-17 V2 2023
-![H8-17-V2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-17/H8-17-V2.png)<br>
-All new design including better compatibility with non-ORG0 systems<br>
+![H8-17-V2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-17/H8-17-V2.0R2.png)<br>
+![XRAY VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/H8-17/H8-17-V2.0R2-XRAY.png)<br>
