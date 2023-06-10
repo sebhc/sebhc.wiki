@@ -7,3 +7,14 @@ The H8 Z80 Plug-n-Play Kit contains all boards needed for a fully operational H8
 * USB SERIAL PORT CABLE
 * BOOTABLE DISK ON 3.5" MEDIA
 
+### H8-Z80-ORG0-64K
+
+### H8-17
+
+##### HSFE
+
+### H8-4
+
+##### DB9 ADAPTER
+
+### 3.5 FLOPPY DRIVE WITH 34 PIN IDC ADAPTER
