@@ -2,19 +2,57 @@
 The H8 Z80 Plug-n-Play Kit contains all boards needed for a fully operational H8 computer. The kit consists of the following items:
 * H8-Z80-ORG0-64K CPU BOARD
 * H8-17 DISK CONTROLLER BOARD WITH HSFE (HARD SECTOR FLOPPY EMULATOR)
-* H8-4 MULTI-SERIAL PORT BOARD WITH DB9 ADAPTERS
+* H8-4 MULTI-SERIAL PORT BOARD WITH TWO DB9 ADAPTERS
 * TWO 3.5" USB FLOPPY DRIVES WITH IDC ADAPTER
 * USB SERIAL PORT CABLE
-* BOOTABLE DISK ON 3.5" MEDIA
+* ATX POWER SUPPLY JUMPER BRIDGE
+* BOOTABLE DISK WITH H8DIMGR4 ON 3.5" MEDIA
+
+Just plug in the boards, hook up the cables and go!
+
+##### WHAT YOU NEED
+Although the kit includes everything to get you up and running you'll still need a few additional items
+
+* ATX POWER SUPPLY for powering the HSFE and the floppy drives. I recommend this one which is small and, if you ever convert your H8 to use an ATX power supply, this one will fit nicely in the back of the H8 chassis.
+[MICRO ATX POWER SUPPLY](https://www.amazon.com/APEVIA-SFX-AP400W-Solution-Micro-Supply/dp/B01MEDG1PM)
+* PC and H19 EMULATOR to communicate with the H8
 
 ### H8-Z80-ORG0-64K
+BOARD LAYOUT<br>
+![H8-Z80-ORG0-64K LAYOUT](https://github.com/sebhc/sebhc/raw/master/wiki/H8-Z80-2023/H8-Z80-ORG0-64K-V1.0R5.png)<br>
+
+XRAY VIEW<br>
+![H8-Z80-ORG0-64K XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-Z80-2023/H8-Z80-ORG0-64K-V1.0R5-XRAY.png)<br>
+
+Includes:
+* XCON8 ROM
+* ROM SOCKET FOR PAM37 EXPANSION
+* 64k SRAM ONBOARD
+* ORG0 SO CAN BOOT CP/M
+* PRECONFIGURED AND READY TO GO
 
 ### H8-17
+BOARD LAYOUT<br>
+![H8-17-V2 LAYOUT](https://github.com/sebhc/sebhc/raw/master/wiki/H8-17/H8-17-V2.0R2.png)<br>
+
+XRAY VIEW<br>
+![H8-17-V2 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-17/H8-17-V2.0R2-XRAY.png)<br>
 
 ##### HSFE
 
 ### H8-4
+BOARD LAYOUT<br>
+![H8-4 LAYOUT](https://github.com/sebhc/sebhc/raw/master/wiki/H8-4/H8-4-V2.2R1.png)<br>
+
+XRAY VIEW<br>
+![H8-4 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-4/H8-4-V2.2R1-XRAY.png)<br>
 
 ##### DB9 ADAPTER
+
+Adapter standalone view<br>
+![H8-4-DB9](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9.png)<br>
+
+Adapter installed on H8-4<br>
+![H8-4-DB9 INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9-2.png)<br>
 
 ### 3.5 FLOPPY DRIVE WITH 34 PIN IDC ADAPTER
