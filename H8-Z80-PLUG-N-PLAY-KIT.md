@@ -13,6 +13,7 @@ Just plug in the boards, hook up the cables and go!
 #### WHAT YOU NEED
 Although the kit includes everything to get you up and running you'll still need a few additional items
 
+* HEATHKIT H8 COMPUTER CASE AND FRONT PANEL
 * ATX POWER SUPPLY for powering the HSFE and the floppy drives. I recommend this one which is small and, if you ever convert your H8 to use an ATX power supply, this one will fit nicely in the back of the H8 chassis.
 [MICRO ATX POWER SUPPLY](https://www.amazon.com/APEVIA-SFX-AP400W-Solution-Micro-Supply/dp/B01MEDG1PM)
 * PC and [H19 EMULATOR for PC](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H19EMU3.zip) to communicate with the H8
