@@ -46,10 +46,10 @@ HSFE (Hard Sector Floppy Emulator) - emulates hard sector pulses so the H8 and H
 
 Why spend $70+ for a used 3.5" floppy drive? Now you can use a $15 USB 3.5" floppy drive with your Heathkit computer<br>
 26 pin flex cable to 34 pin IDC adapter<br>
-![26to34-1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER1.png)<br>
-![26to34-2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER2.png)<br>
-![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER3.png)<br>
-![26to34-4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER4.png)<br>
+![26to34-1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER1.png) 
+![26to34-2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER2.png) 
+![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER3.png) 
+![26to34-4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER4.png)
 
 ### H8-4
 BOARD LAYOUT<br>
