@@ -10,7 +10,7 @@ The H8 Z80 Plug-n-Play Kit contains all boards needed for a fully operational H8
 
 Just plug in the boards, hook up the cables and go!
 
-##### WHAT YOU NEED
+#### WHAT YOU NEED
 Although the kit includes everything to get you up and running you'll still need a few additional items
 
 * ATX POWER SUPPLY for powering the HSFE and the floppy drives. I recommend this one which is small and, if you ever convert your H8 to use an ATX power supply, this one will fit nicely in the back of the H8 chassis.
@@ -38,7 +38,18 @@ BOARD LAYOUT<br>
 XRAY VIEW<br>
 ![H8-17-V2 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-17/H8-17-V2.0R2-XRAY.png)<br>
 
-##### HSFE
+#### HSFE
+HSFE (Hard Sector Floppy Emulator) - emulates hard sector pulses so the H8 and H8-17 controller thinks it is reading and writing to a hard sector disk. This allows the H8 to use 3.5" disk drives and 3.5" floppy disk media.<br>
+![HSFE1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/HSFE1.png)<br>
+
+#### 3.5 USB FLOPPY DRIVE WITH 34 PIN IDC ADAPTER
+
+Why spend $70+ for a used 3.5" floppy drive? Now you can use a $15 USB 3.5" floppy drive with your Heathkit computer<br>
+26 pin flex cable to 34 pin IDC adapter<br>
+![26to34-1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER1.png)<br>
+![26to34-2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER2.png)<br>
+![26to34-3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER3.png)<br>
+![26to34-4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/26TO34-ADAPTER4.png)<br>
 
 ### H8-4
 BOARD LAYOUT<br>
@@ -47,12 +58,10 @@ BOARD LAYOUT<br>
 XRAY VIEW<br>
 ![H8-4 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-4/H8-4-V2.2R1-XRAY.png)<br>
 
-##### DB9 ADAPTER
+#### DB9 ADAPTER
 
 Adapter standalone view<br>
 ![H8-4-DB9](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9.png)<br>
 
 Adapter installed on H8-4<br>
 ![H8-4-DB9 INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9-2.png)<br>
-
-### 3.5 FLOPPY DRIVE WITH 34 PIN IDC ADAPTER
