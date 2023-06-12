@@ -66,3 +66,7 @@ Adapter standalone view<br>
 
 Adapter installed on H8-4<br>
 ![H8-4-DB9 INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9-2.png)<br>
+
+### COMPLETE KIT
+![Complete Kit](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/IMG_2684.jpg)<br>
+![HSFE and cables](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/IMG_2689.jpg)<br>
