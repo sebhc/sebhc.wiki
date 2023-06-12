@@ -70,3 +70,4 @@ Adapter installed on H8-4<br>
 ### COMPLETE KIT
 ![Complete Kit](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/IMG_2684.jpg)<br>
 ![HSFE and cables](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/IMG_2689.jpg)<br>
+![H8-4 with USB serial cable](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/IMG_2690.jpg)<br>
