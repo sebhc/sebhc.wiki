@@ -17,7 +17,7 @@ Although the kit includes everything to get you up and running you'll still need
 * ATX POWER SUPPLY for powering the HSFE and the floppy drives. I recommend this one which is small and, if you ever convert your H8 to use an ATX power supply, this one will fit nicely in the back of the H8 chassis.
 [MICRO ATX POWER SUPPLY](https://www.amazon.com/APEVIA-SFX-AP400W-Solution-Micro-Supply/dp/B01MEDG1PM)
 * PC and [H19 EMULATOR for PC](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H19EMU3.zip) to communicate with the H8
-
+* You most likely will want a 2nd USB-to-Serial port adapter so you can plug it into port 340Q to use with H8DIMGR. This will allow you to create disks from the large library of disk images. I recommend this one which is also the same one that comes with the kit: [USB-to-RS232](https://www.amazon.com/Adapter-Chipset%EF%BC%8CDB9-Serial-Converter-Windows/dp/B0759HSLP1)<br>
 ### H8-Z80-ORG0-64K
 BOARD LAYOUT<br>
 ![H8-Z80-ORG0-64K LAYOUT](https://github.com/sebhc/sebhc/raw/master/wiki/H8-Z80-2023/H8-Z80-ORG0-64K-V1.0R5.png)<br>
