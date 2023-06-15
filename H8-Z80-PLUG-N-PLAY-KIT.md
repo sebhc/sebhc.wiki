@@ -18,6 +18,10 @@ Although the kit includes everything to get you up and running you'll still need
 [MICRO ATX POWER SUPPLY](https://www.amazon.com/APEVIA-SFX-AP400W-Solution-Micro-Supply/dp/B01MEDG1PM)
 * PC and [H19 EMULATOR for PC](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H19EMU3.zip) to communicate with the H8
 * You most likely will want a 2nd USB-to-Serial port adapter so you can plug it into port 340Q to use with H8DIMGR. This will allow you to create disks from the large library of disk images. I recommend this one which is also the same one that comes with the kit: [USB-to-RS232](https://www.amazon.com/Adapter-Chipset%EF%BC%8CDB9-Serial-Converter-Windows/dp/B0759HSLP1)<br>
+
+### INSTALLATION STEPS
+Just got your H8-Z80 Plug-n-Play Kit? Follow [these](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/README.MD) steps to install it.
+
 ### H8-Z80-ORG0-64K
 BOARD LAYOUT<br>
 ![H8-Z80-ORG0-64K LAYOUT](https://github.com/sebhc/sebhc/raw/master/wiki/H8-Z80-2023/H8-Z80-ORG0-64K-V1.0R5.png)<br>
