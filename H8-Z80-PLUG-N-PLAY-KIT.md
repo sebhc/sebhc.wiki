@@ -20,7 +20,7 @@ Although the kit includes everything to get you up and running you'll still need
 * You most likely will want a 2nd USB-to-Serial port adapter so you can plug it into port 340Q to use with H8DIMGR. This will allow you to create disks from the large library of disk images. I recommend this one which is also the same one that comes with the kit: [USB-to-RS232](https://www.amazon.com/Adapter-Chipset%EF%BC%8CDB9-Serial-Converter-Windows/dp/B0759HSLP1)<br>
 
 ### INSTALLATION STEPS
-Just got your H8-Z80 Plug-n-Play Kit? Follow [these](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/README.MD) steps to install it.
+Just got your H8-Z80 Plug-n-Play Kit? Follow [these](https://github.com/sebhc/sebhc/tree/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS) steps to install it.
 
 ### H8-Z80-ORG0-64K
 BOARD LAYOUT<br>
