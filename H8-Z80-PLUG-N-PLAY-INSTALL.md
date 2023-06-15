@@ -1,4 +1,4 @@
-## H8-Z80 PLUG-N-PLAY INSTALLATION STEPS
+### H8-Z80 PLUG-N-PLAY INSTALLATION STEPS
 
 ![STEP1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/1h8-4-db9.jpg)<br>
 ![STEP2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/2h8-4-db9-install1.jpg)<br>
