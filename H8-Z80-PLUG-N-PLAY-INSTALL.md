@@ -12,16 +12,22 @@ Your kit includes 2 DB9 adapters for the H8-4 SERIAL I/O CARD. Plug them in as s
 ![STEP6](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/6buss-installed.jpg)<br>
 ![STEP7](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/7h8-4-installed.jpg)<br>
 #### H8-17 DISK CONTROLLER
+Your kit includes the H8-17 disk controller card with HSFE (hard sector floppy emulator) and one bootable disk. The H8-17 is a hard sector disk controller card. The Heathkit H8 initially used a hard sector controller before switching to soft sector when they released the H37. Most of the software in the [disk library](https://github.com/sebhc/sebhc/wiki#software) are hard sector disk images in the H8D format. The included bootable disk has a program on it called H8DIMGR4 that allows you to create real disks from the disk images.<br>
 ![STEP8](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/8h8-17.jpg)<br>
+#### HSFE (HARD SECTOR FLOPPY EMULATOR)
 ![STEP9](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/9hsfe.jpg)<br>
 ![STEP10](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/10hsfe-hookup.jpg)<br>
+#### 26 PIN TO 34 PIN ADAPTER
 ![STEP11](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/11floppy-idc-adapter.jpg)<br>
 ![STEP12](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/12floppy-idc-adapter2.jpg)<br>
 ![STEP13](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/13h8-17-h8-4-installed.jpg)<br>
+#### H8-Z80-ORG0-64K Z80 CPU CARD
 ![STEP14](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/14h8-z80.jpg)<br>
 ![STEP15](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/15h8-z80-fp-plug.jpg)<br>
 ![STEP16](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/16h8-z80-fp-plugged-in.jpg)<br>
+#### ALL CARDS INSTALLED
 ![STEP17](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/17-three-cards-installed.jpg)<br>
+#### ATX POWER SUPPLY BRIDGE
 ![STEP18](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/18-atx-bridge.jpg)<br>
 ![STEP19](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/19-atx-bridge2.jpg)<br>
 ![STEP20](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/20-atx-bridge-installed.jpg)<br>
