@@ -6,9 +6,12 @@ Your kit includes 2 DB9 adapters for the H8-4 SERIAL I/O CARD. Plug them in as s
 ![STEP2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/2h8-4-db9-install1.jpg)<br>
 ![STEP3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/3h8-4-db9-install2.jpg)<br>
 ![STEP4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/4h8-4-db9-dual.jpg)<br>
+#### BOARD INSTALL
+<b>Very important to make sure the alignment of the pins matches the card edge connectors.</b> If the card is off by 1 pin you could damage the H8 power supply and/or the installed cards. There's a strong possibility one or more of the diodes on the backplane power supply will burn up if the card is not aligned properly when plugging them in.<br>
 ![STEP5](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/5buss-alignment.jpg)<br>
 ![STEP6](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/6buss-installed.jpg)<br>
 ![STEP7](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/7h8-4-installed.jpg)<br>
+#### H8-17 DISK CONTROLLER
 ![STEP8](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/8h8-17.jpg)<br>
 ![STEP9](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/9hsfe.jpg)<br>
 ![STEP10](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/10hsfe-hookup.jpg)<br>
