@@ -30,6 +30,7 @@ The 26 to 34 pin adapter converts a typical USB floppy disk drive to 34 pin IDC 
 #### ALL CARDS INSTALLED
 ![STEP17](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/17-three-cards-installed.jpg)<br>
 #### ATX POWER SUPPLY BRIDGE
+You will need an ATX style power supply to power the HSFE and the floppy drives. The ATX power supply bridge will allow the power supply to power up with needing to plug it into an ATX motherboard. Just plug the bridge into the ATX motherboard plug and switch on the power supply.<br>
 ![STEP18](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/18-atx-bridge.jpg)<br>
 ![STEP19](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/19-atx-bridge2.jpg)<br>
 ![STEP20](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/20-atx-bridge-installed.jpg)<br>
