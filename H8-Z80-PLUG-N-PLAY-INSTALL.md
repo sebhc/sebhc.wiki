@@ -24,6 +24,7 @@ The 26 to 34 pin adapter converts a typical USB floppy disk drive to 34 pin IDC 
 ![STEP12](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/12floppy-idc-adapter2.jpg)<br>
 ![STEP13](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/13h8-17-h8-4-installed.jpg)<br>
 #### H8-Z80-ORG0-64K Z80 CPU CARD
+The H8 front panel has a 5 pin plug. You will need to plug this into the Z80 CPU board before powering up the computer. The Z80 CPU board is preconfigured with all jumpers in their proper positions.<br>
 ![STEP14](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/14h8-z80.jpg)<br>
 ![STEP15](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/15h8-z80-fp-plug.jpg)<br>
 ![STEP16](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/16h8-z80-fp-plugged-in.jpg)<br>
