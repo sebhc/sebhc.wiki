@@ -19,6 +19,7 @@ The [HSFE](https://github.com/sebhc/sebhc/wiki/HSFE-(Hard-Sector-Floppy-Emulator
 ![STEP9](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/9hsfe.jpg)<br>
 ![STEP10](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/10hsfe-hookup.jpg)<br>
 #### 26 PIN TO 34 PIN ADAPTER
+The 26 to 34 pin adapter converts a typical USB floppy disk drive to 34 pin IDC drive. It plugs into the 26 pin flex cable of the USB drive. Be careful to not pull on the adapter as it may pull free from the flex cable. If this happens you will need to open up the drive and reconnect the flex cable to the adapter.<br> 
 ![STEP11](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/11floppy-idc-adapter.jpg)<br>
 ![STEP12](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/12floppy-idc-adapter2.jpg)<br>
 ![STEP13](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/13h8-17-h8-4-installed.jpg)<br>
