@@ -53,12 +53,30 @@ Boot to the HDOS prompt (>) and execute the following commands:
 
 The "BYE" command tells HDOS that we are done and to commit all changes to the disk and then dismount it. It will then prompt to insert a bootable disk and press RETURN.
 
+![SET1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/31HDOS-SET1.png)<br>
+
 We have now configured SY1: to match the configuration of SY0: so we can now make a copy of the boot disk. Press RETURN to boot to HDOS again but this time drive 1 (SY1:) will be configured to match drive 0.
 
 We now need to format a new disk in SY1: so that we can copy files to it.
 
 Insert a blank 3.5" disk in drive 1 (SY1:) and execute the following HDOS command:
 > INIT<br>
+
+![INIT1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/32HDOS-INIT1.png)
+
+Answer "YES" when asked to proceed.
+
+For device type "SY1:"
+
+![INIT2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/33HDOS-INIT2.png)
+
+Answer "YES" to erase and initialize the disk then for volume number type "1" and "SYSTEM DISK" for the label.
+
+![INIT3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/34HDOS-INIT3.png)
+
+When done just press RETURN for media check and RETURN for bad sectors. Now at the "Ready?" prompt just type CTL-D until asked if you want to initialize more disks and then hit RETURN to exit INIT.
+
+![INIT4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/35HDOS-INIT4.png)
 
 ..TO BE CONTINUED..
 
