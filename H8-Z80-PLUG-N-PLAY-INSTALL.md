@@ -80,6 +80,31 @@ When done just press RETURN for media check and RETURN for bad sectors. Now at t
 
 ![INIT4](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/35HDOS-INIT4.png)
 
-..TO BE CONTINUED..
+We should now have the boot disk in SY0: and the newly formatted disk in SY1:
 
+Now we can copy all the files from the boot disk to the formatted disk.
+
+Boot back into HDOS and at the prompt type:
+> SYSGEN *.*
+
+![SYSGEN1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/36HDOS-SYSGEN1.png)
+
+For "DESTINATION DEVICE" type "SY1:". The disks should already be in the drives so when asked to insert source disk just press RETURN and do the same when asked for the destination disk.
+
+![SYSGEN2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/37HDOS-SYSGEN2.png)
+
+The copy will now begin.
+
+When done you should see the following screen indicating 15 files copied:
+
+![SYSGEN3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/38HDOS-SYSGEN3.png)
+
+The disk in SY1: is now a copy of the boot disk.
+
+Boot back into HDOS and reset the drive configuration for SY1: by typing in the following commands:
+> SET SY1: 80TRK<br>
+> SET SY1: SIDES 2<br>
+> BYE<br>
+
+![SET2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/39HDOS-SET2.png)
 
