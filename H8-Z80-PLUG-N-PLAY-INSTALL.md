@@ -47,9 +47,9 @@ SY1: (drive 1) is configured as a 80 track double sided drive.
 The disk that is included with the kit is formatted as a 40 track single sided disk. In order to duplicate it we need to configure drive 1 (SY1:) to match the configuration of drive 0 (SY0:).
 
 Boot to the HDOS prompt (>) and execute the following commands:
-> SET SY1: 40TRK
-> SET SY1: SIDES 1
-> BYE
+> SET SY1: 40TRK<br>
+> SET SY1: SIDES 1<br>
+> BYE<br>
 
 The "BYE" command tells HDOS that we are done and to commit all changes to the disk and then dismount it. It will then prompt to insert a bootable disk and press RETURN.
 
@@ -58,5 +58,8 @@ We have now configured SY1: to match the configuration of SY0: so we can now mak
 We now need to format a new disk in SY1: so that we can copy files to it.
 
 Insert a blank 3.5" disk in drive 1 (SY1:) and execute the following HDOS command:
-> INIT
+> INIT<br>
+
+..TO BE CONTINUED..
+
 
