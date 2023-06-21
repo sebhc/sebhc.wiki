@@ -108,3 +108,5 @@ Boot back into HDOS and reset the drive configuration for SY1: by typing in the 
 
 ![SET2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/39HDOS-SET2.png)
 
+When booting the new disk it might seem like it is stuck and not doing anything and you will see "SPACE" on the H8 front panel. Just hit the spacebar a couple times so HDOS can autodetect your baud rate. It should then proceed to the normal HDOS boot steps. You only have to do this once for a newly SYSGEN'd disk.
+
