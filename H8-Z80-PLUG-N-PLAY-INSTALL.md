@@ -37,3 +37,26 @@ You will need an ATX style power supply to power the HSFE and the floppy drives.
 ![STEP20](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/20-atx-bridge-installed.jpg)<br>
 ![STEP21](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/21atxpowerswitch.jpg)<br>
 ![STEP22](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/22powerup.jpg)<br>
+#### DUPLICATE THE BOOT DISK
+One bootable disk is included with the kit. It's a good idea to back it up as soon as possible.
+
+The default drive configuration on the boot disk is as follows:
+SY0: (drive 0) is configured as a 40 track single sided drive.
+SY1: (drive 1) is configured as a 80 track double sided drive.
+
+The disk that is included with the kit is formatted as a 40 track single sided disk. In order to duplicate it we need to configure drive 1 (SY1:) to match the configuration of drive 0 (SY0:).
+
+Boot to the HDOS prompt (>) and execute the following commands:
+> SET SY1: 40TRK
+> SET SY1: SIDES 1
+> BYE
+
+The "BYE" command tells HDOS that we are done and to commit all changes to the disk and then dismount it. It will then prompt to insert a bootable disk and press RETURN.
+
+We have now configured SY1: to match the configuration of SY0: so we can now make a copy of the boot disk. Press RETURN to boot to HDOS again but this time drive 1 (SY1:) will be configured to match drive 0.
+
+We now need to format a new disk in SY1: so that we can copy files to it.
+
+Insert a blank 3.5" disk in drive 1 (SY1:) and execute the following HDOS command:
+> INIT
+
