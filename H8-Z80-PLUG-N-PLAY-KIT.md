@@ -29,6 +29,8 @@ BOARD LAYOUT<br>
 XRAY VIEW<br>
 ![H8-Z80-ORG0-64K XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-Z80-2023/H8-Z80-ORG0-64K-V1.0R5-XRAY.png)<br>
 
+GERBERS [ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-2023/H8-Z80-GERBERS.zip)
+
 Includes:
 * XCON8 ROM
 * ROM SOCKET FOR PAM37 EXPANSION
@@ -42,6 +44,8 @@ BOARD LAYOUT<br>
 
 XRAY VIEW<br>
 ![H8-17-V2 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-17/H8-17-V2.0R2-XRAY.png)<br>
+
+GERBERS [ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-17/H8-17-V20-GERBERS-V13.zip)
 
 #### HSFE
 HSFE (Hard Sector Floppy Emulator) - emulates hard sector pulses so the H8 and H8-17 controller thinks it is reading and writing to a hard sector disk. This allows the H8 to use 3.5" disk drives and 3.5" floppy disk media.<br>
@@ -62,6 +66,8 @@ BOARD LAYOUT<br>
 
 XRAY VIEW<br>
 ![H8-4 XRAY](https://github.com/sebhc/sebhc/raw/master/wiki/H8-4/H8-4-V2.2R1-XRAY.png)<br>
+
+GERBERS [ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-4/H8-4-GERBERS-V23.zip)
 
 #### DB9 ADAPTER
 
