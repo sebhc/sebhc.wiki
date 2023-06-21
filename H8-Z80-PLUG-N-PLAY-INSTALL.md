@@ -1,5 +1,7 @@
 ### H8-Z80 PLUG-N-PLAY INSTALLATION STEPS
 
+After installing the cards go to [HOW TO DUPLICATE THE BOOT DISK](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#duplicate-the-boot-disk)
+
 #### DB9 ADAPTERS
 Your kit includes 2 DB9 adapters for the H8-4 SERIAL I/O CARD. Plug them in as shown in the photos below
 ![STEP1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/1h8-4-db9.jpg)<br>
