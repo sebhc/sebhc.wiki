@@ -1,5 +1,13 @@
 ### H8-Z80 PLUG-N-PLAY INSTALLATION STEPS
 
+[DB9 ADAPTER INSTALL](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#db9-adapters)<br>
+[BOARD INSTALL](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#board-install)<br>
+[H8-17 DISK CONTROLLER](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#h8-17-disk-controller)<br>
+[HSFE](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#hsfe-hard-sector-floppy-emulator)<br>
+[26 PIN TO 34 PIN ADAPTER](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#26-pin-to-34-pin-adapter)<br>
+[H8 Z80 CPU CARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#h8-z80-org0-64k-z80-cpu-card)<br>
+[ATX POWER BRIDGE](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#atx-power-supply-bridge)<br>
+
 After installing the cards go to [HOW TO DUPLICATE THE BOOT DISK](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL#duplicate-the-boot-disk)
 
 #### DB9 ADAPTERS
