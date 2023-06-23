@@ -69,7 +69,10 @@ We have now configured SY1: to match the configuration of SY0: so we can now mak
 
 We now need to format a new disk in SY1: so that we can copy files to it.
 
-Insert a blank 3.5" disk in drive 1 (SY1:) and execute the following HDOS command:
+**NOTE**: 3.5 inch floppy disks have a high density hole. This hole, when not covered, tells the drive to operate in high density mode. This will NOT work with Heathkit 8 bit computers. We need to cover it up so that the drive drops down to low density mode. Take some black tape and cover up the high density hole before formatting it.<br>
+![HIGH DENSITY HOLE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/FLOPPY-HIGH-DENSITY-HOLE.jpg)<br>
+
+Insert a blank 3.5 inch disk (with high density hole covered up) in drive 1 (SY1:) and execute the following HDOS command:
 > INIT<br>
 
 ![INIT1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/32HDOS-INIT1.png)
