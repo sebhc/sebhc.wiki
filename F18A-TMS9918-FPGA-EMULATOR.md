@@ -32,3 +32,6 @@ F18A CLONE on a HA8-3 Color Graphics Card with my extender card<br>
 <br>
 F18A CLONE color bars on HDMI from HA8-3 Color Graphics Card<br>
 ![F18 HA-8-3 COLOR BARS ON HDMI](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18-HA-8-3-COLORBARS.jpg)<br>
+<br>
+I designed a new H8 color graphics card that has the F18 adapter board built-in so that you can just plug the Tang Nano 9K directly into the card. This gives you direct to HDMI output so no need for any kind of scan converters. Quality is fantastic.<br>
+![H8-8-3-F18 R6](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/H8-8-3-F18-R6.png)<br>
