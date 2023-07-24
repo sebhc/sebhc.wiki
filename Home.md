@@ -57,6 +57,10 @@ WD2797 FLOPPY DISK CONTROLLER FOR H37 - $15/EA [WD2797](https://www.bristolelect
 2114 (1Kx4) STATIC RAM FOR 8/16K STATIC RAM BOARD - $6/EA [2114](https://www.jameco.com/z/2114N-2-Major-Brands-IC-2114N-2-CMOS-SRAM-4096-Bit-1024x4-200ns_38973.html)<br>
 4164 (64kx1) DYNAMIC RAM FOR 64K RAM BOARD - $3.25/EA [4164 DRAM](https://www.jameco.com/z/4164-120-Samsung-Electronics-IC-4164-120-NMOS-DRAM-64K-Bit-64K-x-1-120ns-w-Page-Mode_2290535.html)<br>
 H8 BUSS CONNECTORS FOR PLUGGING INTO 50 PIN H8 BUSS - $1.15/EA [1x25 PIN FEMALE](https://www.componentonline.com/product/299-11357/22-16-2250)<br>
+H8 BUSS CONNECTORS - combine these to form 25 pin connectors (10+15 or 11+15):<br>
+[10 PIN ($0.62/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2100)<br>
+[11 PIN ($0.62/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2110)<br>
+[15 PIN ($0.89/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2150)<br>
 <b>SOURCES</b><br>
 [COMPONENT ONLINE (CANADA - chips/connectors)](https://www.componentonline.com)<br>
 [BRISTOL ELECTRONICS (chips/connectors)](https://www.bristolelectronics.com)<br>
