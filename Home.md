@@ -56,7 +56,15 @@ AMI S2350P SERIAL FOR H17 - $5.00/EA [AMI S2350P](https://www.bristolelectronics
 WD2797 FLOPPY DISK CONTROLLER FOR H37 - $15/EA [WD2797](https://www.bristolelectronics.com/wd2797a-pl-wdc)<br>
 2114 (1Kx4) STATIC RAM FOR 8/16K STATIC RAM BOARD - $6/EA [2114](https://www.jameco.com/z/2114N-2-Major-Brands-IC-2114N-2-CMOS-SRAM-4096-Bit-1024x4-200ns_38973.html)<br>
 4164 (64kx1) DYNAMIC RAM FOR 64K RAM BOARD - $3.25/EA [4164 DRAM](https://www.jameco.com/z/4164-120-Samsung-Electronics-IC-4164-120-NMOS-DRAM-64K-Bit-64K-x-1-120ns-w-Page-Mode_2290535.html)<br>
-H8 BUSS CONNECTORS FOR PLUGGING INTO 50 PIN H8 BUSS - $1.50/EA [1x26 PIN FEMALE](https://www.peconnectors.com/female-headers-pcb-1x-row-.100/hws10749/)<br>
+H8 BUSS CONNECTORS FOR PLUGGING INTO 50 PIN H8 BUSS - $1.15/EA [1x25 PIN FEMALE](https://www.componentonline.com/product/299-11357/22-16-2250)<br>
+<b>SOURCES</b><br>
+[COMPONENT ONLINE (CANADA - chips/connectors)](https://www.componentonline.com)<br>
+[BRISTOL ELECTRONICS (chips/connectors)](https://www.bristolelectronics.com)<br>
+[THE CONNECTOR PEOPLE (connectors)](https://www.connectorpeople.com/Home)<br>
+[JAMECO (eeproms/old RAM chips)](https://www.jameco.com)<br>
+[MOUSER (everything)](https://www.mouser.com)<br>
+[DIGIKEY (everything)](https://www.digikey.com)<br>
+[TAYDA (THAILAND - everything)](https://www.taydaelectronics.com)<br>
 ## SEBHC JOURNAL
 ##### 1986
 VOLUME 1 ISSUES [1](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/SEBHC-JOURNAL/SEBHC-JOURNAL-VOL1-AUG-1986_20230305_0001.pdf)
@@ -121,7 +129,7 @@ H8DIMGR source code GitHub [8080 ASM](https://github.com/lesbird/H8DIMGR)<br>
 HDOS BOOT DISK WITH ASM [0HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/0HDOS-2-0-ASM-SYSTEM-1S40T_02564D09.H8D)<br>
 HDOS DATA DISK WITH SOURCE FILES 2S80T [1HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/1HDOS-2-0-ASM-DEV-FILES-2S80T_0280DC9E.H8D)<br>
 ## H19/H89 EMULATOR
-H19 Emulator with built-in H89 emulator [Win x64](https://drive.google.com/file/d/1YX8RkTjk5FoRBjb042UCOVTpVowaDEUS/view?usp=sharing) - [Linux x64](https://drive.google.com/file/d/1h3z85AhV4UQaVv7SxAS1h_maQks-7-NL/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1oOrebWZIn25zHgRi1Q3yQLkxgjKuaLif/view?usp=sharing)
+H19 Emulator with built-in H89 emulator [Win x64](https://drive.google.com/file/d/1YX8RkTjk5FoRBjb042UCOVTpVowaDEUS/view?usp=sharing) - [Linux x64](https://drive.google.com/file/d/1h3z85AhV4UQaVv7SxAS1h_maQks-7-NL/view?usp=sharing) - [macOS](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-OSX.zip)
 ## SOFTWARE
 Complete archive (1 thru 9) all zipped up - [ZIP 35MB](https://drive.google.com/file/d/11MDbNs0bzWVMv7F4-unI8A9K6lTj8n7G/view?usp=sharing)
 ### BOOTABLES
