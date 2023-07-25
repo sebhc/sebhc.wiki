@@ -19,6 +19,7 @@ Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-P
 [Stan's Programmer Aids](https://sebhc.github.io/sebhc/documentation/supplemental/Stans_Programming_Aids.pdf)<br>
 [Dazzle Star Disassembler](https://sebhc.github.io/sebhc/software/DZ/DazzleStar.zip) - [README](https://sebhc.github.io/sebhc/software/DZ/DZREADME.TXT)<br>
 [H8/H89 Memory Map](https://sebhc.github.io/sebhc/memorymap.html)<br>
+[H8 I/O PORT MAP](https://sebhc.github.io/sebhc/pics/H8_I_O_ports.pdf)<br>
 ##### HA-8-3 DEV DISKS
 HDOS 2 with ASM and PIE (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/0HDOS-2-0-ASM-SYSTEM-1S40T_0095491A.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/H8DCATALOG-HA-8-3-BOOT.TXT)<br>
 DATA disk with all ACM and ASM source code files [H17 400K](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/HA-8-3-COLOR-GRAPHICS-BOARD-DISTRIBUTION-SOFTWARE-VER-1-0_006F4FC7.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/H8DCATALOG-HA-8-3-DATA.TXT)
