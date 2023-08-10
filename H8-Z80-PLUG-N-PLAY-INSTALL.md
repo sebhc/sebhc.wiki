@@ -57,9 +57,12 @@ SY1: (drive 1) is configured as a 80 track double sided drive.
 The disk that is included with the kit is formatted as a 40 track single sided disk. In order to duplicate it we need to configure drive 1 (SY1:) to match the configuration of drive 0 (SY0:).
 
 Boot to the HDOS prompt (>) and execute the following commands:
-> SET SY1: 40TRK<br>
-> SET SY1: SIDES 1<br>
-> BYE<br>
+
+```
+> SET SY1: 40TRK
+> SET SY1: SIDES 1
+> BYE
+```
 
 The "BYE" command tells HDOS that we are done and to commit all changes to the disk and then dismount it. It will then prompt to insert a bootable disk and press RETURN.
 
@@ -73,13 +76,14 @@ We now need to format a new disk in SY1: so that we can copy files to it.
 ![HIGH DENSITY HOLE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/FLOPPY-HIGH-DENSITY-HOLE.jpg)<br>
 
 Insert a blank 3.5 inch disk (with high density hole covered up) in drive 1 (SY1:) and execute the following HDOS command:
-> INIT<br>
+
+`> INIT`
 
 ![INIT1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/32HDOS-INIT1.png)
 
 Answer "YES" when asked to proceed.
 
-For device type "SY1:"
+For device type `SY1:`
 
 ![INIT2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/33HDOS-INIT2.png)
 
@@ -96,7 +100,8 @@ We should now have the boot disk in SY0: and the newly formatted disk in SY1:
 Now we can copy all the files from the boot disk to the formatted disk.
 
 Boot back into HDOS and at the prompt type:
-> SYSGEN *.*
+
+`> SYSGEN *.*`
 
 ![SYSGEN1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/36HDOS-SYSGEN1.png)
 
@@ -113,9 +118,12 @@ When done you should see the following screen indicating 15 files copied:
 The disk in SY1: is now a copy of the boot disk.
 
 Boot back into HDOS and reset the drive configuration for SY1: by typing in the following commands:
-> SET SY1: 80TRK<br>
-> SET SY1: SIDES 2<br>
-> BYE<br>
+
+```
+> SET SY1: 80TRK
+> SET SY1: SIDES 2
+> BYE
+```
 
 ![SET2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/STEPS/39HDOS-SET2.png)
 
