@@ -115,6 +115,9 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 ## UPDATED HA8-6 SCHEMATIC
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
 
+## KEYCAP STICKERS
+[KEYSTICKERS](https://github.com/sebhc/sebhc/blob/master/archive/README.MD)<br>
+
 ## DG-80 CPU
 [DG-80 Z80 CPU USERS MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG80-CPU-USERS-MANUAL_20230304_0001.pdf)<br>
 [DG-80 Z80 CPU SCHEMATIC (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/DG/DG80-CPU-SCHEMATIC.jpg)<br>
