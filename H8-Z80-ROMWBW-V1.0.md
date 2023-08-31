@@ -1,4 +1,4 @@
-Turn your H8 into a RomWBW CP/M computer
+Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 16MHz
 * 115,200 baud on a H8-4
 * 512K ROM
