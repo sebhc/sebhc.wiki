@@ -9,3 +9,12 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 
 ![H8-Z80-ROMWBW-V10R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
 
+Assembled board front mount with cable<br>
+![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3039.jpg)<br>
+![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3038.jpg)<br>
+
+Alternate method to build so can mount CF to IDE adapter to the back of the card<br>
+![RomWBW Z80 CF IDE rear mount](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3046.jpg)<br>
+![RomWBW Z80 rear mount 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3047.jpg)<br>
+
+Gerbers [H8 Z80 ROMWBW IDE (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1-GERBERS.zip)<br>
