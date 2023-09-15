@@ -5,10 +5,16 @@ Details and assembly guide: <a href="https://sebhc.github.io/sebhc/pcbs/H8-FP_Co
 <br>
 New 1.2R1 2023 version with flex cable to backplane<br>
 ![H8-FP-V12R1-FLEX-CABLE](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12R2.png)<br>
+[H8-FP-V1.2R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12R1-Gerbers.zip)<br>
+
 Adapter board for the V1.2R1 front panel to backplane<br>
 ![H8-FP-V12R1 TO BACKPLANE ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter.png)<br>
 The flex cables from the V1.2R1 front panel plug into this adapter and then the adapter plugs into the backplane. This means you don't have to build a complicated cable with crimp pins/housings to plug into the backplane anymore. Just buy off-the-shelf flex cables for cheap and use those instead<br>
+[H8-FP-V1.2R1 ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter-Gerbers.zip)<br>
 
+![26P TYPE-A](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/26PFLEXCABLE.jpg)<br>
+Flex cable for the H8-FP to Adapter [26 PIN FLEX CABLE](https://www.amazon.com/uxcell-Flexible-Cable-Ribbon-Player/dp/B07RWRX6YT/ref=sr_1_3?crid=2VR0EYCRIOWFB)<br>
+<br><br>
 ![H8-FP-FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-FRONT.jpg)<br>
 ![H8-FP-INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-INSTALLED.jpg)<br>
 ![H8-FP-BACK](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-BACK.jpg)<br>
