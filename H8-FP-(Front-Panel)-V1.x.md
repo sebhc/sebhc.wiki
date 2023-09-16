@@ -20,4 +20,33 @@ Flex cable for the H8-FP to Adapter [26 PIN FLEX CABLE - AMAZON](https://www.ama
 ![H8-FP-FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-FRONT.jpg)<br>
 ![H8-FP-INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-INSTALLED.jpg)<br>
 ![H8-FP-BACK](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-BACK.jpg)<br>
+<br>
+### LOW LEVEL FRONT PANEL ACCESS
+<br>
+RAW KEYCODES<br>
+
+```
+[7] [8] [9] [+]
+[4] [5] [6] [-]
+[1] [2] [3] [*]
+[0] [.] [#] [/]
+
+INP 360Q
+0 = 1111.1110
+1 = 1111.1100
+2 = 1111.1010
+3 = 1111.1000
+4 = 1111.0110
+5 = 1111.0100
+6 = 1111.0010
+7 = 1111.0000
+8 = 1110.1111
+9 = 1100.1111
+. = 0000.1111
+# = 0010.1111
+/ = 0100.1111
+* = 0110.1111
+- = 1000.1111
++ = 1010.1111
+```
 
