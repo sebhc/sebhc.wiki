@@ -89,3 +89,5 @@ UPDLED1	EQU	$
 	OUT	SEGP
 	RET
 ```
+
+https://photos.google.com/photo/AF1QipNU6e4B7nxaI6U_BVpQ8wObyGCzObWYr89rvPM-
