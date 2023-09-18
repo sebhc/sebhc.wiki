@@ -58,8 +58,8 @@ DIGP	EQU	360Q
 SEGP	EQU	361Q
 *
 START	EQU	$
-	CALL	UPDLED0
 	CALL	RDKEYP
+	CALL	UPDLED0
 	JMP	START
 *
 RDKEYP	EQU	$
@@ -88,6 +88,11 @@ UPDLED1	EQU	$
 	LDA	LEDPAT
 	OUT	SEGP
 	RET
+*
+LEDNUM	DB	0
+LEDPAT	DB	0
+LASTKEY	DB	0
+
 ```
 
 [raw keycodes to leds video](https://photos.app.goo.gl/Q3wk3WaRG5zXoPBD6)
