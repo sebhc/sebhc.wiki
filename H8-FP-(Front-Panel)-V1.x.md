@@ -50,3 +50,42 @@ INP 360Q
 + = 1010.1111
 ```
 
+LEDs will work up to 8MHz. The following code will display the raw keypad keycodes to the 9 LEDs on the front panel at up to 8MHz.
+
+```
+KEYP	EQU	360Q
+DIGP	EQU	360Q
+SEGP	EQU	361Q
+*
+START	EQU	$
+	CALL	UPDLED0
+	CALL	RDKEYP
+	JMP	START
+*
+RDKEYP	EQU	$
+	IN	KEYP
+	MOV	C,A
+	LDA	LASTKEY
+	CMP	C
+	RZ
+	MOV	A,C
+	STA	LASTKEY
+	STA	LEDPAT
+	RET
+*
+UPDLED0	EQU	$
+	LDA	LEDNUM
+	INR	A
+	STA	LEDNUM
+	CPI	10
+	JNZ	UPDLED1
+	MVI	A,1
+	STA	LEDNUM
+UPDLED1	EQU	$
+	ORI	0F0H
+*	ORI	0D0H		; MON LIGHT OFF
+	OUT	DIGP
+	LDA	LEDPAT
+	OUT	SEGP
+	RET
+```
