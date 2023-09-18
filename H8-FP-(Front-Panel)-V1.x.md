@@ -90,4 +90,4 @@ UPDLED1	EQU	$
 	RET
 ```
 
-https://photos.google.com/photo/AF1QipNU6e4B7nxaI6U_BVpQ8wObyGCzObWYr89rvPM-
+[raw keycodes to leds video](https://photos.app.goo.gl/gq5S1sYjCRnp5U2e8)
