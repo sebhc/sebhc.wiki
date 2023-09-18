@@ -99,4 +99,6 @@ LASTKEY	DB	0
 
 ```
 
+Full 8080 source code for CP/M and pre-assembled COM file here: [FRONTP.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/FRONTP.zip)<br>
+
 [raw keycodes to leds video](https://photos.app.goo.gl/Q3wk3WaRG5zXoPBD6)
