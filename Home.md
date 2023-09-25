@@ -10,6 +10,7 @@ Mission is to extend the life of the original Heathkit computers by:
 * [Reproducing and modernizing as much hardware](https://sebhc.github.io/sebhc/pcbs/pcbs.html) as possible
 
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)
+Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0)
 
 ##### REMark Magazine
 [REMark Magazines Archive](http://www.vtda.org/pubs/REMark/)
