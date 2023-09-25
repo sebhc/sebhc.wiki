@@ -7,7 +7,7 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 
 [RomWBW ROM image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_std.zip) for Heathkit H8 (V3.2.1 512K 39SF040 H8-4 SERIAL I/O)
 
-![H8-Z80-ROMWBW-V10R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
+![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
 
 Assembled board front mount with cable<br>
 ![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3039.jpg)<br>
@@ -17,4 +17,4 @@ Alternate method to build so can mount CF to IDE adapter to the back of the card
 ![RomWBW Z80 CF IDE rear mount](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3046.jpg)<br>
 ![RomWBW Z80 rear mount 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3047.jpg)<br>
 
-Gerbers [H8 Z80 ROMWBW IDE (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1-GERBERS.zip)<br>
+Gerbers [H8 Z80 ROMWBW IDE V1.0R3 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R3-GERBERS.zip)<br>
