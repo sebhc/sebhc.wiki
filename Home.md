@@ -30,6 +30,9 @@ C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/
 ##### Douglas Miller Github repos for H8 monitor
 [Z80/Z180](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon/src)<br>
 [8080A](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon-80/src)
+##### Darrell Pelan H19 Keycaps for 3D Printing
+[Function Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19FUNCTIONKEYCAP.stl)<br>
+[Standard Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19KEYCAP.stl)
 ## FLOPPY DISKS
 ##### 5.25 Soft Sector
 Coleman's Military Surplus [50 Bulk](https://colemans.com/floppy-disks-50-disks) - $25 / [100 Bulk](https://colemans.com/floppy-disk-100-disks) - $40 / [500 Bulk](https://colemans.com/5-1-4-in-floppy-disks-500-disks) - $150<br>
