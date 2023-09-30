@@ -65,6 +65,7 @@ HSFE (Hard Sector Floppy Emulator) - emulates hard sector pulses so the H8 and H
 ![HSFE1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/HSFE1.png)<br>
 
 #### 3.5 FLOPPY DRIVES
+![FLOPPY DISK DRIVES](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/FLOPPYDRIVES.jpg)<br>
 
 ### H8-4
 BOARD LAYOUT<br>
