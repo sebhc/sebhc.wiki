@@ -85,3 +85,12 @@ Adapter installed on H8-4<br>
 ![H8-4-DB9 INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUG-N-PLAY/H8-4-DB9-2.png)<br>
 
 GERBERS [ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-4/H8-4-DB9-GERBERS-V12.zip)
+
+#### COMPLETE KIT
+![FRONT POWERED UP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3221.JPG)<br>
+
+![FRONT OVERVIEW](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3241.JPG)<br>
+
+![SIDE VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3244.JPG)<br>
+
+![FRONT PANEL ANGLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3247.JPG)<br>
