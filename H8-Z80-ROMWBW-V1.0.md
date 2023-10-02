@@ -8,7 +8,7 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [Humongous CP/M software archive](http://cpmarchives.classiccmp.org/)<br>
 
-[RomWBW ROM image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_STD-3.3.0-54.zip) for Heathkit H8 (V3.3.0 512K 39SF040 H8-4 SERIAL I/O)
+[RomWBW ROM image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_STD-3.2.1.zip) for Heathkit H8 (V3.2.1 512K 39SF040 H8-4 SERIAL I/O at 115,200 baud)
 
 ![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
 
