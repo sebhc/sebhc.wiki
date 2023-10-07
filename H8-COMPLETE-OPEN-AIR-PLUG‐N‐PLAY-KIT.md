@@ -21,6 +21,16 @@ Although the kit includes everything to get you up and running you'll still need
 * PC H19 EMULATOR for [PC](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-x64.zip) / [Mac](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-OSX.zip) to communicate with the H8
 * You most likely will want a 2nd USB-to-Serial port adapter so you can plug it into port 340Q to use with H8DIMGR. This will allow you to create disks from the large library of disk images. I recommend this one which is also the same one that comes with the kit: [USB-to-RS232](https://www.amazon.com/Adapter-Chipset%EF%BC%8CDB9-Serial-Converter-Windows/dp/B0759HSLP1)<br>
 
+### INSTALL STEPS
+The H8-2023 COMPLETE OPEN AIR PLUG-N-PLAY KIT is expanded from the H8-Z80 PLUG-N-PLAY KIT. Follow the steps for the H8-Z80 PLUG-N-PLAY KIT to install the cards and to make a backup of the floppy disk.<br>
+[H8 Z80 INSTALL STEPS](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-INSTALL)<br>
+
+With the open air kit I found it easier to install the cards with the backplane on a flat surface:<br>
+![CARD INSTALL](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3235.jpg)<br>
+
+Once cards are plugged in roll the backplane so the cards are upright then plug in the front panel:<br>
+![FRONT PANEL PLUGGED IN](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3236.JPG)<br>
+
 ### H8-FP FRONT PANEL
 BOARD LAYOUT<br>
 ![H8-FP LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-LAYOUT.png)<br>
