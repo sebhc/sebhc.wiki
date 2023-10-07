@@ -96,6 +96,11 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [WH8 OPERATION SERVICE MANUAL SCHEMATIC - FRONT PANEL AND 8080 CPU (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/WH8%20Operation-Service%20Manual%20Schematic%20Part%20595-2149-01.pdf)<br>
 [HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2_20230303_0001.pdf)<br>
 [HA8-3 COLOR GRAPHICS CARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-3-20230221.pdf)<br>
+##### H9 TERMINAL
+[H9 ASSEMBLY MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H9/H9%20Video%20Terminal%20Assembly%20Manual%20Part%20595-1996-04.pdf)<br>
+[H9 OPERATION MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H9/H9%20Video%20Terminal%20Operation%20Manual%20Part%20595-2017-03.pdf)<br>
+[24 LINE MOD](https://github.com/sebhc/sebhc/blob/master/wiki/H9/Heathkit%20H9%2024-Line%20Display%20Mod.pdf)<br>
+[LOWER CASE MOD](https://github.com/sebhc/sebhc/blob/master/wiki/H9/Heathkit%20H9%20Lower%20Case%20Mod.pdf)
 ##### H29 TERMINAL
 [H29 ASSEMBLY MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-ASSEMBLY.pdf)<br>
 [H29 OPERATION MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H29-OPERATIONS-MANUAL_20230305_0001.pdf)<br>
