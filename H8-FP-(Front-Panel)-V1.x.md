@@ -59,6 +59,12 @@ HEX VALUES FOR THE LED ELEMENTS
 +--01--+
 20    08
 +--10--+  80
+
+MVI     A,1     ; SELECT DIGIT 1 THRU 9
+OUT     DIGP
+MVI     A,01H   ; SELECT ELEMENT 01
+CMA             ; INVERT IT
+OUT     SEGP    ; TURN IT ON
 ```
 
 ```
