@@ -53,6 +53,15 @@ INP 360Q
 LEDs will work up to 8MHz with the default MC14040 at IC103 or 16MHz if you change IC103 to a 74HCT4040. The following code will display the raw keypad keycodes to the 9 LEDs on the front panel.
 
 ```
+HEX VALUES FOR THE LED ELEMENTS
++--02--+
+40    04
++--01--+
+20    08
++--10--+  80
+```
+
+```
 KEYP	EQU	360Q
 DIGP	EQU	360Q
 SEGP	EQU	361Q
