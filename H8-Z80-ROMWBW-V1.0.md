@@ -10,6 +10,10 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 
 [RomWBW ROM image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_STD-3.2.1.zip) for Heathkit H8 (V3.2.1 512K 39SF040 H8-4 SERIAL I/O at 115,200 baud)
 
+[RomWBW User's Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf)<br>
+[RomWBW ROM Applications Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20ROM%20Applications.pdf)<br>
+[RomWBW OS Applications Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20Applications.pdf)
+
 ![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
 
 Assembled board front mount with cable<br>
