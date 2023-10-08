@@ -29,7 +29,7 @@ The H8-2023 COMPLETE OPEN AIR PLUG-N-PLAY KIT is expanded from the H8-Z80 PLUG-N
 With the open air kit I found it easier to install the cards with the backplane on a flat surface:<br>
 ![CARD INSTALL](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3235.jpg)<br>
 
-Once cards are plugged in roll the backplane so the cards are upright then plug in the front panel:<br>
+Once cards are plugged in roll the backplane so the cards are upright then plug in the front panel. As shown on the Z80 INSTALL page don't forget to plug in the 5 pin ribbon cable from the back of the front panel (5 pin connector) to the Z80 card (5 pin connector):<br>
 ![FRONT PANEL PLUGGED IN](https://github.com/sebhc/sebhc/blob/master/wiki/H8-OPEN-AIR-PnP/IMG_3236.JPG)<br>
 
 ### H8-FP FRONT PANEL
