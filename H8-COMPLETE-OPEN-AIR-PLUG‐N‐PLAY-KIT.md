@@ -1,4 +1,5 @@
-Les Bird's H8 COMPLETE OPEN AIR PLUG-N-PLAY KIT
+Les Bird's H8 COMPLETE OPEN AIR PLUG-N-PLAY KIT<br>
+lesbird65@gmail.com
 
 ### DESCRIPTION
 The H8 COMPLETE OPEN AIR Plug-n-Play Kit contains all boards needed for a fully operational H8 computer. The kit consists of the following items:
