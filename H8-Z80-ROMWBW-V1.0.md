@@ -26,3 +26,25 @@ Alternate method to build so can mount CF to IDE adapter to the back of the card
 ![RomWBW Z80 rear mount 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3047.jpg)<br>
 
 Gerbers [H8 Z80 ROMWBW IDE V1.0R3 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R3-GERBERS.zip)<br>
+
+### COMPACT FLASH CONFIGURATION
+First you should read the RomWBW User's Guide which will explain everything I'm about to tell you.<br>
+<br>
+The CF card should be recognized as disk #2 as shown below:<br>
+![DISK CONFIG](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-1.png)<br>
+The CF card has a CP/M partition and a FAT32 partition. When connected to your PC you may be prompted to format the unrecognized partition, don't do that. You can copy files to and from the FAT32 partition from your PC and then access them when you boot CP/M.
+
+I recommend booting into ZSDOS as shown below:<br>
+![ZSDOS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-2.png)<br>
+
+Access the FAT32 partition from ZSDOS as shown below:<br>
+![FAT32 CPM](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-3.png)<br>
+
+On the CF card in the FAT32 partition should be a folder called HRUN which is the HDOS emulator that runs under CP/M. Copy the files to USER 5 as shown below:<br>
+![FAT COPY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-4.png)<br>
+
+Also on the CF card are all the HUG software disks that I had in my collection. These are in the HUG folder on the FAT32 partition. You can copy HDOS files to the USER 5 folder and run them using the HRUN HDOS emulator as shown below:<br>
+![HRUN1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-5.png)<br>
+
+![HRUN2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-6.png)<br>
+
