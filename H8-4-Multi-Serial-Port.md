@@ -1,4 +1,6 @@
 ## H8-4 SERIAL PORT CARD
+Issues with certain brands of 16550 chips. I recommend using GM16550s as opposed to any of the 16550AN or 16550BN chips. The 16550AN/BN chips will not work. You can get GM16550 from this link (5 for about $10): https://www.ebay.com/itm/392579738892
+
 NEW VERSION (2023)<br>
 ![H8-4 V2.2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-4/H8-4-V2.2R1.png)<br>
 ![XRAY VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/H8-4/H8-4-V2.2R1-XRAY.png)<br>
