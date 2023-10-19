@@ -48,6 +48,7 @@ On the CF card in the FAT32 partition should be a folder called HRUN which is th
 Also on the CF card are all the HUG software disks that I had in my collection. These are in the HUG folder on the FAT32 partition. You can copy HDOS files to the USER 5 folder and run them using the HRUN HDOS emulator as shown below:<br>
 ![HRUN1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-5.png)<br>
 
+Here I copied SPACEWAR.ABS from HUG disk 885-1029 to the CP/M computer so I can run it in the HDOS emulator:<br>
 ![HRUN2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-6.png)<br>
 
 ### QUICKLY COPYING FILES TO/FROM PC
