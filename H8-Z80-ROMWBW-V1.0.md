@@ -63,3 +63,5 @@ In my H19 terminal you'll be prompted to enter a file name when the transfer is 
 
 The same process can be used to transfer from PC to CP/M by using "XM R FILENAME.EXT" and then in my emulator press F12 and 'S' to send a file via Xmodem<br>
 
+If you have several files to send to the CP/M computer zip them up on the PC then send the zipped file to the CP/M computer via Xmodem. When done you can unzip the file on the CP/M computer by typing "UNZIP FILENAME /E". The '/E' option tells unzip to extract the files.
+
