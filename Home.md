@@ -27,6 +27,10 @@ Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master
 ##### HA-8-3 DEV DISKS
 HDOS 2 with ASM and PIE (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/0HDOS-2-0-ASM-SYSTEM-1S40T_0095491A.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/H8DCATALOG-HA-8-3-BOOT.TXT)<br>
 DATA disk with all ACM and ASM source code files [H17 400K](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/HA-8-3-COLOR-GRAPHICS-BOARD-DISTRIBUTION-SOFTWARE-VER-1-0_006F4FC7.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/H8DCATALOG-HA-8-3-DATA.TXT)
+
+[KALEIDO](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/KALEIDO.zip) HDOS demo converted to run in CP/M<br>
+[BARS](https://github.com/sebhc/sebhc/blob/master/wiki/HA-8-3/BARS.zip) color bars converted to run in CP/M<br>
+
 ##### C80 WORKING DISKS
 C80 V3.1 HDOS SYSTEM DISK (100K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-SYSTEM-DISK_04371172.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/H8DCATALOG-C80-SYSTEM.TXT) - Bootable disk with C80 V3.1 and PIE<br>
 C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/HDOS-C80-DATA-DISK_047B404D.H8D) / [CONTENTS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/WALTBILOFSKY/H8DCATALOG-C80-DATA.TXT) - Data disk with include files, libs and tools
