@@ -41,6 +41,7 @@ There are other operating systems on other slices. Slice 0, for example, has CP/
 Access the FAT32 partition from ZSDOS as shown below:<br>
 ![FAT32 CPM](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-3.png)<br>
 
+### HRUN
 On the CF card in the FAT32 partition should be a folder called HRUN which is the HDOS emulator that runs under CP/M. Copy the files to USER 5 as shown below:<br>
 ![FAT COPY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-4.png)<br>
 
@@ -48,4 +49,17 @@ Also on the CF card are all the HUG software disks that I had in my collection. 
 ![HRUN1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-5.png)<br>
 
 ![HRUN2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-6.png)<br>
+
+### QUICKLY COPYING FILES TO/FROM PC
+To quickly copy files to and from your PC use Xmodem. At 115,200 baud the transfer is usually pretty quick.<br>
+To send a file to the PC use "XM S FILENAME.EXT":<br>
+![XM-1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/XM-S-PACMAN83.png)<br>
+
+Then in your terminal program choose the option to receive a file via Xmodem. In my H19 emulator you can press F12 to pull up the menu then press 'R' to receive an Xmodem file:<br>
+![XM-2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/XM-S-PACMAN83-2.png)<br>
+
+In my H19 terminal you'll be prompted to enter a file name when the transfer is done. Type it in and hit ENTER and the file will be saved to your desktop.<br>
+![XM-3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/XM-S-PACMAN83-3.png)<br>
+
+The same process can be used to transfer from PC to CP/M by using "XM R FILENAME.EXT" and then in my emulator press F12 and 'S' to send a file via Xmodem<br>
 
