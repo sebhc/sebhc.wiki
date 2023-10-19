@@ -5,6 +5,8 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
 
+[Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) for writing disk images to a CF card (local copy)
+
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [Humongous CP/M software archive](http://cpmarchives.classiccmp.org/)<br>
 
