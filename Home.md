@@ -1,5 +1,7 @@
 See [this page](https://github.com/sebhc/sebhc/wiki/How-To-Contribute) to learn how to contribute to the Wiki
 
+Contact me: [lesbird65@gmail.com](mailto:lesbird65@gmail.com)
+
 ### [SEBHC](https://sebhc.github.io/sebhc/index.html) (Society of Eight Bit Heathkit Computerists)
 
 Log in to [DISCORD](https://discord.gg/v84NtPVZa8) for help and real time discussions
