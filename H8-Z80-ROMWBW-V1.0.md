@@ -28,7 +28,7 @@ Alternate method to build so can mount CF to IDE adapter to the back of the card
 Gerbers [H8 Z80 ROMWBW IDE V1.0R3 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R3-GERBERS.zip)<br>
 
 ### COMPACT FLASH CONFIGURATION
-First you should read the RomWBW User's Guide which will explain everything I'm about to tell you.<br>
+First you should read the [RomWBW User Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf) which will explain everything I'm about to tell you.<br>
 <br>
 The CF card should be recognized as disk #2 as shown below:<br>
 ![DISK CONFIG](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-SCN-1.png)<br>
