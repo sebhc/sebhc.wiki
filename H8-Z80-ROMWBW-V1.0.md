@@ -13,9 +13,11 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [RomWBW ROM images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip) includes all V3.2.1 ROM images for the Heathkit H8 (FP, FP9600, STD, STD9600). See included TXT file for details<br>
 [RomWBW CF disk image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hd1k_combo.zip) V3.2.1 bootable operating systems<br>
 
-[RomWBW User's Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf)<br>
-[RomWBW ROM Applications Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20ROM%20Applications.pdf)<br>
-[RomWBW OS Applications Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20Applications.pdf)
+### MANUALS
+[RomWBW User Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20User%20Guide.pdf)<br>
+[RomWBW ROM Applications Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20ROM%20Applications.pdf)<br>
+[RomWBW OS Applications Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20Applications.pdf)<br>
+[RomWBW System Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20System%20Guide.pdf)<br>
 
 ### UCSD P-System
 [UCSD P-System](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys.zip) CF disk image. Write this to a CF card then boot by typing "2" and pressing enter from the RomWBW boot loader prompt.<br>
