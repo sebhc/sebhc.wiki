@@ -4,7 +4,7 @@ Contact me: [lesbird65@gmail.com](mailto:lesbird65@gmail.com)
 
 ### [SEBHC](https://sebhc.github.io/sebhc/index.html) (Society of Eight Bit Heathkit Computerists)
 
-Log in to [DISCORD](https://discord.gg/v84NtPVZa8) for help and real time discussions
+Log in to [DISCORD](https://discord.gg/TBXhxGdZdR) for help and real time discussions
 
 Mission is to extend the life of the original Heathkit computers by:
 * [Preserving as much software](https://sebhc.github.io/sebhc/software.html) as possible
