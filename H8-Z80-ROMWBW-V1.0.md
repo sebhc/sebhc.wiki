@@ -20,7 +20,7 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [RomWBW System Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20System%20Guide.pdf)<br>
 
 ### UCSD P-System
-[UCSD P-System](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys.zip) CF disk image. Write this to a CF card then boot by typing "2" and pressing enter from the RomWBW boot loader prompt.<br>
+[UCSD P-System](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys2.zip) CF disk image. Write this to a CF card then boot by typing "2" and pressing enter from the RomWBW boot loader prompt.<br>
 [UCSD P-System Manual PDF](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/UCSD%20p-System%20Users%20Manual.pdf)<br>
 
 ### PCB
