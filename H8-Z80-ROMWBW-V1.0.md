@@ -20,7 +20,10 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [RomWBW System Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20System%20Guide.pdf)<br>
 
 ### UCSD P-System
-[UCSD P-System](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys2.zip) CF disk image. Write this to a CF card then boot by typing "2" and pressing enter from the RomWBW boot loader prompt.<br>
+Write one of the following images to a CF card then boot by typing "2" and pressing enter at the boot loader prompt<br>
+[UCSD P-System](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys.zip) Wayne Warthen's original VT100 version<br>
+[UCSD P-System 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psys2.zip) removed VT100 hack from the PSYS BIOS<br>
+[UCSD P-System H19](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psysh19.zip) configured to run on H19 terminal by Glenn F. Roberts<br>
 [UCSD P-System Manual PDF](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/UCSD%20p-System%20Users%20Manual.pdf)<br>
 
 ### PCB
