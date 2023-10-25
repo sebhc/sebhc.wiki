@@ -28,6 +28,10 @@ Write one of the following images to a CF card then boot by typing "2" and press
 [UCSD P-System H19](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/psysh19.zip) configured to run on H19 terminal by Glenn F. Roberts<br>
 [UCSD P-System Manual PDF](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/UCSD%20p-System%20Users%20Manual.pdf)<br>
 
+### SCHEMATICS
+[512K RAM ROM](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/512kROMRAM.pdf) from the RC2014 schematic<br>
+[IDE INTERFACE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/RC2014-IDE-8255.pdf) from the RC2014 IDE schematic<br>
+
 ### PCB
 ![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
 
