@@ -10,7 +10,7 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [Humongous CP/M software archive](http://cpmarchives.classiccmp.org/)<br>
 
-[PIE 1.6 FULL SCREEN EDITOR](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/PIE-16.zip) for the H19/H89
+[PIE 1.5 FULL SCREEN EDITOR](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/PIE-16.zip) for the H19/H89
 
 [RomWBW ROM images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip) includes all V3.2.1 ROM images for the Heathkit H8 (FP, FP9600, STD, STD9600). See included TXT file for details<br>
 [RomWBW CF disk image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hd1k_combo.zip) V3.2.1 write this image to a compact flash card and boot to any of the OSes on it<br>
