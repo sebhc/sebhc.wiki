@@ -127,6 +127,8 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS_20230304_0001.pdf)<br>
 ##### SIGMASOFT AND SYSTEMS
 [THE INTERACTIVE GRAPHICS CONTROLLER (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/The%20Interactive%20Graphics%20Controller%20Users%20Manual.pdf)<br>
+##### TRIONYX ELECTRONICS
+[TRIONYX](https://github.com/sebhc/sebhc/tree/master/wiki/DOCUMENTS/TRIONYX#readme) DOCUMENTATION FOLDER
 
 ## UPDATED HA8-6 SCHEMATIC
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
