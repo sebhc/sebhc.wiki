@@ -11,6 +11,8 @@ Mission is to extend the life of the original Heathkit computers by:
 * [Preserving as much documentation](https://sebhc.github.io/sebhc/documentation.html) as possible
 * [Reproducing and modernizing as much hardware](https://sebhc.github.io/sebhc/pcbs/pcbs.html) as possible
 
+H8D Utility
+
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
 Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0)<br>
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
