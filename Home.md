@@ -153,8 +153,18 @@ H8 IS UP AND RUNNING TEST - [TXT](https://github.com/sebhc/sebhc/blob/master/wik
 H8DUtility 2 with Darrell Pelan mods [Exe WinX64](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUtility.zip) - [Src](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUtilitySrc.zip)<br>
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
-HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
 H8DUtility 4 - New as of 11/22/2023 [WinX64](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUTILITY4x64.zip)<br>
+* add/del files to any image (HDOS and CP/M)
+* add/del disk images from library
+* duplicate disk images in library (create a copy)
+* save-as disk images (save a copy with new name)
+* re-label HDOS disk images
+* extract files to desktop folder
+* view disk images in HEX
+* send/recv disk images to port 340Q
+* CP/M files managed by included CP/M tools utilities
+
+HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
 ## H8DIMGR
 H8DIMGR source code GitHub [8080 ASM](https://github.com/lesbird/H8DIMGR)<br>
 HDOS BOOT DISK WITH ASM [0HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/0HDOS-2-0-ASM-SYSTEM-1S40T_02564D09.H8D)<br>
