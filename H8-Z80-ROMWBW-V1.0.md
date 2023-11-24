@@ -10,6 +10,8 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [Humongous CP/M software archive](http://cpmarchives.classiccmp.org/)<br>
 
+[SETSPD.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/SETSPD.zip) software speed set program for boards R6 and higher with built-in software selectable speed settings<br>
+
 [PIE 1.5 FULL SCREEN EDITOR](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/PIE-16.zip) for the H19/H89<br>
 [H19 GAMES](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/GAMES.zip) for RomWBW<br>
 
