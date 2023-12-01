@@ -171,6 +171,9 @@ HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wik
 H8DIMGR source code GitHub [8080 ASM](https://github.com/lesbird/H8DIMGR)<br>
 HDOS BOOT DISK WITH ASM [0HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/0HDOS-2-0-ASM-SYSTEM-1S40T_02564D09.H8D)<br>
 HDOS DATA DISK WITH SOURCE FILES 2S80T [1HDOS](https://github.com/sebhc/sebhc/blob/master/software/H8DIMGR/1HDOS-2-0-ASM-DEV-FILES-2S80T_0280DC9E.H8D)<br>
+## H89LDR by Dwight Elvey
+Disk image utility by Dwight Elvey. Use this for systems with an H8-5. Works best with DOS based PCs.<br>
+[H89LDR.ZIP](https://sebhc.github.io/sebhc/software/Utilities/H89LDR9.zip) / [DOCUMENTATION](https://sebhc.github.io/sebhc/software/Utilities/H89LDR9_README.TXT)<br>
 ## H19/H89 EMULATOR
 H19 Emulator [Win x64](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-x64.zip) - [macOS](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-OSX.zip)<br>
 H89 Emulator [Win x64](https://drive.google.com/file/d/1YX8RkTjk5FoRBjb042UCOVTpVowaDEUS/view?usp=sharing) - [Linux x64](https://drive.google.com/file/d/1h3z85AhV4UQaVv7SxAS1h_maQks-7-NL/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1oOrebWZIn25zHgRi1Q3yQLkxgjKuaLif/view?usp=drive_link)<br>
