@@ -11,7 +11,7 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 [Humongous CP/M software archive](http://cpmarchives.classiccmp.org/)<br>
 
 [SETSPD.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/SETSPD.zip) software speed set program for Heath RomWBW boards that have software selectable speed control (V1.0R6+ and RS232 V1.0R2+)<br>
-[SPEEDTST.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/SPEEDTST.zip) a simple speed tester. Counts up a 32bit integer until 256 ticks (512ms) have elapsed and then displays the results<br>
+[SPEEDTST.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/SPEEDTST.zip) a simple speed tester. Counts up a 32bit integer until 256 ticks (512ms) have elapsed and then displays the results (16MHZ=27xxxH, 8MHZ=13xxxH, 4MHZ=9xxxH, 2MHZ=4xxxH)<br>
 
 [PIE 1.5 FULL SCREEN EDITOR](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/PIE-16.zip) for the H19/H89<br>
 [H19 GAMES](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/GAMES.zip) for RomWBW<br>
