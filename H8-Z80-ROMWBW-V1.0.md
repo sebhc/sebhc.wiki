@@ -5,6 +5,10 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
 
+RS232 VERSION
+* Software selectable speed control (2MHZ, 4MHZ, 8MHZ or 16MHZ)
+* RS232 with 16C550 UART built-in
+
 [Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) for writing disk images to a CF card (local copy)
 
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
@@ -42,6 +46,9 @@ Write one of the following images to a CF card then boot by typing "2" and press
 
 ### PCB
 ![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
+
+<b>RS232 VERSION</b><br>
+![ROMWBW RS232](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-IDE-RS232-V10R3.png)
 
 Assembled board front mount with cable<br>
 ![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3039.jpg)<br>
