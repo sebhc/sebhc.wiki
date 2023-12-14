@@ -5,7 +5,7 @@ Details and assembly guide: <a href="https://sebhc.github.io/sebhc/pcbs/H8-FP_Co
 <br>
 New 1.2R1 2023 version with flex cable to backplane<br>
 ![H8-FP-V12R1-FLEX-CABLE](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12R2.png)<br>
-[H8-FP-V1.2R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12R1-Gerbers.zip)<br>
+[H8-FP-V1.3R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1-Gerbers.zip)<br>
 
 Adapter board for the V1.2R1 front panel to backplane<br>
 ![H8-FP-V12R1 TO BACKPLANE ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter.png)<br>
