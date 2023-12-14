@@ -58,7 +58,7 @@ Alternate method to build so can mount CF to IDE adapter to the back of the card
 ![RomWBW Z80 CF IDE rear mount](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3046.jpg)<br>
 ![RomWBW Z80 rear mount 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3047.jpg)<br>
 
-Gerbers [H8 Z80 ROMWBW IDE V1.0R3 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R3-GERBERS.zip)<br>
+Gerbers [H8 Z80 ROMWBW IDE/RS232 V1.0R4 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-RS232-V10R4-GERBERS.zip)<br>
 
 ### COMPACT FLASH CONFIGURATION
 First you should read the [RomWBW User Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf) which will explain everything I'm about to tell you.<br>
