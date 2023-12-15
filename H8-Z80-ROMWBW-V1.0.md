@@ -22,7 +22,7 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 
 [C80 V3.1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/C80V31.zip) for CP/M with long/float libraries<br>
 
-[RomWBW ROM images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip) includes all V3.2.1 ROM images for the Heathkit H8 (FP, FP9600, STD, STD9600). See included TXT file for details<br>
+[RomWBW ROM images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip) includes all V3.2.1 ROM images for the Heathkit H8 (FP, FP9600). See included TXT file for details<br>
 [RomWBW CF disk image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hd1k_combo.zip) V3.2.1 write this image to a compact flash card and boot to any of the OSes on it<br>
 
 [RomWBW HEATH_FP](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hbios_rom_heathfp.lst) memory layout text file
