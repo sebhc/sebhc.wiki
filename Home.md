@@ -43,6 +43,8 @@ C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/
 ##### Darrell Pelan H19 Keycaps for 3D Printing
 [Function Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19FUNCTIONKEYCAP.stl)<br>
 [Standard Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19KEYCAP.stl)
+##### theGhoul's H8 Mounting Bracket for 3D Printing
+[H8 Mounting Bracket (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/Heathkit_H8_Bracket.stl)
 ## FLOPPY DISKS
 ##### 5.25 Soft Sector
 Coleman's Military Surplus [50 Bulk](https://colemans.com/floppy-disks-50-disks) - $25 / [100 Bulk](https://colemans.com/floppy-disk-100-disks) - $40 / [500 Bulk](https://colemans.com/5-1-4-in-floppy-disks-500-disks) - $150<br>
