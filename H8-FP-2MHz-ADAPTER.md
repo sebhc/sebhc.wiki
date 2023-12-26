@@ -15,3 +15,6 @@ On a LES BIRD or NORBERTO front panel the installation looks like this:<br>
 
 A close up shows the orientation of the adapter in the IC103 socket:<br>
 ![H8FP2MHZ-4](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP2MHZ/H8FPLESBIRDCLOSEUP.jpg)<br>
+
+[GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP2MHZ/H8FP-2MHZ-ADAPTER-GERBERS.zip) for 2MHZ FP ADAPTER<br>
+
