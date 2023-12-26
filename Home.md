@@ -310,6 +310,8 @@ HDOS MBASIC [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIC
 ##### FORTRAN-80
 HDOS FORTRAN-80 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-80-COPYRIGHT-C-BY-MICROSOFT-1980-890-08-0_008747EE.H8D)<br>
 HDOS FORTRAN SAMPLE PROGRAMS [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/HDOS-FORTRAN-SAMPLE-PROGRAMS-890-60-0_006CF0C4.H8D)
+##### COBOL-80
+CP/M COBOL-80 [H17 ZIP - 5 IMAGES](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/cobol80-update.zip)
 ### MIX SOFTWARE
 ##### MIX C COMPILER
 CP/M MIX C V2.0.1 DISK 1 DSDD [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIX/CPM-MIX-C-COMPILER-V201-DISK1-SN2406041488411-DSDD_01E6D32D.H37)<br>
