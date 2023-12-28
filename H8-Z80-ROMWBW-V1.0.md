@@ -32,22 +32,22 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 Due to the way RomWBW works along with the constant memory paging the H8 front panel works a bit differently then it does with the standard Heath flavor Z80 CPU board. The new front panel is always active so you can switch to view different CPU registers at any time, just press a key to view a register (see below). There are 2 memory paging locations when running RomWBW. There's the application memory location and there's the interrupt memory location. When the front panel is being serviced the active memory location is the interrupt page. Due to this we cannot switch to the application page so when you view a memory location you are viewing the contents of the interrupt service page, not the application memory page. This is not very useful but for now that is the way it works. What is useful though is being able to switch the CPU speed on-the-fly. At any time you can switch to the CPU speed register (press 7 on the keypad) and use the +/- keys to increase/decrease the CPU speed.
 
 ```
-Front panel keys:<br>
-0 - no action<br>
-1 - view the SP (stack pointer) register<br>
-2 - view the AF register pair<br>
-3 - view the BC register pair<br>
-4 - view the DE register pair<br>
-5 - view the HL register pair<br>
-6 - view the PC (program counter) register<br>
-7 - view the CPU speed register (use +/- to increase/decrease the CPU speed)<br>
-8 - no action<br>
-9 - enter debug mode (keep pressing to cycle through modes)<br>
-+ - next register pair or increase CPU speed<br>
-- - prev regsiter pair or decrease CPU speed<br>
-* - toggle front panel display<br>
-/ - no action<br>
-. - view a memory location (use keypad to enter a memory location in octal)<br>
+Front panel keys:
+0 - no action
+1 - view the SP (stack pointer) register
+2 - view the AF register pair
+3 - view the BC register pair
+4 - view the DE register pair
+5 - view the HL register pair
+6 - view the PC (program counter) register
+7 - view the CPU speed register (use +/- to increase/decrease the CPU speed)
+8 - no action
+9 - enter debug mode (keep pressing to cycle through modes)
++ - next register pair or increase CPU speed
+- - prev regsiter pair or decrease CPU speed
+* - toggle front panel display
+/ - no action
+. - view a memory location (use keypad to enter a memory location in octal)
 ```
 
 ### MANUALS
