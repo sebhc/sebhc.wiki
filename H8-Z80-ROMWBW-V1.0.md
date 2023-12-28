@@ -1,6 +1,6 @@
 Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 16MHz
-* 115,200 baud on a H8-4
+* Up to 115,200 baud on a H8-4
 * 512K ROM
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
@@ -75,13 +75,23 @@ Write one of the following images to a CF card then boot by typing "2" and press
 
 [GERBERS RS232 V1.0R4 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-RS232-V10R4-GERBERS.zip)<br>
 
-Assembled board front mount with cable<br>
-![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3039.jpg)<br>
-![RomWBW Z80 V1.0R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3038.jpg)<br>
+RS232 VERSION FRONT VIEW ASSEMBLED<br>
+![ROMWBW RS232 FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-RS232-FRONT-ASSEMBLED.jpg)<br>
 
-Alternate method to build so can mount CF to IDE adapter to the back of the card<br>
-![RomWBW Z80 CF IDE rear mount](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3046.jpg)<br>
-![RomWBW Z80 rear mount 2](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/IMG_3047.jpg)<br>
+RS232 VERSION REAR VIEW ASSEMBLED<br>
+![ROMWBW REAR VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-RS232-REAR-CFCARD.jpg)<br>
+
+RS232 VERSION INSTALLED<br>
+![ROMWBW INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-RS232-INSTALLED.jpg)<br>
+
+<b>CLOCK LEDS on RS232 VERSION</b><br>
+
+```
+ ON +  ON = 16MHZ
+ ON + OFF =  8MHZ
+OFF +  ON =  4MHZ
+OFF + OFF =  2MHZ
+```
 
 ### COMPACT FLASH CONFIGURATION
 First you should read the [RomWBW User Guide](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf) which will explain everything I'm about to tell you.<br>
