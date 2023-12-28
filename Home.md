@@ -128,6 +128,7 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [GRAPH-PAC II (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPH-PAC-II-Documentation.pdf)<br>
 ##### MICROSOFT
 [BASIC-80](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-BASIC-80_20230306_0001.pdf)<br>
+[COBOL-80](https://drive.google.com/file/d/1t3QL_4i0T3kT8HhcuQ0tq-9h-AkPOR9o/view?usp=sharing)<br>
 ##### NORTHWEST DIGITAL SYSTEMS
 [GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS_20230304_0001.pdf)<br>
 ##### SIGMASOFT AND SYSTEMS
