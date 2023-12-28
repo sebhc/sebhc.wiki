@@ -129,6 +129,9 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 ##### MICROSOFT
 [BASIC-80](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-BASIC-80_20230306_0001.pdf)<br>
 [COBOL-80](https://drive.google.com/file/d/1t3QL_4i0T3kT8HhcuQ0tq-9h-AkPOR9o/view?usp=sharing)<br>
+[FORTRAN-80 CP/M](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-FORTRAN-80-CP-M-Part-595-2540-04.pdf)<br>
+[FORTRAN-80 HDOS](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-FORTRAN-80-HDOS-Part-595-2435.pdf)<br>
+[FORTRAN-80 HDOS REFERENCE](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/MICROSOFT-FORTRAN-80-HDOS-Reference-Summary-Part-597-2174.pdf)<br>
 ##### NORTHWEST DIGITAL SYSTEMS
 [GRAPHICS-PLUS FOR H89 (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/GRAPHICS-PLUS_20230304_0001.pdf)<br>
 ##### SIGMASOFT AND SYSTEMS
