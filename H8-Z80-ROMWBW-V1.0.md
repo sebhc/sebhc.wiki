@@ -50,6 +50,42 @@ Front panel keys:
 . - view a memory location (use keypad to enter a memory location in octal)
 ```
 
+<b>SOFTWARE SPEED CONTROL</b>
+The RS232 version of the RomWBW board includes software speed control. What this means is you can adjust the speed of the CPU via software or by using the H8 front panel. The speed can be switched on-the-fly between 2, 4, 8 and 16MHZ. Use the SETSPD utility to change the speed via the command line.
+
+Sometimes it is necessary to force the board to a certain speed when running applications. Here's an example of how to switch the speed down to 8MHZ in an application and then restoring it back to the original speed upon exit:
+
+```
+
+SPDLOC  EQU     0FFECH  ; SHADOW VALUE STORED HERE
+SPDADR  EQU     30H
+.
+* SOMEWHERE AT THE BEGINNING OF THE APPLICATION
+        CALL    SETSPD
+.
+.
+.
+EXIT    EQU     $
+        CALL    RSTSPD
+* EXIT TO CP/M
+.
+.
+SETSPD	EQU	$
+	LDA	SPDLOC
+	STA	SPDVAL
+	MVI	A,1     ; 0=16MHZ, 1=8MHZ, 2=4MHZ, 3=2MHZ
+SETSPD1 EQU	$
+	STA	SPDLOC
+	OUT	SPDADR
+	RET
+RSTSPD	EQU	$
+	LDA	SPDVAL
+	JMP	SETSPD1
+*
+SPDVAL  DB      0       ; STORE SAVED VALUE HERE
+
+```
+
 ### MANUALS
 [RomWBW User Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20User%20Guide.pdf)<br>
 [RomWBW ROM Applications Guide](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/MANUALS/RomWBW%20ROM%20Applications.pdf)<br>
