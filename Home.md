@@ -308,7 +308,8 @@ CP/M SUPERSORT DISK 1 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISK
 CP/M SUPERSORT DISK 2 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROPRO/CPM-SUPERSORT-DISK2-SN00023596-2-02_01AC8183.H37)
 ### MICROSOFT
 ##### BASIC80
-CP/M BASIC-80 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/CPM-BASIC80-SN000-00013630-0-04_010E647C.H37)
+CP/M BASIC-80 [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/CPM-BASIC80-SN000-00013630-0-04_010E647C.H37)<br>
+CP/M BASIC-80 [H17 ZIP 2 DISKS](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/CPM-BASIC80-H17.zip)<br>
 ##### MBASIC
 HDOS MBASIC [H17](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MICROSOFT/MBASIC-COPYRIGHT-C-1979-BY-MICROSOFT_007A9467.H8D)
 ##### FORTRAN-80
