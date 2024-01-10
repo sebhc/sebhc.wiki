@@ -9,6 +9,9 @@ RS232 VERSION
 * Software selectable speed control (2MHZ, 4MHZ, 8MHZ or 16MHZ)
 * RS232 with 16C550 UART built-in
 
+**H8 2MHZ FRONT PANEL ADAPTER**<br>
+Along with your RomWBW CPU board you should have also received a 2MHZ front panel adapter. This adapter will allow your H8 front panel to work at speeds higher then 2MHZ. See this page for more: https://github.com/sebhc/sebhc/wiki/H8-FP-2MHz-ADAPTER
+
 [Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) for writing disk images to a CF card (local copy)
 
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
