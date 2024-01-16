@@ -1,7 +1,9 @@
 ### HSFE
 The <b>HSFE</b> was designed by our very own Chris Elmquist. The purpose is to emulate hard-sector pulses when using 3.5in floppy drives. Since all 3.5in disks are soft-sector there are no sector holes so the HSFE simulates these holes so the controller card thinks it is reading/writing to a hard-sector disk.
 
-See the documentation here: [HSFE DOC](https://github.com/sebhc/sebhc/blob/master/wiki/HSFE/hsfe.pdf)
+See the documentation here: [HSFE DOC](https://github.com/sebhc/sebhc/blob/master/wiki/HSFE/hsfe.pdf)<br>
+[FIRMWARE](https://github.com/sebhc/sebhc/blob/master/wiki/HSFE/HSFE-FIRMWARE.zip)<br>
+[GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/HSFE/HSFE-GERBERS-V16.zip)
 
 ![HSFE1](https://github.com/sebhc/sebhc/blob/master/wiki/HSFE/HSFE1.jpg)
 
