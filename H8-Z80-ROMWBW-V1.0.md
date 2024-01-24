@@ -9,6 +9,10 @@ RS232 VERSION
 * Software selectable speed control (2MHZ, 4MHZ, 8MHZ or 16MHZ)
 * RS232 with 16C550 UART built-in
 
+[4GB Compact Flash](https://www.aliexpress.us/item/2255799922748202.html) for $4.30/ea from AliExpress<br>
+[DB9 Ribbon Cable](https://www.amazon.com/Antrader-Serial-Bracket-Motherboard-Adapter/dp/B07FZZ34RD) 6 for $10 from Amazon<br>
+[DB9 Gender Changer](https://www.amazon.com/abcGoodefg-DB9-Changer-Coupler-Adapter/dp/B087BFYZ8L?th=1) 10 for $11.50 from Amazon<br>
+
 **H8 2MHZ FRONT PANEL ADAPTER**<br>
 Along with your RomWBW CPU board you should have also received a 2MHZ front panel adapter. This adapter will allow your H8 front panel to work at speeds higher then 2MHZ. See this page for more: https://github.com/sebhc/sebhc/wiki/H8-FP-2MHz-ADAPTER
 
