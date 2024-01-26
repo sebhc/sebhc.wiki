@@ -1,5 +1,7 @@
 <b>F18A CLONE</b> is a TMS9918 emulator running on a Tang Nano 9K FPGA<br>
 <br>
+[F18A DOCUMENTATION](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A%20documentation.pdf) for accessing the extended features of the F18A FPGA graphics<br>
+<br>
 For details and to download Gerbers see the Github page here: [F18A-CLONE GITHUB](https://github.com/lfantoniosi/tn9k_f18a/tree/main)<br>
 Amazon link for the Tang Nano 9K ($25): [Tang Nano 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T)<br>
 Video from Luis (RenderEng) on how he did it: [YouTube](https://www.youtube.com/watch?v=O00kkVG-j8U)<br>
