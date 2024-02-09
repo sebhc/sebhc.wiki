@@ -8,6 +8,7 @@ Video from Luis (RenderEng) on how he did it: [YouTube](https://www.youtube.com/
 All V1 Github files zipped up: [F18A Clone Github Main](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/tn9k_f18a-main.zip)<br>
 F18A Clone V1 file stream for Tang Nano 9K: [tn9k_f18a.fs](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/tn9k_f18A.fs)<br>
 GoWin software for programming the Tang Nano 9K: [V1.9.8.11](https://drive.google.com/file/d/1lB1vCNhVgvPf0qITUEax5nn2ccpB3HWh/view?usp=sharing)<br>
+[Beginners Guide (TXT)](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/Programming_Tang_Nano_9K_for_H8-8-3.txt) To Programming the Tang Nano 9K by Joe Travis<br>
 HDMI repeater - this prevents the TV/monitor from powering up the F18 and thus not starting up properly: [HDMI REPEATER](https://www.amazon.com/COWEEN-Repeater-Amplifier-Extender-Transmission/dp/B01GHL72XS/ref=sr_1_3)<br>
 <br>
 Some HDMI TVs will not work with the F18A-CLONE. If you don't see any display from the F18A-CLONE try a different TV or a computer monitor with HDMI input. My 32" Samsung TV would NOT work but my 24" HP monitor works great.<br>
