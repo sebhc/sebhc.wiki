@@ -19,6 +19,7 @@ Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master
 Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR GRAPHICS CLONE<br>
 
 ### KEYCAP STICKERS
+##### H8 FRONT PANEL
 [KEYSTICKERS PNG](https://github.com/sebhc/sebhc/blob/master/archive/README.MD)<br>
 [KEYSTICKERS for pTouch ZIP](https://github.com/sebhc/sebhc/blob/master/archive/Brother%20pTouch%20Keypad%20Labels%208080.zip)
 ### STL FILES FOR 3D PRINTING
