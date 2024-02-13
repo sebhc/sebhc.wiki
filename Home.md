@@ -18,6 +18,19 @@ Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
 Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR GRAPHICS CLONE<br>
 
+### KEYCAP STICKERS
+[KEYSTICKERS PNG](https://github.com/sebhc/sebhc/blob/master/archive/README.MD)<br>
+[KEYSTICKERS for pTouch ZIP](https://github.com/sebhc/sebhc/blob/master/archive/Brother%20pTouch%20Keypad%20Labels%208080.zip)
+### STL FILES FOR 3D PRINTING
+##### Darrell Pelan H19 Keycaps for 3D Printing
+[Function Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19FUNCTIONKEYCAP.stl)<br>
+[Standard Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19KEYCAP.stl)
+##### theGhoul's H8 Mounting Bracket for 3D Printing
+[H8 Mounting Bracket (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/Heathkit_H8_Bracket.stl)
+
+
+***
+
 ##### REMark Magazine
 [REMark Magazines Archive](http://www.vtda.org/pubs/REMark/)
 ##### REMarks Newsletters
@@ -40,11 +53,6 @@ C80 V3.1 HDOS DATA DISK (400K) [H17](https://github.com/sebhc/sebhc/blob/master/
 ##### Douglas Miller Github repos for H8 monitor
 [Z80/Z180](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon/src)<br>
 [8080A](https://github.com/durgadas311/MmsCpm3/tree/master/rom/newmon-80/src)
-##### Darrell Pelan H19 Keycaps for 3D Printing
-[Function Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19FUNCTIONKEYCAP.stl)<br>
-[Standard Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19KEYCAP.stl)
-##### theGhoul's H8 Mounting Bracket for 3D Printing
-[H8 Mounting Bracket (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/Heathkit_H8_Bracket.stl)
 ## FLOPPY DISKS
 ##### 5.25 Soft Sector
 Coleman's Military Surplus [50 Bulk](https://colemans.com/floppy-disks-50-disks) - $25 / [100 Bulk](https://colemans.com/floppy-disk-100-disks) - $40 / [500 Bulk](https://colemans.com/5-1-4-in-floppy-disks-500-disks) - $150<br>
@@ -142,9 +150,6 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 
 ## UPDATED HA8-6 SCHEMATIC
 [HA8-6 SCHEMATIC ERRORS CORRECTED (JPG)](https://github.com/sebhc/sebhc/blob/master/documentation/hardware/H8/HA-8-6%20Z80%20CPU%20Circuit%20Board%20Operation%20and%20Service%20Manual%20Schemtic%20Part%20of%20595-2652.jpg)<br>
-
-## KEYCAP STICKERS
-[KEYSTICKERS](https://github.com/sebhc/sebhc/blob/master/archive/README.MD)<br>
 
 ## DG-80 CPU
 [DG-80 Z80 CPU USERS MANUAL (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/DG80-CPU-USERS-MANUAL_20230304_0001.pdf)<br>
