@@ -26,6 +26,12 @@ Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR 
 ##### Darrell Pelan H19 Keycaps for 3D Printing
 [Function Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19FUNCTIONKEYCAP.stl)<br>
 [Standard Keys (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19KEYCAP.stl)
+##### Crimp Tools for Ribbon Cable Assembly
+[Crimp Tools (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/3D%20Printing/Crimp%20Tools.zip)
+##### H89 Case Hinges, Card Mount Bracket
+[H89 Case Hinges. Card Mount Bracket, (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/3D%20Printing/H89%20Case%20Hinge%2C%20Card%20Bracket.zip)
+##### Gotek Case Mounts for Full Size Slots. Two Goteks in a Half Size Slot
+[Twin Mount Gotek Mounts (New Gotek and Standard OLEDs) (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/3D%20Printing/Twin%20Gotek%20Mounts.zip)
 ##### theGhoul's H8 Mounting Bracket for 3D Printing
 [H8 Mounting Bracket (STL)](https://github.com/sebhc/sebhc/blob/master/wiki/H8/Heathkit_H8_Bracket.stl)
 
