@@ -24,6 +24,7 @@ Along with your RomWBW CPU board you should have also received a 2MHZ front pane
 **LM555 TO TL7705 ADAPTER**<br>
 Your CPU board may include an adapter to convert the LM555 socket to a TL7705 reset controller. The reason for this is that the LM555 was unreliable when powering up the system. Most of the time you would need to do a front panel reset to get the CPU board to initialize properly. This adapter eliminates that issue by rerouting the traces to use a TL7705 as a reset controller. The TL7705 will always power up the CPU board properly. See this page for details: [TL7705 ADAPTER](https://github.com/sebhc/sebhc/wiki/CPU-TL7705-ADAPTER)<br>
 
+**SOFTWARE**<br>
 [Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) for writing disk images to a CF card (local copy)
 
 H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
