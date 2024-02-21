@@ -5,7 +5,7 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
 
-RS232 VERSION
+**RS232 VERSION**
 * Software selectable speed control (2MHZ, 4MHZ, 8MHZ or 16MHZ)
 * RS232 with 16C550 UART built-in
 
