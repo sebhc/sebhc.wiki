@@ -1,6 +1,6 @@
 Multipurpose Z80 CPU board
-* RomWBW mode
-* H8 Z80 mode
+* [RomWBW MODE](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024#romwbw-configuration)
+* [H8 Z80 MODE](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024#h8-z80-configuration)
 * 82C55 IDE port
 * 16550 COM port set to 350Q
 * 512K RAM/ROM
