@@ -342,7 +342,7 @@ CP/M [MTMDM CP/M](https://github.com/sebhc/sebhc/blob/master/software/Modem/mtmd
 HDOS [MTMDM HDOS](https://github.com/sebhc/sebhc/blob/master/software/Modem/mtmdm.abs)
 ##### Disk Image Utility
 Disk Image Utility supports using Flash Floppy or HxC flashed Gotek drives with Heathkit 1980 era computers. <br>
-* Supports the native disk formats using IMG files and allows you to extract and add files from your PC to the disk image file. 
+* Supports the native disk formats using IMG and IMD files. Allows you to extract and add files from your PC to the disk image file. 
 * Supports CP/M, HDOS, and MS-DOS FAT12 formats used by the H-8, H-89, and Z-100. 
 * The zip file includes setup files and a manual
 [Disk Image Utility](https://github.com/DarrellH89/DiskImageUtility/blob/master/DiskUtility/Zip%20Files/DIskImageUtility%20ver%201.2c.zip)
