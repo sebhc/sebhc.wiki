@@ -335,11 +335,17 @@ CP/M COBOL-80 [H17 ZIP - 5 IMAGES](https://github.com/sebhc/sebhc/blob/master/wi
 ##### MIX C COMPILER
 CP/M MIX C V2.0.1 DISK 1 DSDD [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIX/CPM-MIX-C-COMPILER-V201-DISK1-SN2406041488411-DSDD_01E6D32D.H37)<br>
 CP/M MIX C V2.0.1 DISK 2 DSDD [H37](https://github.com/sebhc/sebhc/blob/master/wiki/DISKIMAGES/MIX/CPM-MIX-C-COMPILER-V201-DISK2-SN2406041488411-DSDD_03182B1E.H37)
-### MODEM
+### Micronics Technology (Darrell Pelan)
 ##### Micronics Technology Modem update with Ymodem
 Documentation [MTMDM DOC](https://github.com/sebhc/sebhc/blob/master/software/Modem/Micronics%20Technology%20Modem%20Program.docx)<br>
 CP/M [MTMDM CP/M](https://github.com/sebhc/sebhc/blob/master/software/Modem/mtmdm.com)<br>
 HDOS [MTMDM HDOS](https://github.com/sebhc/sebhc/blob/master/software/Modem/mtmdm.abs)
+##### Disk Image Utility
+Disk Image Utility supports using Flash Floppy or HxC flashed Gotek drives with Heathkit 1980 era computers. <br>
+* Supports the native disk formats using IMG files and allows you to extract and add files from your PC to the disk image file. 
+* Supports CP/M, HDOS, and MS-DOS FAT12 formats used by the H-8, H-89, and Z-100. 
+* The zip file includes setup files and a manual
+[Disk Image Utility](https://github.com/DarrellH89/DiskImageUtility/blob/master/DiskUtility/Zip%20Files/DIskImageUtility%20ver%201.2c.zip)
 ### NEWLINE SOFTWARE
 ### PEACHTREE
 ##### GENERAL LEDGER
