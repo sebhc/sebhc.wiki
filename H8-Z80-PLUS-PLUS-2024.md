@@ -27,7 +27,7 @@ Boots to the RomWBW command prompt. Requires that a RomWBW ROM be installed<br>
 ![RomWBW MODE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-ROMWBW.png)
 
 # H8 Z80 CONFIGURATION
-Boots HDOS or Heath CP/M. Requires that an XCON8 (4k) or PAM37/XCON8 (8K) ROM be installed<br>
+Boots HDOS or Heath CP/M on an H17 hard sector disk. Requires that an XCON8 (4k) or PAM37/XCON8 (8K) ROM be installed<br>
 
 ![H8 Z80 MODE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-Z80MODE.png)
 
