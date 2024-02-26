@@ -15,6 +15,7 @@ Mission is to extend the life of the original Heathkit computers by:
 
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
 Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0)<br>
+Les Bird's [H8 Z80 PLUS PLUS](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024)<br>
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
 Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR GRAPHICS CLONE<br>
 
