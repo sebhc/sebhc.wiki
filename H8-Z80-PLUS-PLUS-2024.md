@@ -14,9 +14,8 @@ RomWBW ROM images [512K IMAGES](https://github.com/sebhc/sebhc/blob/master/wiki/
 * HEATH_FP.rom is set up for 115,200 baud
 * HEATH_FP9600.rom is set up for 9,600 baud
 
-Heath Z80 ROM images [4K and 8K IMAGES](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HEATH-ROMS-20240226.zip)<br>
+Heath Z80 ROM images [4K IMAGE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HEATH-ROMS-20240226.zip)<br>
 * 2732_444-70_XCON8.rom is the XCON8 on a 4K ROM image
-* 444-140-XCON8-PAM37.hex is both PAM37 and XCON8 on an 8K ROM image
 
 # LAYOUT
 ![LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS.png)
@@ -27,7 +26,7 @@ Boots to the RomWBW command prompt. Requires that a RomWBW ROM be installed<br>
 ![RomWBW MODE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-ROMWBW.png)
 
 # H8 Z80 CONFIGURATION
-Boots HDOS or Heath CP/M on an H17 hard sector disk. Requires that an XCON8 (4k) or PAM37/XCON8 (8K) ROM be installed<br>
+Boots HDOS or Heath CP/M on an H17 hard sector disk. Requires that an XCON8 (4k) ROM be installed<br>
 
 ![H8 Z80 MODE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-Z80MODE.png)
 
