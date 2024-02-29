@@ -17,6 +17,9 @@ RomWBW ROM images [512K IMAGES](https://github.com/sebhc/sebhc/blob/master/wiki/
 Heath Z80 ROM images [4K IMAGE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HEATH-ROMS-20240226.zip)<br>
 * 2732_444-70_XCON8.rom is the XCON8 on a 4K ROM image
 
+![Z80PLUSPLUS-FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/Z80PLUSPLUS-FRONT.jpg)<br>
+![Z80PLUSPLUS-FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/Z80PLUSPLUS-REAR.jpg)<br>
+
 # LAYOUT
 ![LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS.png)
 
