@@ -93,6 +93,13 @@ H8 BUSS CONNECTORS - combine these to form 25 pin connectors - 10+15 or 11+15:<b
 [10 PIN ($0.62/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2100)<br>
 [11 PIN ($0.62/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2110)<br>
 [15 PIN ($0.89/EA)](https://www.connectorpeople.com/Connector/MOLEX/2/22-16-2150)<br>
+<b>RomWBW PARTS</b>
+Compact Flash [4GB](https://www.aliexpress.us/item/2255799922748202.html) $4.30/ea AliExpress<br>
+DB9 Ribbon Cable [6 pack](https://www.amazon.com/Antrader-Serial-Bracket-Motherboard-Adapter/dp/B07FZZ34RD) $10 from Amazon<br>
+DB9 Gender Changer [10 pack](https://www.amazon.com/abcGoodefg-DB9-Changer-Coupler-Adapter/dp/B087BFYZ8L?th=1) $11.50 from Amazon<br>
+CF to IDE adapter [AliExpress](https://www.aliexpress.us/item/2251832737632935.html) $1.99/ea - solder header into pin 20 for power<br>
+<b>H8-8-3-F18 GRAPHICS PARTS</b>
+[H8-8-3-F18 PAGE](https://github.com/sebhc/sebhc/wiki/HA-8-3#parts)<br>
 <b>SOURCES</b><br>
 [COMPONENT ONLINE (CANADA - chips/connectors)](https://www.componentonline.com)<br>
 [BRISTOL ELECTRONICS (chips/connectors)](https://www.bristolelectronics.com)<br>
