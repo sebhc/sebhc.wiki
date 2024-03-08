@@ -24,7 +24,7 @@ To build a fully working H8 computer for yourself you will want to get the follo
 [Z80++](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024) - multipurpose Z80 CPU board (H8 and RomWBW supported)<br>
 [H8-FP](https://github.com/sebhc/sebhc/wiki/H8-FP-(Front-Panel)-V1.x) - H8 front panel<br>
 [H8-17](https://github.com/sebhc/sebhc/wiki/H8-17-Hard-Sector-Floppy-Controller) - H8-17 hard sector floppy controller<br>
-H8-BP - H8 backplane with ATX power supply connector<br>
+[H8-BP](https://github.com/sebhc/sebhc/wiki/H8-BP-BACKPLANE) - H8 backplane with ATX power supply connector<br>
 [HSFE](https://github.com/sebhc/sebhc/wiki/HSFE-(Hard-Sector-Floppy-Emulator)) - hard sector floppy emulator so can use 3.5" disks<br>
 
 ### KEYCAP STICKERS
