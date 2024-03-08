@@ -19,6 +19,14 @@ Les Bird's [H8 Z80 PLUS PLUS](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PL
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
 Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR GRAPHICS CLONE<br>
 
+##### Want to build your very own H8 computer?
+To build a fully working H8 computer for yourself you will want to get the following boards:<br>
+[Z80++](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024) - multipurpose Z80 CPU board (H8 and RomWBW supported)<br>
+[H8-FP](https://github.com/sebhc/sebhc/wiki/H8-FP-(Front-Panel)-V1.x) - H8 front panel<br>
+[H8-17](https://github.com/sebhc/sebhc/wiki/H8-17-Hard-Sector-Floppy-Controller) - H8-17 hard sector floppy controller<br>
+H8-BP - H8 backplane with ATX power supply connector<br>
+[HSFE](https://github.com/sebhc/sebhc/wiki/HSFE-(Hard-Sector-Floppy-Emulator)) - hard sector floppy emulator so can use 3.5" disks<br>
+
 ### KEYCAP STICKERS
 ##### H8 FRONT PANEL
 [KEYSTICKERS PNG](https://github.com/sebhc/sebhc/blob/master/archive/README.MD)<br>
