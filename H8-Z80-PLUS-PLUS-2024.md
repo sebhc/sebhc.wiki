@@ -7,6 +7,7 @@ Multipurpose Z80 CPU board
 * Software speed control (2 to 16MHZ)
 * ORG0
 * JUMPER selectable mode (WBW/H8)
+* Boot HDOS 2 and 3 and Heath CP/M from compact flash
 
 ### HDOS BOOT FROM CF CARD
 * Switch the board to H8 mode using the jumpers
