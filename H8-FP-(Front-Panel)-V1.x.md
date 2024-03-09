@@ -7,10 +7,10 @@ New 1.3R1 2023 version with flex cable to backplane and onboard 2MHz oscillator<
 ![H8-FP-V13R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1.png)<br>
 [H8-FP-V1.3R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1-Gerbers.zip)<br>
 
-Adapter board for the V1.2R1 front panel to backplane<br>
-![H8-FP-V12R1 TO BACKPLANE ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter.png)<br>
-The flex cables from the V1.2R1 front panel plug into this adapter and then the adapter plugs into the backplane. This means you don't have to build a complicated cable with crimp pins/housings to plug into the backplane anymore. Just buy off-the-shelf flex cables for cheap and use those instead<br>
-[H8-FP-V1.2R1 ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter-Gerbers.zip)<br>
+Adapter board for the V1.3R1 front panel to backplane<br>
+![H8-FP-V13R1 TO BACKPLANE ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter.png)<br>
+The flex cables from the V1.3R1 front panel plug into this adapter and then the adapter plugs into the backplane. This means you don't have to build a complicated cable with crimp pins/housings to plug into the backplane anymore. Just buy off-the-shelf flex cables for cheap and use those instead<br>
+[H8-FP-V1.3R1 ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter-Gerbers.zip)<br>
 <br>
 ![ZIF CONNECTOR THRU HOLE](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/26PFLEXCABLECONNECTOR.png)<br>
 [26P ZIF CONNECTOR](https://www.mouser.com/ProductDetail/Amphenol-FCI/SLW26R-1C7LF?qs=XRaITl65jntB%252BrEE8i3qfw%3D%3D)<br>
