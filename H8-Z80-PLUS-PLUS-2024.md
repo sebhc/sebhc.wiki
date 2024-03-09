@@ -8,14 +8,24 @@ Multipurpose Z80 CPU board
 * ORG0
 * JUMPER selectable mode (WBW/H8)
 
+### HDOS BOOT FROM CF CARD
+* Switch the board to H8 mode using the jumpers
+* Burn a ROM with the 8K Heath Z80 ROM image from below
+* After H8 reset press 3 on the keypad
+
+### ROM IMAGES
 Switching modes requires that the ROM be swapped out. For RomWBW it must be burned to a SST39SF040 and for H8 Z80 mode it must be burned to a SST39SF010/020 or 040.
 
 RomWBW ROM images [512K IMAGES](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip)<br>
 * HEATH_FP.rom is set up for 115,200 baud
 * HEATH_FP9600.rom is set up for 9,600 baud
 
-Heath Z80 ROM images [4K IMAGE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HEATH-ROMS-20240226.zip)<br>
-* 2732_444-70_XCON8.rom is the XCON8 on a 4K ROM image
+Heath Z80 ROM images [8K IMAGE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-HCF-xcon8.zip)<br>
+* XCON8 with 1 button CF boot on an 8K ROM image (Rick Davis Jr. and Joe Travis)
+
+### COMPACT FLASH DISK IMAGES (Rick Davis Jr. and Joe Travis)
+[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-Distribution.imgc) - use [HDDRawCopy](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HDDRawCopy1.20Setup.exe) to copy to compact flash card<br>
+[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-HCFIMAGE.zip) - use [Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) to copy to compact flash<br>
 
 [GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-V10R1.zip) for 1.0R1<br>
 
