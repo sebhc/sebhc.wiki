@@ -11,7 +11,13 @@ Multipurpose Z80 CPU board
 ### HDOS BOOT FROM CF CARD
 * Switch the board to H8 mode using the jumpers
 * Burn a ROM with the 8K Heath Z80 ROM image from below
-* After H8 reset press 3 on the keypad
+* Install the ROM on the Z80 board
+* After H8 reset or power up press 3 on the keypad
+* You should see "0-CF 1-HF" on the front panel
+* Press 0 on the keypad to boot from the onboard CF card
+* You should see "Ld0-06" on the front panel
+* Press the number for the partition to boot and then press the # key on the keypad
+* Partitions are 0=HDOS 3, 1=HDOS 2, 2-6=CPM 2.2.04
 
 ### ROM IMAGES
 Switching modes requires that the ROM be swapped out. For RomWBW it must be burned to a SST39SF040 and for H8 Z80 mode it must be burned to a SST39SF010/020 or 040.
