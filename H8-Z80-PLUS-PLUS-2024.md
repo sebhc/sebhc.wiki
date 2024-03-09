@@ -35,8 +35,8 @@ Heath Z80 ROM images [8K IMAGE](https://github.com/sebhc/sebhc/blob/master/wiki/
 * XCON8 with 1 button CF boot on an 8K ROM image (Rick Davis Jr. and Joe Travis)
 
 ### COMPACT FLASH DISK IMAGES (Rick Davis Jr. and Joe Travis)
-[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-Distribution.imgc) - use [HDDRawCopy EXE download](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HDDRawCopy1.20Setup.exe) to copy to compact flash card<br>
-[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-HCFIMAGE.zip) - use [Win32DiskImager EXE download](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) to copy to compact flash<br>
+[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-Distribution.imgc) - use [HDDRawCopy (EXE download)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/HDDRawCopy1.20Setup.exe) to copy to compact flash card<br>
+[HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-HCFIMAGE.zip) - use [Win32DiskImager (EXE download)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) to copy to compact flash<br>
 
 [GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-V10R1.zip) for 1.0R1<br>
 
