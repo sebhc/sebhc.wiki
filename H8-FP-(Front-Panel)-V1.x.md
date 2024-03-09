@@ -1,9 +1,4 @@
-Board silkscreen scan<br>
-![H8-FP-V11 2009 VERSION](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP_V11-SilkS_Cmp.jpg)<br>
-<br>
-Details and assembly guide: <a href="https://sebhc.github.io/sebhc/pcbs/H8-FP_Construction.html">H8-FP Assembly</a><br>
-<br>
-New 1.3R1 2023 version with flex cable to backplane and onboard 2MHz oscillator<br>
+V1.3R1 2023 version with flex cable to backplane and onboard 2MHz oscillator<br>
 ![H8-FP-V13R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1.png)<br>
 [H8-FP-V1.3R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1-Gerbers.zip)<br>
 
