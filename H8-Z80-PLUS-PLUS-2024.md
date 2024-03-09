@@ -12,6 +12,8 @@ Multipurpose Z80 CPU board
 * Switch the board to H8 mode using the jumpers
 * Burn a ROM with the 8K Heath Z80 ROM image from below
 * Install the ROM on the Z80 board
+* Burn a compact flash with one of the images from below
+* Install it on the back of the Z80++ board
 * After H8 reset or power up press 3 on the keypad
 * You should see "0-CF 1-HF" on the front panel<br>
 ![CFsmall](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/CF-small.jpg)<br>
