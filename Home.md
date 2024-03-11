@@ -108,6 +108,7 @@ DB9 Ribbon Cable [6 pack](https://www.amazon.com/Antrader-Serial-Bracket-Motherb
 DB9 Gender Changer [10 pack](https://www.amazon.com/abcGoodefg-DB9-Changer-Coupler-Adapter/dp/B087BFYZ8L?th=1) $11.50 from Amazon<br>
 CF to IDE adapter [AliExpress](https://www.aliexpress.us/item/2251832737632935.html) $1.99/ea - solder header into pin 20 for power<br>
 CF to IDE <b>DUAL</b> adapter [AliExpress](https://www.aliexpress.us/item/3256804482028310.html) $3/ea - solder header into pin 20 for power<br>
+[2x20 40 PIN IDC](https://www.amazon.com/uxcell-2-54mm-40-Pin-Female-Connector/dp/B00R1LLM1M/ref=sr_1_4) from Amazon - QTY 10 for $8<br>
 <b>H8-8-3-F18 GRAPHICS PARTS</b><br>
 [H8-8-3-F18 PAGE](https://github.com/sebhc/sebhc/wiki/HA-8-3#parts)<br>
 <b>SOURCES</b><br>
