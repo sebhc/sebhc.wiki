@@ -141,7 +141,7 @@ VOLUMES 1 (1986) THROUGH 8 (1993) ON [MARK GARLANGER'S SITE](https://heathkit.ga
 [HA8-2 MUSIC BOARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-2_20230303_0001.pdf)<br>
 [HA8-3 COLOR GRAPHICS CARD (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/HA8-3-20230221.pdf)<br>
 ##### H89
-[H89 ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H-89A-DigitalComputer-OperationManual-IllustrationBooklet-Part-595-2766_1981.pdf)
+[H89 ASSEMBLY ILLUSTRATION BOOKLET (PDF)](https://github.com/sebhc/sebhc/blob/master/wiki/DOCUMENTS/H-89A-DigitalComputer-OperationManual-IllustrationBooklet-Part-595-2766_1981.pdf)
 ##### H9 TERMINAL
 [H9 ASSEMBLY MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H9/H9%20Video%20Terminal%20Assembly%20Manual%20Part%20595-1996-04.pdf)<br>
 [H9 OPERATION MANUAL](https://github.com/sebhc/sebhc/blob/master/wiki/H9/H9%20Video%20Terminal%20Operation%20Manual%20Part%20595-2017-03.pdf)<br>
