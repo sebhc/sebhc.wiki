@@ -196,7 +196,7 @@ H8 IS UP AND RUNNING TEST - [TXT](https://github.com/sebhc/sebhc/blob/master/wik
 H8DUtility 2 with Darrell Pelan mods [Exe WinX64](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUtility.zip) - [Src](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUtilitySrc.zip)<br>
 H8DUtility 3 [WinX64](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3PCx64.zip) - [macOS](https://github.com/lesbird/H8DUtility3/releases/download/V3.06/H8DUtility3macOS.zip)<br>
 H8DUtility 3 [source code and project info](https://github.com/lesbird/H8DUtility3)<br>
-H8DUtility 4 - New as of 11/22/2023 [WinX64](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUTILITY4x64.zip)<br>
+H8DUtility 4 - New as of 11/22/2023 [WinX64](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUTILITY4x64.zip)/[C# SRC](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/H8DUTILITY4-SRC.zip)<br>
 * add/del files to any image (HDOS and CP/M)
 * add/del disk images from library
 * duplicate disk images in library (create a copy)
