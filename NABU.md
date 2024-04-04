@@ -32,7 +32,7 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 #### NABU ROMWBW OPTION CARD
 ![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
 [V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip) option card - run a 40 pin IDE ribbon cable from the Option Card to the adapter<br>
-[40 PIN ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP - this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
+[40 PIN ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP - this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
 * 512K RAM
 * 512K ROM
 * IDE INTERFACE (COMPACT FLASH BOOT)
