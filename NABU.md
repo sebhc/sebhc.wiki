@@ -31,8 +31,8 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 
 #### NABU ROMWBW OPTION CARD
 ![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
-[V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip)<br>
-[40 PIN ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 PIN RIBBON CABLE TO Z80 DIP ADAPTER<br>
+[V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip) option card<br>
+[40 PIN ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP<br>
 * 512K RAM
 * 512K ROM
 * IDE INTERFACE (COMPACT FLASH BOOT)
