@@ -1,4 +1,7 @@
 ## NABU COMPUTER PAGE
+<hr>
+[RomWBW Option Card](https://github.com/sebhc/sebhc/wiki/NABU#nabu-romwbw-option-card) to turn your NABU into a standalone PC<br>
+<hr>
 ![NABU IN BOX](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2422.jpg)
 ![OPENED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2449.jpg)
 ![UP AND RUNNING](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/IMG_2455.jpg)<br>
