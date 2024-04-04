@@ -35,6 +35,8 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 #### SERVER ISSUES ON LINUX
 From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/1099848015298183318/1108451698034360340) "A word of warning for others who may be running somewhat back-level Linux systems.  Ubuntu 18.04 shipped with a version 4.x.x mono runtime.  Although this might appear to work, the "official" NABU server does not operate properly and nothing will load.  After updating to 6.12.0.182 things are copacetic.  Seems like a runtime level check would be a good addition to the server." and also "The mono based server includes a CP/M build that can be served locally. If running on a case-sensitive filesystem (e.g. Linux) the file 'cpm22.sys' must be renamed to uppercase 'CPM22.SYS'".
 
+<hr>
+
 #### NABU ROMWBW OPTION CARD
 Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
@@ -51,6 +53,14 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * BOOT CP/M 2.2, CP/M 3, ZSDOS, NZ-COM, ZPM3 DIRECTLY FROM COMPACT FLASH
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
+
+Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
+![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
+
+Option Card - plugs into any of the NABU Option Card slots<br>
+![OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD.jpg)<br>
+
+<hr>
 
 #### NABU HOMEBREW DEVELOPMENT
 NABU DEV requires the nightly build of Z88DK. Below is a link to the nightly from May 2, 2023<br>
