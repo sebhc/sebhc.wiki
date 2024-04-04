@@ -30,7 +30,9 @@ SLOT 4 @ PORT 0xF0 - 0xFF (INT 7)<br>
 From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/1099848015298183318/1108451698034360340) "A word of warning for others who may be running somewhat back-level Linux systems.  Ubuntu 18.04 shipped with a version 4.x.x mono runtime.  Although this might appear to work, the "official" NABU server does not operate properly and nothing will load.  After updating to 6.12.0.182 things are copacetic.  Seems like a runtime level check would be a good addition to the server." and also "The mono based server includes a CP/M build that can be served locally. If running on a case-sensitive filesystem (e.g. Linux) the file 'cpm22.sys' must be renamed to uppercase 'CPM22.SYS'".
 
 #### NABU ROMWBW OPTION CARD
-![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD.png)<br>
+![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
+[V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip)<br>
+[40 PIN ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 PIN RIBBON CABLE TO Z80 DIP ADAPTER<br>
 * 512K RAM
 * 512K ROM
 * IDE INTERFACE (COMPACT FLASH BOOT)
