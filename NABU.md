@@ -60,6 +60,8 @@ Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 Option Card - plugs into any of the NABU Option Card slots<br>
 ![OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD.jpg)<br>
 
+[F18A FPGA](https://github.com/sebhc/sebhc/wiki/F18A-TMS9918-FPGA-EMULATOR) - plug in place of the TMS9918 on the NABU motherboard. This will give you 80 column mode amongst other great features<br>
+
 <b>PARTS</b><br>
 [40 PIN IDE CABLE](https://www.amazon.com/dp/B07FZXK2D4) from Amazon for $12<br>
 [39SF040 ROM](https://www.mouser.com/ProductDetail/Microchip-Technology/SST39SF040-70-4C-PHE?qs=YClUa%252B2dcx1pgizrqJ6nyQ%3D%3D) DIP-32 from Mouser $3.50<br>
