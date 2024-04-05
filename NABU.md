@@ -60,7 +60,7 @@ Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 Option Card - plugs into any of the NABU Option Card slots<br>
 ![OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD.jpg)<br>
 
-PARTS
+<b>PARTS</b><br>
 [40 PIN IDE CABLE](https://www.amazon.com/dp/B07FZXK2D4) from Amazon for $12<br>
 [39SF040 ROM](https://www.mouser.com/ProductDetail/Microchip-Technology/SST39SF040-70-4C-PHE?qs=YClUa%252B2dcx1pgizrqJ6nyQ%3D%3D) DIP-32 from Mouser $3.50<br>
 [AS6C4008 RAM](https://www.mouser.com/ProductDetail/Alliance-Memory/AS6C4008-55PCN?qs=E5c5%252Bmu3i3%252BMOyro1Tlhzg%3D%3D) DIP-32 from Mouser for $7<br>
