@@ -64,8 +64,8 @@ PARTS
 [40 PIN IDE CABLE](https://www.amazon.com/dp/B07FZXK2D4) from Amazon for $12<br>
 [39SF040 ROM](https://www.mouser.com/ProductDetail/Microchip-Technology/SST39SF040-70-4C-PHE?qs=YClUa%252B2dcx1pgizrqJ6nyQ%3D%3D) DIP-32 from Mouser $3.50<br>
 [AS6C4008 RAM](https://www.mouser.com/ProductDetail/Alliance-Memory/AS6C4008-55PCN?qs=E5c5%252Bmu3i3%252BMOyro1Tlhzg%3D%3D) DIP-32 from Mouser for $7<br>
-[40 PIN IDC BOX HEADER](https://www.amazon.com/Uxcell-a14112600ux0306-2-54mm-40-Pin-Connector/dp/B00VGDUFK0) from Amazon $10<br>
-[40 PIN FEMALE HEADER](https://www.amazon.com/dp/B08R8XHVZF) from Amazon for $7<br>
+[40 PIN IDC BOX HEADER](https://www.amazon.com/Uxcell-a14112600ux0306-2-54mm-40-Pin-Connector/dp/B00VGDUFK0) pack of 25 from Amazon $10<br>
+[40 PIN FEMALE HEADER](https://www.amazon.com/dp/B08R8XHVZF) pack of 25 from Amazon for $7<br>
 CHIPS<br>
 74LS04N - DIP 14<br>
 74LS74N x 2 - DIP 14<br>
@@ -82,7 +82,7 @@ CHIPS<br>
 82C55 - DIP 40<br>
 16MHZ OSC - HALF or FULL can<br>
 1.8432MHZ OSC - HALF can<br>
-[40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - from Amazon for $10 (cut down to 30 pins)
+[40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - pack of 20 from Amazon for $10 (cut down to 30 pins)
 
 <hr>
 
