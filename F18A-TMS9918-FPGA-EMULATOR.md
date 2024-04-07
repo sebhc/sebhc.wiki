@@ -38,7 +38,6 @@ USR3 - off
 USR4 - off
 ```
 
-<br>
 ![F18A-CLONE ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE.jpg)<br>
 ![F18A-CLONE ASSEMBLED 2](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE-ASSEMBLED1.jpg)<br>
 <br>
