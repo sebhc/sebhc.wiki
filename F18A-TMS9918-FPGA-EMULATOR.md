@@ -13,6 +13,32 @@ HDMI repeater - this prevents the TV/monitor from powering up the F18 and thus n
 <br>
 Some HDMI TVs will not work with the F18A-CLONE. If you don't see any display from the F18A-CLONE try a different TV or a computer monitor with HDMI input. My 32" Samsung TV would NOT work but my 24" HP monitor works great.<br>
 <br>
+### DIP SWITCH SETTINGS
+
+```
+USR1 - 32 sprite per line (TMS9918), 8 sprites per line (V9958)
+USR2 - scanlines
+USR3 - pin 37: gromclk (on), cpuclk (off)
+USR4 - pin 38: cpuclk (on), NC (off)
+
+TMS9918A: (NABU-PC, CX5M)
+USR3 - on
+USR4 - on
+
+TMS9928/29A
+USR3 - on
+USR4 - off
+
+TMS9918
+USR3 - on
+USR4 - on
+
+TMS9128/29
+USR3 - off
+USR4 - off
+```
+
+<br>
 ![F18A-CLONE ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE.jpg)<br>
 ![F18A-CLONE ASSEMBLED 2](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A-CLONE-ASSEMBLED1.jpg)<br>
 <br>
