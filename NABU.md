@@ -46,19 +46,29 @@ Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and m
 this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
 
 * 512K RAM
-* 512K ROM [IMAGE FOR SST39SF040 AND F18A](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD.zip)
-* IDE INTERFACE (COMPACT FLASH BOOT) [COMPACT FLASH IMAGE WITH ALL OS'S](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo.zip)
-* 16550 BASED RS232 PORT
-* SOFTWARE SPEED CONTROL
+* 512K ROM [IMAGE FOR SST39SF040](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD.zip)
+* IDE INTERFACE (COMPACT FLASH BOOT) [COMPACT FLASH IMAGE WITH ALL OS'S PREINSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo.zip)
+* 16550 BASED RS232 PORT (115,200 BAUD)
+* SOFTWARE SPEED CONTROL (4, 8, 16, 2 MHZ)
 * BOOT CP/M 2.2, CP/M 3, ZSDOS, NZ-COM, ZPM3 DIRECTLY FROM COMPACT FLASH
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
+* UP TO 8MHZ WHEN USING RS232
+* UP TO 4MHZ WHEN USING VDP
+
+<b>NOTE</b>: Any access to the VDP will only work at 4MHZ as the main buss is still running at 3.58MHZ. The RS232 port can operate at 8MHZ so you can boot to CP/M then up your speed to 8MHZ with the speed utility and when you need to do VDP access you can drop the rate down to 4MHZ. If you are booting directly to the VDP in 80 column mode then you will need to make sure the speed is at 4MHZ which is the default speed.
 
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 ![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
 
 Option Card - plugs into any of the NABU Option Card slots<br>
-![OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD.jpg)<br>
+![OPTION CARD 1](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUROMWBW1.JPG)<br>
+<br>
+COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and more from the compact flash<br>
+![OPTION CARD 2](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUROMWBW2.JPG)<br>
+<br>
+![OPTION CARD 3](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUROMWBW3.JPG)<br>
+<br>
 
 [F18A FPGA](https://github.com/sebhc/sebhc/wiki/F18A-TMS9918-FPGA-EMULATOR) - plug in place of the TMS9918 on the NABU motherboard. This will give you 80 column mode amongst other great features<br>
 
