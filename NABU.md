@@ -49,12 +49,11 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * 512K ROM [IMAGE FOR SST39SF040](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD.zip)
 * IDE INTERFACE (COMPACT FLASH BOOT) [COMPACT FLASH IMAGE WITH ALL OS'S PREINSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo.zip)
 * 16550 BASED RS232 PORT (115,200 BAUD)
-* SOFTWARE SPEED CONTROL (4, 8, 16, 2 MHZ)
+* EXPERIMENTAL SOFTWARE SPEED CONTROL (1.75, 3.58, 7.15, 14.31 MHZ)
 * BOOT CP/M 2.2, CP/M 3, ZSDOS, NZ-COM, ZPM3 DIRECTLY FROM COMPACT FLASH
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
-* UP TO 7.15MHZ WHEN USING RS232
-* 3.58MHZ WHEN USING VDP
+* UP TO 7.15MHZ WHEN USING RS232 (EXPERIMENTAL)
 
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 ![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
