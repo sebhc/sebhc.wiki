@@ -53,10 +53,8 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * BOOT CP/M 2.2, CP/M 3, ZSDOS, NZ-COM, ZPM3 DIRECTLY FROM COMPACT FLASH
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
-* UP TO 8MHZ WHEN USING RS232
-* UP TO 4MHZ WHEN USING VDP
-
-<b>NOTE</b>: Any access to the VDP will only work at 4MHZ as the main buss is still running at 3.58MHZ. The RS232 port can operate at 8MHZ so you can boot to CP/M then up your speed to 8MHZ with the speed utility and when you need to do VDP access you can drop the rate down to 4MHZ. If you are booting directly to the VDP in 80 column mode then you will need to make sure the speed is at 4MHZ which is the default speed.
+* UP TO 7.15MHZ WHEN USING RS232
+* 3.58MHZ WHEN USING VDP
 
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 ![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
@@ -92,7 +90,7 @@ CHIPS<br>
 75189 - DIP 14<br>
 16C550 - DIP 40<br>
 82C55 - DIP 40<br>
-16MHZ OSC - HALF or FULL can<br>
+14.318MHZ OSC - HALF or FULL can<br>
 1.8432MHZ OSC - HALF can<br>
 [40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - pack of 20 from Amazon for $10 (cut down to 30 pins)
 
