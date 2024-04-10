@@ -40,6 +40,8 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 #### NABU ROMWBW OPTION CARD
 Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
+What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)
+<br>
 [YouTube link](https://youtu.be/erAbQPN3zK4)<br>
 <br>
 ![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
