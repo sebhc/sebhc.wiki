@@ -9,12 +9,14 @@ Soft sector controller can be set to either 120Q or 270Q. Both ports will work i
 
 LAYOUT<br>
 V1.0R3 WITH DIP-40 WD37C65 CHIP<br>
+[GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-V10R3-GERBERS.zip)<br>
 ![H8-FD-RS232 V1.0R3 LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R3-1024.png)<br>
 <br>
 V1.0R3 XRAY<br>
 ![H8-FD-RS232 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-XRAY.png)<br>
 <br>
 V1.0R4 WITH PLC44 WD37C65 CHIP<br>
+[GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-V10R4-GERBERS.zip)<br>
 ![H8-FD-RS232 V1.0R4 LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-1024.png)<br>
 <br>
 V1.0R4 XRAY<br>
