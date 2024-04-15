@@ -22,3 +22,82 @@ V1.0R4 WITH PLC44 WD37C65 CHIP<br>
 V1.0R4 XRAY<br>
 ![V1.0R4 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-XRAY-1024.png)<br>
 <br>
+
+## WD37C65 PROGRAMMING
+
+### PORTS
+
+```
+FDCMSR  EQU     50H
+FDCDAT  EQU     51H
+* DOR BITS
+* 0=DRIVE SEL
+* 1=N/A
+* 2=/SOFT RESET
+* 3=DMA EN
+* 4=MOTOR 1 ENABLE
+* 5=MOTOR 2 ENABLE
+* 6=N/A
+* 7=MODE SEL (WHEN /SOFT RESET) 1=SPECIAL 0=PC AT
+FDCDOR  EQU     58H
+* CCR CONTROL REGISTER
+* 0=500K/250K IN PC/AT MODE
+* 1=250K IF DRV=0/300K IF DRV=1 (JUMPER SELECT)
+* 2=250K MFM/125K FM
+* 3=125K FM
+FDCCCR  EQU     48H
+```
+
+### SELECT DRIVE 0
+
+```
+DRV1ON  EQU     $
+        MVI     A,00011100B
+        OUT     FDCDOR
+```
+
+### SELECT DRIVE 1
+
+```
+DRV2ON  EQU     $
+        MVI     A,00101100B
+        OUT     FDCDOR
+```
+
+### DRIVES OFF
+
+```
+DRVOFF  EQU     $
+        MVI     A,00001101B
+        OUT     FDCDOR
+```
+
+### SEND COMMAND
+
+```
+* COMMAND BYTES TO SEEK TO TRACK 0
+* [COMMAND BYTES TO SEND],[COMMAND BYTE 1],[COMMAND BYTE 2],[EXPECTED RESULT BYTES]
+CMDTRK0 DB      02H,07H,00H,00H
+*
+SEEK0   EQU     $
+        LXI     H,CMDTRK0
+        CALL    SNDCMD
+        RET
+* SEND COMMAND TO FDC
+SNDCMD  EQU     $
+        MOV     C,M     ; BYTES TO SEND
+        INX     H
+SNDCMD1 EQU     $
+        IN      FDCMSR
+        ANI     080H
+        JZ      SNDCMD1 ; LOOP UNTIL READY
+        MOV     A,M     ; CMD BYTE
+        INX     H
+        OUT     FDCDAT
+        DCR     C
+        JNZ     SNDCMD1
+        MOV     A,M     ; RESULT BYTES
+        ORA     A
+        RZ              ; RETURN IF NO BYTES EXPECTED
+* IF BYTES EXPECTED THEN ENTER EXEC PHASE FOLLOWED BY RESULTS PHASE
+```
