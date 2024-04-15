@@ -25,6 +25,16 @@ V1.0R4 XRAY<br>
 
 ## WD37C65 PROGRAMMING
 
+#### BYTES PER SECTOR
+ENCODED AS<br>
+
+```
+0 = 128
+1 = 256
+2 = 512
+3 = 1024
+```
+
 ### PORTS
 
 ```
