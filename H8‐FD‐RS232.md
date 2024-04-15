@@ -35,6 +35,54 @@ ENCODED AS<br>
 3 = 1024
 ```
 
+#### VALID FORMATS
+
+<b><u>5 1/4 INCH</u></b>
+
+<b>FM</b>
+
+```
+SIZ  SC   GPL1 GPL2,3
+128  12H  07H  09H
+128  10H  10H  19H
+256  08H  18H  30H
+512  04H  46H  87H
+1024 02H  C8H  FFH
+2048 01H  C8H  FFH
+```
+
+<b>MFM</b>
+
+```
+SIZ  SC   GPL1 GPL2,3
+256  12H  0AH  0CH
+256  10H  20H  32H
+512  08H  2AH  50H
+1024 04H  80H  F0H
+2048 02H  C8H  FFH
+4096 01H  C8H  FFH
+```
+
+<b><u>3.5 INCH</u></b>
+
+<b>FM</b>
+
+```
+SIZ  SC   GPL1 GPL2,3
+128  0FH  07H  1BH
+256  09H  0EH  2AH
+512  08H  2AH  50H
+```
+
+<b>MFM</b>
+
+```
+SIZ  SC   GPL1 GPL2,3
+256  0FH  0EH  36H
+512  09H  1BH  54H
+1024 05H  35H  74H
+```
+
 ### PORTS
 
 ```
