@@ -24,7 +24,7 @@ V1.0R4 XRAY<br>
 <br>
 
 ## WD37C65 DATA SHEET PROGRAMMING MANUAL
-[https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/WD37C65.pdf](PDF)<br>
+[PDF](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/WD37C65.pdf)<br>
 
 ## WD37C65 TRACK FORMAT
 ![WD37C65 TRACK FORMAT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/WD37C65-TRACK-FORMAT.png)<br>
