@@ -23,6 +23,9 @@ V1.0R4 XRAY<br>
 ![V1.0R4 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-XRAY-1024.png)<br>
 <br>
 
+## WD37C65 DATA SHEET PROGRAMMING MANUAL
+[https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/WD37C65.pdf](PDF)<br>
+
 ## WD37C65 TRACK FORMAT
 ![WD37C65 TRACK FORMAT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/WD37C65-TRACK-FORMAT.png)<br>
 
