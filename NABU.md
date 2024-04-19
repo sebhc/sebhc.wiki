@@ -44,6 +44,8 @@ What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 <br>
 [YouTube link](https://youtu.be/erAbQPN3zK4)<br>
 <br>
+Some games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
+<br>
 ![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
 [V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip) option card - run a 40 pin IDE ribbon cable from the Option Card to the adapter<br>
 [40 PIN ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP - 
