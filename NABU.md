@@ -61,6 +61,15 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
 * UP TO 7.15MHZ WHEN USING RS232 (EXPERIMENTAL)
 
+<b>OPTION CARD PORTS</b>
+
+```
+RS232   48H
+IDE     60H
+INTCLR  68H
+SPDCTL  70H
+```
+
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 ![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
 
