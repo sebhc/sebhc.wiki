@@ -119,7 +119,7 @@ FDCCCR  EQU     48H
 
 ```
 DRV1ON  EQU     $
-        MVI     A,00010100B
+        MVI     A,00110100B
         OUT     FDCDOR
 ```
 
@@ -127,7 +127,7 @@ DRV1ON  EQU     $
 
 ```
 DRV2ON  EQU     $
-        MVI     A,00100100B
+        MVI     A,00110101B
         OUT     FDCDOR
 ```
 
