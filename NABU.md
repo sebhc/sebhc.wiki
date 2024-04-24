@@ -45,6 +45,7 @@ What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 [YouTube link](https://youtu.be/erAbQPN3zK4)<br>
 <br>
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
+As of 04/24/2024 I am working on getting these games optimized and to work with the NABU joysticks. For now these games are considered "in-progress". These games run on my 8MHZ Heathkit H8 with Color Graphics Board which uses the same graphics (TMS9918) and sound (AY3-8910) as the NABU.<br>
 <br>
 ![MINI9](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/9MINI.png) ![MINIA](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/AMINI.png) ![MINIB](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/BMINI.png) ![MINIC](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/CMINI.png)<br>
 <br>
