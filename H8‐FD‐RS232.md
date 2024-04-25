@@ -175,4 +175,65 @@ SNDCMD1 EQU     $
         ORA     A
         RZ              ; RETURN IF NO BYTES EXPECTED
 * IF BYTES EXPECTED THEN ENTER EXEC PHASE FOLLOWED BY RESULTS PHASE
+SCWT    EQU     $       ; WAIT FOR READY
+        IN      FDCMSR
+        ANI     080H
+        JZ      SCWT
+* HANDLE EXEC PHASE
+        DI              ; MAKE SURE NO INTERRUPTIONS
+HDLEXEC EQU     $
+        LXI     H,0000H
+        SHLD    DATSIZ
+        LXI     D,0000H
+        LXI     H,DATBUF
+HDLEXE0 EQU     $
+        IN      FDCMSR
+        CPI     0F0H
+        JZ      SCRD    ; GO READ BYTE
+        CPI     0B0H
+        JZ      SCWR    ; GO WRITE BYTE
+        ANI     020H    ; EXECUTION PHASE DONE?
+        JNZ     HDLEXE0 ; NO KEEP GOING
+        JMP     HDLRES  ; ELSE JUMP TO RESULTS PHASE
+* WRITE TO FDC
+SCWR    EQU     $
+        MOV     A,M     ; CPU TO FDC
+        OUT     FDCDAT
+        INX     H
+        INX     D       ; BYTES WRITTEN
+        JMP     HDLEXE0
+* READ FROM FDC
+SCRD    EQU $
+        IN      FDCDAT
+        MOV     M,A
+        INX     H
+        INX     D       ; BYTES READ
+        JMP     HDLEXE0
+* HANDLE RESULT PHASE
+HDLRES  EQU     $
+        XCHG
+        SHLD    DATSIZ  ; SAVE BYTES WRITTEN/READ
+        LXI     H,CMDRES
+HDLRES0 EQU     $
+        IN      FDCMSR
+        ANI     0F0H
+        CPI     0D0H    ; RQM=1,DIO=1,BUSY=1
+        JZ      HDLRES1
+        CPI     080H    ; DONE?
+        JNZ     HDLRES0
+        EI              ; RESULTS DONE RE-ENABLE INTERRUPTS
+        XRA     A
+        RET
+HDLRES1 EQU     $
+        IN      FDCDAT  ; READ RESULT BYTE
+        MOV     M,A     ; STORE IN RESULT BUFFER
+        INX     H
+        JMP     HDLRES0
+* DATA BUFFER BYTES
+DATSIZ  DW      0
+* RESERVE 8 BYTES FOR RESULTS
+CMDRES  DB      0,0,0,0,0,0,0,0
+* BUFFER TO STORE BYTES FROM/TO FDC
+DATBUF  EQU     $
+
 ```
