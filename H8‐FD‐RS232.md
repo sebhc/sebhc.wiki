@@ -139,7 +139,7 @@ DRVOFF  EQU     $
         OUT     FDCDOR
 ```
 
-### SEND COMMAND
+### SEEK TO TRACK 0
 
 ```
 * COMMAND BYTES TO SEEK TO TRACK 0 (RECALIBRATE)
@@ -150,6 +150,11 @@ SEEK0   EQU     $
         LXI     H,CMDTRK0
         CALL    SNDCMD
         RET
+```
+
+### READ TRACK ID
+
+```
 *
 CMDRDID DB      02H,4AH,00H,07H
 * RESULT=ST0,ST1,ST2,CYL,SIDE,SEC,BYTES_PER_SEC
@@ -158,6 +163,11 @@ READID  EQU     $
         CALL    SNDCMD
         XRA     A
         RET
+```
+
+### READ ENTIRE TRACK
+
+```
 *                        DR  C   H   R   N  EOT GPL DTL RES
 CMDRDTR DB      09H,42H,00H,00H,00H,00H,01H,10H,32H,00H,07H
 * READ A TRACK
@@ -184,6 +194,18 @@ READTR  EQU     $
 * ON RETURN DATSIZ=COUNT OF BYTES READ AND DATBUF=CONTENTS
         XRA     A
         RET
+*
+ACTDRV  DB      0
+CURCYL  DB      0
+CURSEC  DB      0
+CURHED  DB      0       ; 0=SIDE 1,1=SIDE 2
+CURSIZ  DB      0       ; 0=128,1=256,2=512,3=1024
+
+```
+
+### SEND COMMAND TO FDC
+
+```
 * SEND COMMAND TO FDC
 SNDCMD  EQU     $
         MOV     C,M     ; BYTES TO SEND
@@ -205,6 +227,11 @@ SCWT    EQU     $       ; WAIT FOR READY
         IN      FDCMSR
         ANI     080H
         JZ      SCWT
+```
+
+### EXEC PHASE
+
+```
 * HANDLE EXEC PHASE
         DI              ; MAKE SURE NO INTERRUPTIONS
 HDLEXEC EQU     $
@@ -235,6 +262,17 @@ SCRD    EQU $
         INX     H
         INX     D       ; BYTES READ
         JMP     HDLEXE0
+* DATA BUFFER BYTES
+DATSIZ  DW      0
+* PUT THIS AT THE END OF THE FILE SO ALL REMAINING
+* ..RAM IS USED AS A DATA BUFFER
+* BUFFER TO STORE BYTES FROM/TO FDC
+DATBUF  EQU     $
+```
+
+### RESULT PHASE
+
+```
 * HANDLE RESULT PHASE
 HDLRES  EQU     $
         XCHG
@@ -255,17 +293,7 @@ HDLRES1 EQU     $
         MOV     M,A     ; STORE IN RESULT BUFFER
         INX     H
         JMP     HDLRES0
-*
-ACTDRV  DB      0
-CURCYL  DB      0
-CURSEC  DB      0
-CURHED  DB      0       ; 0=SIDE 1,1=SIDE 2
-CURSIZ  DB      0       ; 0=128,1=256,2=512,3=1024
-* DATA BUFFER BYTES
-DATSIZ  DW      0
 * RESERVE 8 BYTES FOR RESULTS
 CMDRES  DB      0,0,0,0,0,0,0,0
-* BUFFER TO STORE BYTES FROM/TO FDC
-DATBUF  EQU     $
-
 ```
+
