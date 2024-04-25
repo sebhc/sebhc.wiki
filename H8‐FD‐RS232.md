@@ -150,6 +150,14 @@ SEEK0   EQU     $
         LXI     H,CMDTRK0
         CALL    SNDCMD
         RET
+*
+CMDRDID DB      02H,4AH,00H,07H
+* RESULT=ST0,ST1,ST2,CYL,SIDE,SEC,BYTES_PER_SEC
+READID  EQU     $
+        LXI     H,CMDRDID
+        CALL    SNDCMD
+        XRA     A
+        RET
 * SEND COMMAND TO FDC
 SNDCMD  EQU     $
         MOV     C,M     ; BYTES TO SEND
