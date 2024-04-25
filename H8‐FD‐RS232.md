@@ -158,6 +158,32 @@ READID  EQU     $
         CALL    SNDCMD
         XRA     A
         RET
+*                        DR  C   H   R   N  EOT GPL DTL RES
+CMDRDTR DB      09H,42H,00H,00H,00H,00H,01H,10H,32H,00H,07H
+* READ A TRACK
+READTR  EQU     $
+        LDA     CURHED  ; 0=SIDE 0, 1=SIDE 1
+        STA     CMDRDTR+4
+        RAL             ; IF SIDE=1 THEN MAKE IT 0000.0100
+        RAL             ; AND ADD TO DRIVE BITS
+        MOV     C,A
+        LDA     ACTDRV  ; 0=NO DRIVE,1=DRIVE 1, 2=DRIVE 2
+        DCR     A       ; MAKE DRIVE 0 THRU 3
+        ORA     C       ; ADD IN SIDE BIT
+        STA     CMDRDTR+2
+        LDA     CURCYL  ; SET UP CYLINDER TO READ
+        STA     CMDRDTR+3
+        XRA     A       ; STARTING SECTOR
+        STA     CMDRDTR+5
+        LDA     CURSIZ  ; 0=128,1=256,2=512,3=1024
+        STA     CMDRDTR+6
+        MVI     A,10H   ; LAST SECTOR TO READ
+        STA     CMDRDTR+7
+        LXI     H,CMDRDTR
+        CALL    SNDCMD  ; SEND READ TRACK CMD
+* ON RETURN DATSIZ=COUNT OF BYTES READ AND DATBUF=CONTENTS
+        XRA     A
+        RET
 * SEND COMMAND TO FDC
 SNDCMD  EQU     $
         MOV     C,M     ; BYTES TO SEND
@@ -229,6 +255,12 @@ HDLRES1 EQU     $
         MOV     M,A     ; STORE IN RESULT BUFFER
         INX     H
         JMP     HDLRES0
+*
+ACTDRV  DB      0
+CURCYL  DB      0
+CURSEC  DB      0
+CURHED  DB      0       ; 0=SIDE 1,1=SIDE 2
+CURSIZ  DB      0       ; 0=128,1=256,2=512,3=1024
 * DATA BUFFER BYTES
 DATSIZ  DW      0
 * RESERVE 8 BYTES FOR RESULTS
