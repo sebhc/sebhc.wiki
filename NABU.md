@@ -56,7 +56,7 @@ Simple joystick test program: [TESTJOY.ZIP](https://github.com/sebhc/sebhc/blob/
 <b>RS232 ENABLE</b><br>
 To enable the RS232 port put a jumper on the "RS232 ENA" headers on the Option Card (next to the 8255). This will make the RS232 port the primary port. What this means is that when RomWBW boots up it will boot to the RS232 port not the F18A. You can switch to the F18A and the NABU keyboard by typing "I 1" at the RomWBW Boot Loader prompt and to switch back to the RS232 you can type "I 0". To communicate on the RS232 port you will need a terminal program running on your PC/MAC set to operate at 115,200 baud.<br>
 <br>
-![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-BOARD-V10R3.png)<br>
+![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD-V10R5.png)<br>
 [V10R3 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R3-GERBERS.zip) option card - run a 40 pin IDE ribbon cable from the Option Card to the adapter<br>
 [40 PIN ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP - 
 this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
