@@ -99,6 +99,7 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 [40 PIN IDC BOX HEADER](https://www.amazon.com/Uxcell-a14112600ux0306-2-54mm-40-Pin-Connector/dp/B00VGDUFK0) pack of 25 from Amazon $10<br>
 [40 PIN FEMALE HEADER](https://www.amazon.com/dp/B08R8XHVZF) pack of 25 from Amazon for $7<br>
 <b>CHIPS</b><br>
+74LS00N - DIP 14<br>
 74LS04N - DIP 14<br>
 74LS74N - DIP 14<br>
 74LS138N DIP 16<br>
