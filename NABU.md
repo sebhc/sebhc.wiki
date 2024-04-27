@@ -74,6 +74,17 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
 
+#### HOW DOES IT WORK?
+A complete plug-n-play system for your NABU Personal Computer. NO CHANGES TO THE NABU MOTHERBOARD OR ROM!
+
+No need to bother with floppies or Cloud CP/M.
+
+Boot directly from the included compact flash card. Preinstalled operating systems include ZSDOS, CP/M 2.2, CP/M 3, NZ-COM and ZPM 3.
+
+The RomWBW Option Card is essentially a Z80 single board computer with everything it needs to operate built onto the card. It interfaces with the NABU peripherals through the Z80 CPU socket on the motherboard. You pop out the Z80 CPU on the NABU motherboard and set it aside and plug the cable with adapter into the Z80 CPU socket on the motherboard. By doing this all address lines (A0-A15) and I/O comes directly from the NABU motherboard. NO NEED TO REMOVE OR MODIFY THE NABU ROM! The standard NABU rom is bypassed when the jumpers on the Option Card are set to WBW mode. You can move the jumpers to NABU mode and your NABU Personal Computer works just like it did before. The jumpers on the Option Card control the MREQ and INT signals and reroutes them to either the Option Card or to the NABU motherboard.
+
+<hr>
+
 <b>OPTION CARD PORTS</b>
 
 ```
