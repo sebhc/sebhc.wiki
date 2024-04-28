@@ -127,6 +127,7 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 74LS148N - DIP 16<br>
 74LS670N x 2 - DIP 16<br>
 82C55 - DIP 40<br>
+<br>
 <b>RS232 (optional)</b><br>
 75188 - DIP 14<br>
 75189 - DIP 14<br>
