@@ -114,6 +114,9 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 [AS6C4008 RAM](https://www.mouser.com/ProductDetail/Alliance-Memory/AS6C4008-55PCN?qs=E5c5%252Bmu3i3%252BMOyro1Tlhzg%3D%3D) DIP-32 from Mouser for $7<br>
 [40 PIN IDC BOX HEADER](https://www.amazon.com/Uxcell-a14112600ux0306-2-54mm-40-Pin-Connector/dp/B00VGDUFK0) pack of 25 from Amazon $10<br>
 [40 PIN FEMALE HEADER](https://www.amazon.com/dp/B08R8XHVZF) pack of 25 from Amazon for $7<br>
+[40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - pack of 20 from Amazon for $10 (cut down to 30 pins)<br>
+[CF to IDE](https://www.amazon.com/SinLoon-Adapter-Memory-Card-Reader/dp/B07Y2MSLC9) from Amazon for $9<br>
+<br>
 <b>CHIPS</b><br>
 74LS00N - DIP 14<br>
 74LS04N - DIP 14<br>
@@ -123,12 +126,12 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 74HCT138N - DIP 16<br>
 74LS148N - DIP 16<br>
 74LS670N x 2 - DIP 16<br>
+82C55 - DIP 40<br>
+<b>RS232 (optional)</b><br>
 75188 - DIP 14<br>
 75189 - DIP 14<br>
 16C550 - DIP 40<br>
-82C55 - DIP 40<br>
 1.8432MHZ OSC - HALF can<br>
-[40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - pack of 20 from Amazon for $10 (cut down to 30 pins)
 
 <hr>
 
