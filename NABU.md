@@ -90,8 +90,6 @@ The RomWBW Option Card is essentially a Z80 single board computer with everythin
 ```
 RS232   48H
 IDE     60H
-INTCLR  68H
-SPDCTL  70H
 ```
 
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
