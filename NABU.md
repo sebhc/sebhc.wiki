@@ -46,6 +46,12 @@ What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 <br>
 No modifications to the NABU motherboard needed. Leave the standard NABU ROM in its socket on the motherboard, no need to remove it. You can switch back to standard NABU mode by changing 3 jumpers on the Option Card.<br>
 <br>
+[CLOUD CP/M Drive A and B](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUFAT.zip) all zipped up. Copy these to the WBWFAT partition of the compact flash card so you can access the programs from CP/M. To copy the files to CP/M use the RomWBW FAT utility. <b>First switch to a user area that is empty</b> and then to copy all files from USER 0 of the CLOUDA drive type (not all of these programs will work with RomWBW as some of them require a NABU environment):
+
+```
+FAT COPY 2:CLOUDA\0\*.* A:
+```
+
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
 <br>
 <b>NOTE: As of 04/24/2024 I am working on getting these games optimized and to work with the NABU joysticks. For now these games are considered "in-progress". These games run on my 8MHZ Heathkit H8 with Color Graphics Board which uses the same graphics (TMS9918) and sound (AY3-8910) as the NABU.</b>
