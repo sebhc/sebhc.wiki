@@ -38,6 +38,9 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 <hr>
 
 #### NABU ROMWBW OPTION CARD
+
+Installing your RomWBW Option Card - click here
+
 Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
 What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
@@ -99,6 +102,23 @@ The RomWBW Option Card is essentially a Z80 single board computer with everythin
 RS232   48H
 IDE     60H
 ```
+
+<hr>
+
+#### INSTALL STEPS
+When you get your RomWBW Option Card there will be a 40 pin DIP with bent pins on the Z80 socket adapter and the F18A.
+
+![PIN PROTECTOR](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL1.jpg)
+
+Remove this socket to expose the protected pins.
+
+![PIN PROTECTOR REMOVED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL3.JPG)
+
+Line up the pins with the socket on the NABU motherboard and push down to insert. Make sure there are no pins bent when you push the adapter into the Z80 socket.
+
+![LINE UP AND PUSH DOWN](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL5.JPG)
+
+<hr>
 
 Option Card Adapter - plugs into Z80 socket on the NABU motherboard<br>
 ![OPTION CARD ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER.jpg)<br>
