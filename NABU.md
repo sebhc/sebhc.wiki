@@ -70,7 +70,7 @@ You will need to reboot your NABU when you are done playing due to the way MSXRO
 
 ![ARKANOID](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ARKANOID.jpg) ![ELEVATOR ACTION](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ELEVATOR.jpg) ![GALAGA](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GALAGA.jpg)
 
-<b>IN-PROGRESS GAMES BY ME</b>
+<b>IN-PROGRESS GAMES BY LES BIRD</b>
 
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
 <br>
