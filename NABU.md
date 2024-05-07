@@ -48,11 +48,14 @@ What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 [YouTube link](https://youtu.be/erAbQPN3zK4)<br>
 <br>
 No modifications to the NABU motherboard needed. Leave the standard NABU ROM in its socket on the motherboard, no need to remove it. You can switch back to standard NABU mode by changing 3 jumpers on the Option Card.<br>
-<br>
-[CLOUD CP/M Drive A and B](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUFAT.zip) all zipped up. Copy these to the WBWFAT partition of the compact flash card so you can access the programs from CP/M. To copy the files to CP/M use the RomWBW FAT utility. <b>First switch to a user area that is empty</b> and then to copy all files from USER 0 of the CLOUDA drive type:
+
+[ROM V3.5.0-DEV36](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD-20240506.zip) - burn this to the SST39SF040 on the Option Card<br>
+[CF IMAGE V3.5.0-DEV36](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo-20240506.zip) - write this to the CF card with [this](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) utility<br>
+
+[CLOUD CP/M Drive A and B](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABUFAT.zip) all zipped up. Copy these to the WBWFAT partition of the compact flash card so you can access the programs from CP/M. To copy the files from FAT to CP/M use the RomWBW FAT utility. <b>First switch to a user area that is empty</b> and then to copy all files from USER 0 of the CLOUDB drive type:
 
 ```
-FAT COPY 2:CLOUDA\0\*.* A:
+FAT COPY 2:CLOUDB\0\*.* A:
 ```
 
 <b>MSX GAMES</b>
