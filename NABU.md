@@ -65,6 +65,10 @@ MSXROM GALAGA.IM2
 
 You will need to reboot your NABU when you are done playing due to the way MSXROM takes over the Z80 and RAM.
 
+![ARKANOID](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ARKANOID.jpg) ![ELEVATOR ACTION](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ELEVATOR.jpg) ![GALAGA](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GALAGA.jpg)
+
+<b>IN-PROGRESS GAMES BY ME</b>
+
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
 <br>
 <b>NOTE: As of 04/24/2024 I am working on getting these games optimized and to work with the NABU joysticks. For now these games are considered "in-progress". These games run on my 8MHZ Heathkit H8 with Color Graphics Board which uses the same graphics (TMS9918) and sound (AY3-8910) as the NABU.</b>
