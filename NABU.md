@@ -87,6 +87,7 @@ To enable the RS232 port put a jumper on the "RS232 ENA" headers on the Option C
 #### OPTION CARD JUMPER SETTINGS
 
 ![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD-V10R5.png)<br>
+![FULLY ASSEMBLED BOARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-WBW-V10R5-ASSEMBLED.jpg)<br>
 <br>
 [Option Card V1.0R5 Schematic](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RomWBWOptionCard-V10R5-SchV1.pdf)<br>
 <br>
