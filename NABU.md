@@ -58,7 +58,7 @@ No modifications to the NABU motherboard needed. Leave the standard NABU ROM in 
 FAT COPY 2:CLOUDB\0\*.* A:
 ```
 
-<b>MSX GAMES</b>
+#### MSX GAMES
 
 CLOUDB contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just make sure you have RomWBW V3.5.0-dev.35 or later and that the 2 INT jumpers are set to NABU mode. Then just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:<br>
 
@@ -70,7 +70,7 @@ You will need to reboot your NABU when you are done playing due to the way MSXRO
 
 ![ARKANOID](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ARKANOID.jpg) ![ELEVATOR ACTION](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/ELEVATOR.jpg) ![GALAGA](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GALAGA.jpg)
 
-<b>IN-PROGRESS GAMES BY LES BIRD</b>
+#### IN-PROGRESS GAMES BY LES BIRD
 
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
 <br>
