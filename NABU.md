@@ -55,8 +55,16 @@ No modifications to the NABU motherboard needed. Leave the standard NABU ROM in 
 FAT COPY 2:CLOUDA\0\*.* A:
 ```
 
-<b>NOTE</b> not all of the CLOUD CP/M programs will work with RomWBW because some of them require a NABU environment<br>
-<br>
+<b>MSX GAMES</b>
+
+CLOUDB contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just make sure you have RomWBW V3.5.0-dev.35 or later and that the 2 INT jumpers are set to NABU mode. Then just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:<br>
+
+```
+MSXROM GALAGA.IM2
+```
+
+You will need to reboot your NABU when you are done playing due to the way MSXROM takes over the Z80 and RAM.
+
 Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
 <br>
 <b>NOTE: As of 04/24/2024 I am working on getting these games optimized and to work with the NABU joysticks. For now these games are considered "in-progress". These games run on my 8MHZ Heathkit H8 with Color Graphics Board which uses the same graphics (TMS9918) and sound (AY3-8910) as the NABU.</b>
