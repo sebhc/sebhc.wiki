@@ -72,7 +72,7 @@ You will need to reboot your NABU when you are done playing due to the way MSXRO
 
 #### IN-PROGRESS GAMES BY LES BIRD
 
-Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/GAMES.zip)<br>
+Some of my games that work with the NABU RomWBW Option Card: [GAMES.ZIP](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-GAMES-LES.zip)<br>
 <br>
 <b>NOTE: As of 04/24/2024 I am working on getting these games optimized and to work with the NABU joysticks. For now these games are considered "in-progress". These games run on my 8MHZ Heathkit H8 with Color Graphics Board which uses the same graphics (TMS9918) and sound (AY3-8910) as the NABU.</b>
 <br>
