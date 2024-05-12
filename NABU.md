@@ -86,15 +86,15 @@ To enable the RS232 port put a jumper on the "RS232 ENA" headers on the Option C
 
 #### OPTION CARD JUMPER SETTINGS
 
-![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD-V10R5.png)
+![ROMWBW OPTION CARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-CARD-V10R7.png)
 
 #### OPTION CARD ASSEMBLED
 
 ![FULLY ASSEMBLED BOARD](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-WBW-V10R5-ASSEMBLED.jpg)<br>
 
-[Option Card V1.0R5 Schematic](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RomWBWOptionCard-V10R5-SchV2.pdf)<br>
+[Option Card V1.0R7 Schematic](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/RomWBWOptionCard-V10R7-SchV1.pdf)<br>
 <br>
-[V10R5 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R5-GERBERS.zip) option card - run a 40 pin IDE ribbon cable from the Option Card to the adapter<br>
+[V10R7 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-OPTION-V10R7-GERBERS.zip) option card - run a 40 pin IDE ribbon cable from the Option Card to the adapter<br>
 [40 PIN ADAPTER GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU-ROMWBW-ADAPTER-V10R2-GERBERS.zip) 40 pin ribbon cable to Z80 DIP - 
 this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
 
