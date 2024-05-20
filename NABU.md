@@ -99,8 +99,8 @@ RS232 port will reliably operate at 38,400 baud. Please set your terminal progra
 this plugs into the Z80 socket and connects to the Option Card via a standard 40 pin IDE ribbon cable<br>
 
 * 512K RAM
-* 512K ROM [IMAGE FOR SST39SF040](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD.zip)
-* IDE INTERFACE (COMPACT FLASH BOOT) [COMPACT FLASH IMAGE WITH ALL OS'S PREINSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo.zip)
+* 512K ROM [IMAGE FOR SST39SF040](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD-20240519.zip)
+* IDE INTERFACE (COMPACT FLASH BOOT) [COMPACT FLASH IMAGE WITH ALL OS'S PREINSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo-20240519.zip)
 * 16550 BASED RS232 PORT (115,200 BAUD)
 * BOOT CP/M 2.2, CP/M 3, ZSDOS, NZ-COM, ZPM3 DIRECTLY FROM COMPACT FLASH
 * BOOT CP/M 2.2, ZSDOS, BASIC, FORTH DIRECTLY FROM ROM
