@@ -127,11 +127,14 @@ IDE     60H
 <hr>
 
 #### INSTALL STEPS
-When you get your RomWBW Option Card there will be a 40 pin DIP with bent pins on the Z80 socket adapter and the F18A.
+
+[RomWBW](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf) User's Guide in PDF format
+
+When you get your RomWBW Option Card there will be a 40 pin DIP with bent pins on the Z80 socket adapter and the F18A. This is in place to protect the pins that will plug into the sockets on the NABU motherboard
 
 ![PIN PROTECTOR](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL1.jpg)
 
-Remove this socket to expose the protected pins.
+Remove the dip socket with bent pins to expose the protected pins.
 
 ![PIN PROTECTOR REMOVED](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL3.JPG)
 
