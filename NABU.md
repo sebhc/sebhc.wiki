@@ -60,7 +60,9 @@ FAT COPY 2:CLOUDB\0\*.* A:
 
 #### MSX GAMES
 
-CLOUDB contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just make sure you have RomWBW V3.5.0-dev.35 or later and that the 2 INT jumpers are set to NABU mode. Then just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:<br>
+See my MSX8 project on Github: [MSX8](https://github.com/lesbird/MSX8) - the goal to make playing as many MSX games as possible on your NABU computer.
+
+CLOUDB contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:<br>
 
 ```
 MSXROM GALAGA.IM2
