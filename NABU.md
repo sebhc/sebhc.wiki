@@ -47,7 +47,7 @@ What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 <br>
 [YouTube link](https://youtu.be/erAbQPN3zK4)<br>
 <br>
-No modifications to the NABU motherboard needed. Leave the standard NABU ROM in its socket on the motherboard, no need to remove it. You can switch back to standard NABU mode by changing 3 jumpers on the Option Card.<br>
+No modifications to the NABU motherboard needed. Leave the standard NABU ROM in its socket on the motherboard, no need to remove it. You can switch back to standard NABU mode by changing one jumper on the Option Card.<br>
 
 [ROM V3.5.0-DEV38](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/NABU_STD-20240511.zip) - burn this to the SST39SF040 on the Option Card so you can play MSX games. Set the jumpers on the card as shown [here](https://github.com/sebhc/sebhc/wiki/NABU#option-card-jumper-settings)<br>
 [CF IMAGE V3.5.0-DEV38](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/hd1k_combo-20240511.zip) - write this to the CF card with [this](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) utility<br>
