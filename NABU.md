@@ -40,7 +40,8 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 #### NABU ROMWBW OPTION CARD
 
 Installing your RomWBW Option Card - [click here](https://github.com/sebhc/sebhc/wiki/NABU#install-steps)
-Booting your RomWBW system - click here
+
+Booting your RomWBW system - [click here](https://github.com/sebhc/sebhc/wiki/NABU#boot-to-cpm)
 
 Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
