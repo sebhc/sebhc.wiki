@@ -40,6 +40,7 @@ From vtgearhead on [Discord](https://discord.com/channels/1051285909292716112/10
 #### NABU ROMWBW OPTION CARD
 
 Installing your RomWBW Option Card - [click here](https://github.com/sebhc/sebhc/wiki/NABU#install-steps)
+Booting your RomWBW system - click here
 
 Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
@@ -60,9 +61,19 @@ FAT COPY 2:CLOUDB\0\*.* A:
 
 #### MSX GAMES
 
-See my MSX8 project on Github: [MSX8](https://github.com/lesbird/MSX8) - the goal to make playing as many MSX games as possible on your NABU computer.
+See my MSX8 project on Github: [MSX8](https://github.com/lesbird/MSX8) - the goal to make playing as many MSX games as possible on your NABU computer. In its current state there are nearly 380 working games. All of the MSX ROMs are on the FAT partition of the compact flash in a folder named "MSX8ROMS". You copy the ROMs to your CP/M drive like this:
 
-CLOUDB contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:<br>
+```
+FAT COPY 2:MSX8ROMS/GALAG204.ROM A:
+```
+
+Make sure the ROM is copied to the same user area as MSX8.COM and MSX-US.ROM then you can launch the games like this:
+
+```
+MSX8 GALAG204.ROM
+```
+
+Additionally CLOUDB on the compact flash contains MSXROM.COM and a bunch of MSX games that you can play on your RomWBW NABU computer. Just copy over CLOUDB/0/MSXROM.COM and the MSX ROM files and launch them like this:
 
 ```
 MSXROM GALAGA.IM2
@@ -127,6 +138,63 @@ IDE     60H
 ```
 
 <hr>
+
+#### BOOT TO CP/M
+
+When you power up your RomWBW NABU computer you will see a boot loader prompt like this:
+
+```
+
+RomWBW HBIOS v3.5.0-dev.40, 2024-05-14
+
+Unit        Device      Type              Capacity/Mode
+----------  ----------  ----------------  --------------------
+Char 0      UART0:      RS-232            38400,8,N,1
+Char 1      TERM0:      Terminal          Video 0,ANSI
+Disk 0      MD0:        RAM Disk          256KB,LBA
+Disk 1      MD1:        ROM Disk          384KB,LBA
+Disk 2      PPIDE0:     CompactFlash      1919MB,LBA
+Disk 3      PPIDE1:     Hard Disk         --
+Video 0     TMS0:       CRT               Text,80x24
+Sound 0     SND0:       AY-3-8910         3+1 CHANNELS
+
+NABU Personal Computer [NABU_STD] Boot Loader
+
+Boot [H=Help]:
+```
+
+At the Boot prompt you can boot to any of several operating systems. My favorite is ZSDOS which is on slice 1 of Disk 2 PPIDE0 so you boot to it by typing the following:
+
+```
+Boot [H=Help]: 2.1
+```
+
+<b>2</b> is the device you are booting from and <b>.1</b> is the slice you want to boot. Slices are as follows:
+
+0 = CP/M 2.2<br>
+1 = ZSDOS V1.1<br>
+2 = NZCOM V1.2<br>
+3 = CP/M 3.0<br>
+4 = ZPM 3
+
+You can also boot to Z-SYSTEM, CP/M 2.2, Forth, BASIC and Tasty BASIC directly from ROM without using the compact flash. Type "L" at the Boot prompt to get a list of ROM bootable applications and operating systems. All of these OSes and applications are burned onto the 512K ROM.
+
+```
+Boot [H=Help]: L
+
+ROM Applications:
+
+  M: Monitor
+  Z: Z-System
+  C: CP/M 2.2
+  F: Forth
+  B: BASIC
+  T: Tasty BASIC
+  P: Play a Game
+  N: Network Boot
+  X: XModem Flash Updater
+  U: User App
+```
 
 #### INSTALL STEPS
 
