@@ -230,6 +230,7 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 [F18A FPGA](https://github.com/sebhc/sebhc/wiki/F18A-TMS9918-FPGA-EMULATOR) - plug in place of the TMS9918 on the NABU motherboard. This will give you 80 column mode amongst other great features<br>
 
 <b>PARTS</b><br>
+[Z80 CPU](https://www.mouser.com/ProductDetail/ZiLOG/Z84C0008PEG?qs=1C6%2FyOstnVvOWPsPt2TcAQ%3D%3D) from Mouser for $10<br>
 [40 PIN IDE CABLE](https://www.amazon.com/dp/B07FZXK2D4) from Amazon for $12<br>
 [39SF040 ROM](https://www.mouser.com/ProductDetail/Microchip-Technology/SST39SF040-70-4C-PHE?qs=YClUa%252B2dcx1pgizrqJ6nyQ%3D%3D) DIP-32 from Mouser $3.50<br>
 [AS6C4008 RAM](https://www.mouser.com/ProductDetail/Alliance-Memory/AS6C4008-55PCN?qs=E5c5%252Bmu3i3%252BMOyro1Tlhzg%3D%3D) DIP-32 from Mouser for $7<br>
@@ -237,6 +238,7 @@ COMPACT FLASH ON BACK OF CARD - Boot directly to CP/M 2.2, CPM 3.0, ZSDOS and mo
 [40 PIN FEMALE HEADER](https://www.amazon.com/dp/B08R8XHVZF) pack of 25 from Amazon for $7<br>
 [40 PIN R/A FEMALE CONNECTOR](https://www.amazon.com/dp/B07P1R9CGT) - pack of 20 from Amazon for $10 (cut down to 30 pins)<br>
 [CF to IDE](https://www.amazon.com/SinLoon-Adapter-Memory-Card-Reader/dp/B07Y2MSLC9) from Amazon for $9<br>
+[82C55](https://www.ebay.com/itm/392523064548) from eBay, 5 for $5<br>
 <br>
 <b>CHIPS</b><br>
 74LS00N - DIP 14<br>
