@@ -201,7 +201,7 @@ ROM Applications:
 
 [RomWBW](https://github.com/wwarthen/RomWBW/blob/master/Doc/RomWBW%20User%20Guide.pdf) User's Guide in PDF format
 
-When you get your RomWBW Option Card there will be a 40 pin DIP with bent pins on the Z80 socket adapter and the F18A. This is in place to protect the pins that will plug into the sockets on the NABU motherboard
+If you bought your RomWBW Option Card on eBay when you unpack it there will be a 40 pin DIP with bent pins on the Z80 socket adapter and the F18A. This is in place to protect the pins that will plug into the sockets on the NABU motherboard
 
 ![PIN PROTECTOR](https://github.com/sebhc/sebhc/blob/master/wiki/NABU/INSTALL1.jpg)
 
