@@ -43,7 +43,7 @@ Installing your RomWBW Option Card - [click here](https://github.com/sebhc/sebhc
 
 Booting your RomWBW system - [click here](https://github.com/sebhc/sebhc/wiki/NABU#boot-to-cpm)
 
-Forget floppies and Cloud CP/M - just boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
+Boot directly to CP/M, ZSDOS, CP/M 3 and more from compact flash<br>
 <br>
 What is RomWBW? Find out here: [RomWBW](https://github.com/wwarthen/RomWBW)<br>
 <br>
