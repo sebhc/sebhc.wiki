@@ -7,5 +7,6 @@ What is it?<br>
 * It has two joystick ports on the AY-3 parallel ports (player 1 on A and player 2 on B)
 * It has two 2x5 headers for the joystick ports so you can use off-the-shelf 2x5-to-DB9 cables
 * Just plug in any Atari-style off-the-shelf joystick into the DB9 cables
+* Hardwired to MSX VDP (0x98) and PSG (0xA0)
 
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
