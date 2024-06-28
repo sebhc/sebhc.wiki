@@ -11,10 +11,13 @@ What is it?<br>
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
 * Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
+### FRONT VIEW
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
 
+### BACK VIEW
 ![RCBUS MSX BACK VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXBACK10R3.png)
 
+### WORKING PROTOTYPE
 ![RCBUSMSX PROTOTYPE](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXPROTO.jpg)
 
 GERBERS (coming soon once I verify final board design works)
