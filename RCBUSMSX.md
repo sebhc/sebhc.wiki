@@ -8,3 +8,4 @@ What is it?<br>
 * It has two 2x5 headers for the joystick ports so you can use off-the-shelf 2x5-to-DB9 cables
 * Just plug in any Atari-style off-the-shelf joystick into the DB9 cables
 
+![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
