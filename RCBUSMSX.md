@@ -9,6 +9,7 @@ What is it?<br>
 * Supports 3 button joysticks
 * Just plug in any Atari-style off-the-shelf joystick into the DB9 cables
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
+* Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
 
