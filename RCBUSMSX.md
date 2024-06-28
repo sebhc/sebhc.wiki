@@ -13,6 +13,8 @@ What is it?<br>
 
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
 
+![RCBUS MSX BACK VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXBACK10R3.png)
+
 ![RCBUSMSX PROTOTYPE](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXPROTO.jpg)
 
 GERBERS (coming soon once I verify final board design works)
