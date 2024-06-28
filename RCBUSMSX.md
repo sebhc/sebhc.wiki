@@ -6,6 +6,7 @@ What is it?<br>
 * It has AY-3-8910 Audio via 3.5mm phone jack
 * It has two joystick ports on the AY-3 parallel ports (player 1 on A and player 2 on B)
 * It has two 2x5 headers for the joystick ports so you can use off-the-shelf 2x5-to-DB9 cables
+* Supports 3 button joysticks
 * Just plug in any Atari-style off-the-shelf joystick into the DB9 cables
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
 
