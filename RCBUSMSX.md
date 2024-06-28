@@ -11,3 +11,35 @@ What is it?<br>
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
 
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
+
+![RCBUSMSX PROTOTYPE](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXPROTO.jpg)
+
+GERBERS (coming soon once I verify final board design works)
+
+[SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R3.pdf) - PDF for V1.0R3
+
+### PARTS LIST
+74LS138 - 16 PIN DIP<br>
+74LS32  - 14 PIN DIP<br>
+74LS74  - 14 PIN DIP<br>
+74LS02  - 14 PIN DIP<br>
+74LVC245- 20 PIN DIP (3 of them)<br>
+
+AY3-8910 or compatible sound chip<br>
+[Tang Nano 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T?th=1) - Amazon for $25<br>
+
+2x      - 2x5 headers<br>
+3x      - 1N4149 or similar diode<br>
+2x      - 1K resistor<br>
+1x      - 100UF 25V capacitor<br>
+
+1x      - 3.5mm audio jack (https://www.mouser.com/ProductDetail/490-SJ1-3525NG-GR)
+
+2x      - 2x5 to DB9 cable for joysticks (https://www.amazon.com/Antrader-Serial-Bracket-Motherboard-Adapter/dp/B07FZZ34RD)<br>
+2x      - 1x24 pin header (solder to board for Tang Nano - these usually come with the Tang Nano 9K kit)<br>
+2x      - 1x24 pin female connector (solder to Tang Nano)<br>
+1x      - 1x39 pin right angle header (plugs into RCBus backplane)<br>
+
+### F18A ON A TANG NANO 9K
+For details on the Tang Nano 9K including how to program it with the F18A core see this page:<br>
+[F18A TANG NANO 9K](https://github.com/sebhc/sebhc/wiki/F18A-TMS9918-FPGA-EMULATOR)<br>
