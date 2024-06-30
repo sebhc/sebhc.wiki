@@ -24,6 +24,8 @@ GERBERS (coming soon once I verify final board design works)
 
 [SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R3.pdf) - PDF for V1.0R3
 
+[TEST PROGRAMS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX.zip) - Joystick, graphics and MSX8 with 2 games
+
 ### PARTS LIST
 74LS138 - 16 PIN DIP<br>
 74LS32  - 14 PIN DIP<br>
