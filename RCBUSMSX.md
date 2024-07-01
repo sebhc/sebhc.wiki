@@ -26,6 +26,8 @@ What is it?<br>
 
 [TEST PROGRAMS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX.zip) - Joystick, graphics and MSX8 with 2 games
 
+[BUILD STEPS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/BUILDSTEPS/README.MD)
+
 ### PARTS LIST
 74LS138 - 16 PIN DIP<br>
 74LS32  - 14 PIN DIP<br>
