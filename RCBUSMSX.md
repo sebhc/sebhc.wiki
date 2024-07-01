@@ -2,7 +2,7 @@
 One module that does it all.
 
 What is it?<br>
-* It has F18A TMS9918 Graphics on a Tang Nano 9K FPGA (outputs directly to HDMI)
+* It has F18A TMS9918 Graphics on a Tang Nano 9K FPGA (outputs directly to HDMI) [F18A DOCUMENTATION](https://github.com/sebhc/sebhc/blob/master/wiki/F18ACLONE/F18A%20documentation.pdf)
 * It has AY-3-8910 Audio via 3.5mm phone jack
 * It has two joystick ports on the AY-3 parallel ports (player 1 on A and player 2 on B)
 * It has two 2x5 headers for the joystick ports so you can use off-the-shelf 2x5-to-DB9 cables
@@ -33,7 +33,7 @@ GERBERS (coming soon once I verify final board design works)
 74LS02  - 14 PIN DIP<br>
 74LVC245- 20 PIN DIP (3 of them)<br>
 
-AY3-8910 or compatible sound chip<br>
+AY-3-8910 or compatible sound chip<br>
 [Tang Nano 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T?th=1) - Amazon for $25<br>
 
 2x      - 2x5 headers<br>
