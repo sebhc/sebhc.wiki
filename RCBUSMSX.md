@@ -20,7 +20,7 @@ What is it?<br>
 ### WORKING PROTOTYPE
 ![RCBUSMSX PROTOTYPE](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXPROTO.jpg)
 
-GERBERS (coming soon once I verify final board design works)
+[GERBERS V1.0R3](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R3-GERBERS.zip) - V1.0R3
 
 [SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R3.pdf) - PDF for V1.0R3
 
