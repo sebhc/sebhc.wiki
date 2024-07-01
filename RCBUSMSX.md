@@ -11,6 +11,8 @@ What is it?<br>
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
 * Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
+[CODE SAMPLE](https://github.com/sebhc/sebhc/wiki/RCBUSMSX#reading-the-joysticks) to read the joysticks
+
 ### FRONT VIEW
 ![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
 
