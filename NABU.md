@@ -121,6 +121,7 @@ this plugs into the Z80 socket and connects to the Option Card via a standard 40
 * COPY FILES TO/FROM FAT PARTITION ON COMPACT FLASH
 
 #### PARTS LIST
+```
 * 74LS138 - DIP 16
 * 74LS139 - DIP 16
 * 74LS670 - DIP 16 (two of them)
@@ -160,6 +161,7 @@ FOR THE ADAPTER YOU NEED
 * 2x20 BOX HEADER (1)
 * 1x20 MACHINED PIN HEADERS (2)
 * 40 PIN IDE RIBBON CABLE
+```
 
 #### HOW DOES IT WORK?
 A complete plug-n-play system for your NABU Personal Computer. NO CHANGES TO THE NABU MOTHERBOARD OR ROM!
