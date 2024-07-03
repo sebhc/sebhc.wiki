@@ -55,6 +55,13 @@ AY-3-8910 or compatible sound chip<br>
 2x      - 1x24 pin female connector (solder to Tang Nano)<br>
 1x      - 1x39 pin right angle header (plugs into RCBus backplane)<br>
 
+### JOYSTICKS
+With the 2x5 to DB9 cables (link posted above) you can plug in any off-the-shelf Atari 2600/7800 compatible joystick. A few listed here:
+
+[Hyperkin Ranger](https://www.amazon.com/Hyperkin-Premium-Gamepad-not-machine-specific/dp/B08227NQ3Z) - single button<br>
+[CHILDMORY Atari 2600](https://www.amazon.com/CHILDMORY-Controller-Classic-Gamepad-Joysticks-Desktop/dp/B09ZQPRHZ7) - single button<br>
+[Deep Silver CX78+](https://www.amazon.com/dp/B0CTJ68R23) - two button<br>
+
 ### F18A ON A TANG NANO 9K
 For details on the Tang Nano 9K including how to program it with the F18A core see this page:<br>
 [F18A TANG NANO 9K](https://github.com/sebhc/sebhc/wiki/F18A-TMS9918-FPGA-EMULATOR)<br>
