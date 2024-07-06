@@ -60,7 +60,6 @@ With the 2x5 to DB9 cables (link posted above) you can plug in any off-the-shelf
 
 [Hyperkin Ranger](https://www.amazon.com/Hyperkin-Premium-Gamepad-not-machine-specific/dp/B08227NQ3Z) - single button<br>
 [CHILDMORY Atari 2600](https://www.amazon.com/CHILDMORY-Controller-Classic-Gamepad-Joysticks-Desktop/dp/B09ZQPRHZ7) - single button<br>
-[Deep Silver CX78+](https://www.amazon.com/dp/B0CTJ68R23) - two button<br>
 
 ### F18A ON A TANG NANO 9K
 For details on the Tang Nano 9K including how to program it with the F18A core see this page:<br>
