@@ -56,7 +56,7 @@ AY-3-8910 or compatible sound chip<br>
 1x      - 1x39 pin right angle header (plugs into RCBus backplane)<br>
 
 ### JOYSTICKS
-With the 2x5 to DB9 cables (link posted above) you can plug in any off-the-shelf Atari 2600/7800 compatible joystick. A few listed here:
+With the 2x5 to DB9 cables (link posted above) you can plug in any off-the-shelf Atari 2600 compatible joystick. A few listed here:
 
 [Hyperkin Ranger](https://www.amazon.com/Hyperkin-Premium-Gamepad-not-machine-specific/dp/B08227NQ3Z) - single button<br>
 [CHILDMORY Atari 2600](https://www.amazon.com/CHILDMORY-Controller-Classic-Gamepad-Joysticks-Desktop/dp/B09ZQPRHZ7) - single button<br>
