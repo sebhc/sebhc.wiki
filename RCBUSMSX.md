@@ -22,6 +22,8 @@ PSGDAT = 0xA0 (MSX used 0xA1 for writes)
 PSGRIN = 0xA0 (MSX used 0xA2 for reads)
 ```
 
+[MSX1 BIOS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/MSX-US-BIOS.zip) - rebuilt to work with this board
+
 [CODE SAMPLE](https://github.com/sebhc/sebhc/wiki/RCBUSMSX#reading-the-joysticks) to read the joysticks
 
 ### FRONT VIEW
