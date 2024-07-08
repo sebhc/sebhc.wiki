@@ -11,6 +11,17 @@ What is it?<br>
 * Hardwired to MSX VDP (0x98) and PSG (0xA0)
 * Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
+### I/O PORTS
+Due to space constraints I was not able to include components for full PSG port decoding to match the MSX I/O addresses:<br>
+
+```
+VDPDAT = 0x98
+VDPCTL = 0x99
+PSGCTL = 0xA1 (MSX used 0xA0)
+PSGDAT = 0xA0 (MSX used 0xA1 for writes)
+PSGRIN = 0xA0 (MSX used 0xA2 for reads)
+```
+
 [CODE SAMPLE](https://github.com/sebhc/sebhc/wiki/RCBUSMSX#reading-the-joysticks) to read the joysticks
 
 ### FRONT VIEW
