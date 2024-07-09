@@ -12,14 +12,14 @@ What is it?<br>
 * Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
 ### I/O PORTS
-Due to space constraints I was not able to include components for full PSG port decoding to match the MSX I/O addresses:<br>
+Out of the box the I/O ports do not match up with the MSX ports, however, with a single wire and a lifted pin the board can be modified to match the MSX ports. All you have to do is pull the 74LS02 and wire together pins 6 and 11 and then lift pin 11 when you insert it back into the socket. See this photo [RCBUSMOD FOR MSX PORTS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXMOD1.jpg)
 
 ```
 VDPDAT = 0x98
 VDPCTL = 0x99
 PSGCTL = 0xA1 (MSX used 0xA0)
 PSGDAT = 0xA0 (MSX used 0xA1 for writes)
-PSGRIN = 0xA0 (MSX used 0xA2 for reads)
+PSGRIN = 0xA1 (MSX used 0xA2 for reads)
 ```
 
 [MSX1 BIOS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/MSX-US-BIOS.zip) - rebuilt to work with this board
