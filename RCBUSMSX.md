@@ -38,6 +38,14 @@ PSGRIN = 0xA0 (MSX used 0xA2 for reads)
 ### FINAL BOARD DESIGN INSTALLED AND RUNNING
 ![RCBUSMSX V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX02-INSTALLED.jpg)
 
+[Playing MSX GALAGA](https://youtu.be/glfst9nCEd0?si=nHKNlvYYSbmDG8Dq) YouTube video
+
+[Playing MSX PAC-MAN](https://youtu.be/c4cM-h4SIVU?si=YlylK0tHzFe4l_SK) YouTube video
+
+[Playing MSX RALLY-X](https://youtu.be/joOTw4eHan0?si=YVsxVW9G8Z_HQD1h) YouTube video
+
+<hr>
+
 [GERBERS V1.0R3](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R3-GERBERS.zip) - V1.0R3
 
 [SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R3.pdf) - PDF for V1.0R3
