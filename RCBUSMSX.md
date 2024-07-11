@@ -51,9 +51,9 @@ PSGRIN = 0xA2
 
 <hr>
 
-[GERBERS V1.0R3](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R3-GERBERS.zip) - V1.0R3
+[GERBERS V1.0R4](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R4-GERBERS.zip) - V1.0R4 fixes MSX port addressing
 
-[SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R3.pdf) - PDF for V1.0R3
+[SCHEMATICS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCMSX10R4.pdf) - PDF for V1.0R4
 
 [TEST PROGRAMS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX.zip) - Joystick, graphics and MSX8 with 2 games
 
