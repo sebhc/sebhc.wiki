@@ -86,6 +86,7 @@ With the 2x5 to DB9 cables (link posted above) you can plug in any off-the-shelf
 
 [Hyperkin Ranger](https://www.amazon.com/Hyperkin-Premium-Gamepad-not-machine-specific/dp/B08227NQ3Z) - single button<br>
 [CHILDMORY Atari 2600](https://www.amazon.com/CHILDMORY-Controller-Classic-Gamepad-Joysticks-Desktop/dp/B09ZQPRHZ7) - single button<br>
+[JOY2B+](https://www.ebay.com/itm/335264512392?var=544898817776) - two button - Any JOY2B+ joystick should work as a 2 button joystick<br>
 
 ### F18A ON A TANG NANO 9K
 For details on the Tang Nano 9K including how to program it with the F18A core see this page:<br>
