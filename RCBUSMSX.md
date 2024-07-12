@@ -97,8 +97,8 @@ For details on the Tang Nano 9K including how to program it with the F18A core s
 Here's sample code to read the joysticks
 
 ```
-PSGCTL	EQU	0A1H
-PSGDAT	EQU	0A0H
+PSGCTL	EQU	0A0H
+PSGDAT	EQU	0A1H
 
 * SET UP PSG FOR PORT A/B AS INPUT
 	MVI	A,07H		; PSG REGISTER 7
