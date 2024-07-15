@@ -12,7 +12,11 @@ What is it?<br>
 * Play MSX games on your RC2014 with my [MSX8 game launcher](https://github.com/lesbird/MSX8)
 
 ### I/O PORTS
-Out of the box the I/O ports do not match up with the MSX ports for the V1.0R3 board, however, with a single wire and a lifted pin the board can be modified to match the MSX ports. All you have to do is pull the 74LS02 and wire together pins 5 and 11 and then lift pin 11 when you insert it back into the socket. See this photo [RCBUSMOD FOR MSX PORTS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXMOD1.jpg). Versions 1.0R4 and later have this issue fixed.
+V1.0R3 PCB<br>
+Out of the box the I/O ports do not match up with the MSX ports for the V1.0R3 board, however, with a single wire and a lifted pin the board can be modified to match the MSX ports. All you have to do is pull the 74LS02 and wire together pins 5 and 11 and then lift pin 11 when you insert it back into the socket. See this photo [RCBUSMOD FOR MSX PORTS](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXMOD1.jpg).
+
+V1.0R4 PCB<br>
+No changes needed. Put a wire strap on the back for PSG CTL to set it to 0xA0.
 
 ```
 VDPDAT = 0x98
@@ -32,10 +36,10 @@ PSGRIN = 0xA2
 [CODE SAMPLE](https://github.com/sebhc/sebhc/wiki/RCBUSMSX#reading-the-joysticks) to read the joysticks
 
 ### FRONT VIEW
-![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSX10R3.png)
+![RCBUSMSX](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R4-FRONT.png)
 
 ### BACK VIEW
-![RCBUS MSX BACK VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXBACK10R3.png)
+![RCBUS MSX BACK VIEW](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RC2014MSX-V10R4-BACK.png)
 
 ### WORKING PROTOTYPE
 ![RCBUSMSX PROTOTYPE](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUS/RCBUSMSXPROTO.jpg)
