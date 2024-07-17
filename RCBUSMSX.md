@@ -22,12 +22,7 @@ No changes needed. Put a wire strap on the back for PSG CTL to set it to 0xA0.
 VDPDAT = 0x98
 VDPCTL = 0x99
 
-Unmodified V1.0R3 board (not MSX compatible)
-PSGCTL = 0xA1
-PSGDAT = 0xA0
-PSGRIN = 0xA1
-
-Modified V1.0R3 board or V1.0R4 (MSX compatible)
+V1.0R4 (MSX compatible)
 PSGCTL = 0xA0
 PSGDAT = 0xA1
 PSGRIN = 0xA2
