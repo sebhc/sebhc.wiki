@@ -5,3 +5,17 @@ Frontside layout<br>
 
 Backside layout<br>
 ![RCBUSRS232BACK](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232B-V10R0.png)
+
+### PARTS LIST
+V1.0R1 VERSION
+
+2x  16C550 UART
+2x  MAX232N 14 PIN
+1x  74LS138 16 PIN
+1x  74LS74  14 PIN
+1x  74LS04  14 PIN
+1x  1x3 PIN HEADER (DIV4/DIV2 JUMPER)
+2x  2x5 PIN HEADER (DCE RS232 PORTS)
+11x 1UF ceramic capacitor
+2x  1N4149 DIODE
+1x  1x39 PIN R/A HEADER
