@@ -3,7 +3,7 @@
 Frontside layout<br>
 ![RCBUSRS232FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232-V10R0.png)
 
-Backside layout<br>
+Backside layout - NOTE 4 capacitors soldered in on the back of the PCB<br>
 ![RCBUSRS232BACK](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232B-V10R0.png)
 
 ### PARTS LIST
