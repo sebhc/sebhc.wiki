@@ -1,10 +1,14 @@
 # RCBUS DUAL 16550 RS232 MODULE
 
+A dual 16550 RS232 module for the RC2014. With RomWBW it reliably operates at 57,600 baud without hardware flow control and the throughput (upload/download) is about twice as fast as a SIO/2 at 115,200 baud.
+
 Frontside layout<br>
 ![RCBUSRS232FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232-V10R0.png)
 
 Backside layout - NOTE: 4 capacitors soldered in on the back of the PCB<br>
 ![RCBUSRS232BACK](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232B-V10R0.png)
+
+[GERBERS V1.0R0](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014-RS232-V10R0-GERBERS.zip)
 
 ### PARTS LIST
 
@@ -17,14 +21,8 @@ Backside layout - NOTE: 4 capacitors soldered in on the back of the PCB<br>
 2x  2x5 PIN HEADER (DCE RS232 PORTS)
 11x 1UF ceramic capacitor
 1x  1x39 PIN R/A HEADER
-
-V1.0R0 VERSION:
 1x  74LS03  14 PIN
 1x  1x3 PIN HEADER (INTERRUPT JUMPER)
-
-V1.0R1 VERSION:
-1x  74LS04  14 PIN
-2x  1N4149 DIODE
 ```
 
 #### ASSEMBLED VIEW
