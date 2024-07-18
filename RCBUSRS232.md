@@ -1,6 +1,6 @@
 # RCBUS DUAL 16550 RS232 MODULE
 
-A dual 16550 RS232 module for the RC2014. With RomWBW it reliably operates at 57,600 baud without hardware flow control and the throughput (upload/download) is about twice as fast as a SIO/2 at 115,200 baud.
+A dual 16550 RS232 module for the RC2014. With RomWBW it reliably operates at 57,600 baud without hardware flow control and the throughput (upload/download) is about twice as fast as a SIO/2 at 115,200 baud. The clock for the UARTs is taken from the CLOCK pin on the buss and then divided by 4 (if running at 7MHz) or 2 (if running at 3MHz) to generate the 1.8MHz clock rate that the 16550s need.
 
 Frontside layout<br>
 ![RCBUSRS232FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/RCBUSRS232/RC2014RS232-V10R0.png)
