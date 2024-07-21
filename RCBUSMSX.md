@@ -74,7 +74,7 @@ AY-3-8910 or compatible sound chip<br>
 
 2x      - 2x5 to DB9 cable for joysticks (https://www.amazon.com/Antrader-Serial-Bracket-Motherboard-Adapter/dp/B07FZZ34RD)<br>
 2x      - 1x24 pin header (solder to board for Tang Nano - these usually come with the Tang Nano 9K kit)<br>
-2x      - 1x24 pin female connector (solder to Tang Nano)<br>
+2x      - 1x24 pin female connector (solder to Tang Nano) [AMAZON](https://www.amazon.com/HiLetgo-Single-Female-2-54mm-Vertical/dp/B00VVI1L1W) - cut to 24 pins<br>
 1x      - 1x39 pin right angle header (plugs into RCBus backplane)<br>
 
 ### JOYSTICKS
