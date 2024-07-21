@@ -27,6 +27,8 @@ Backside layout - NOTE: 4 capacitors soldered in on the back of the PCB<br>
 1x  1x3 PIN HEADER (INTERRUPT JUMPER)
 ```
 
+[DB9 to 2x5 RIBBON CABLE](https://www.amazon.com/Sydien-Serial-Female-Connector-Adapter/dp/B07Q2WCJZF) for plugging in your USB-to-serial cable
+
 <hr>
 
 #### ASSEMBLED VIEW
