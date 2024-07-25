@@ -5,7 +5,7 @@
 - DIRECT TO HDMI OUTPUT
 - AY-3-8910 SOUND
 - 3.5MM AUDIO JACK
-- H8 AND MSX MODE
+- H8 (VDP @ 270Q, PSG @ 272Q) AND MSX MODE (VDP @ 0x98, PSG @ 0xA0)
 
 Play MSX games using my [MSX8](https://github.com/lesbird/MSX8) ROM launcher
 
