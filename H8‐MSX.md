@@ -9,6 +9,8 @@
 
 Play MSX games using my [MSX8](https://github.com/lesbird/MSX8) ROM launcher
 
+Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
+
 #### LAYOUT
 ![H8-MSX-V10R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2.png)
 
