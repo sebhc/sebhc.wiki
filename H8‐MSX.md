@@ -9,4 +9,12 @@
 
 Play MSX games using my [MSX8](https://github.com/lesbird/MSX8) ROM launcher
 
+#### LAYOUT
 ![H8-MSX-V10R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2.png)
+
+#### INSTALLED
+![INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX1INSTALLED.jpg)
+
+![CLOSEUP](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX2CLOSEUP.jpg)
+
+![JUMPERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX3JUMPERS.jpg)
