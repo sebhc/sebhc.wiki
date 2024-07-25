@@ -16,6 +16,10 @@ Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
 
 [GERBERS V1.0R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2-GERBERS.zip)
 
+[ESP32 WROOM DEV BOARD (30 PIN)](https://www.amazon.com/ESP-WROOM-32-Development-Microcontroller-Integrated-Compatible/dp/B08D5ZD528?th=1) AMAZON 3 for $15<br>
+[TANG NANO 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T?th=1) AMAZON $25<br>
+[3.5MM JACK](https://www.mouser.com/ProductDetail/490-SJ1-3533) MOUSER $1.55<br>
+
 #### INSTALLED
 ![INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX1INSTALLED.jpg)
 
