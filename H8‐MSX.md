@@ -14,6 +14,8 @@ Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
 #### LAYOUT
 ![H8-MSX-V10R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2.png)
 
+[GERBERS V1.0R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2-GERBERS.zip)
+
 #### INSTALLED
 ![INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX1INSTALLED.jpg)
 
