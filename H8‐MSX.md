@@ -20,6 +20,8 @@ Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
 [TANG NANO 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T?th=1) AMAZON $25<br>
 [3.5MM JACK](https://www.mouser.com/ProductDetail/490-SJ1-3533) MOUSER $1.55<br>
 
+ESP32 Bluepad32 project is here [BLUEPAD32 GITHUB](https://github.com/lesbird/bluepad32) - follow directions for ESP-IDF to flash to the ESP32 WROOM dev board
+
 #### INSTALLED
 ![INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX1INSTALLED.jpg)
 
