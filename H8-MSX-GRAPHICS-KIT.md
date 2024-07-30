@@ -7,6 +7,8 @@ The H8 MSX GRAPHICS KIT is a pair of H8 cards which include a [RomWBW CPU card](
 - AY-3-8910 audio chip with 3.5mm audio jack
 - [Front Panel 2MHz Adapter](https://github.com/sebhc/sebhc/wiki/H8-FP-2MHz-ADAPTER)
 
+For a good audio speaker you might consider this one: [Amazon Ball Speaker](https://www.amazon.com/Portable-Mini-Capsule-Speaker-System/dp/B007OYAVLI). It has great sound and is small enough to fit inside the H8 chassis.
+
 Install the cards in your H8 and install the front panel 2MHz adapter (link above).
 
 Playing MSX games is achieved with my [MSX8](https://github.com/lesbird/MSX8#msx8) CP/M program.
