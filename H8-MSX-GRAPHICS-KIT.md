@@ -5,6 +5,9 @@ The H8 MSX GRAPHICS KIT is a pair of H8 cards which include a [RomWBW CPU card](
 - MSX Graphics Card with support for bluetooth wireless game controllers
 - TMS9918 F18A graphics on a Tang Nano 9K FPGA with HDMI output
 - AY-3-8910 audio chip with 3.5mm audio jack
+- [Front Panel 2MHz Adapter](https://github.com/sebhc/sebhc/wiki/H8-FP-2MHz-ADAPTER)
+
+Install the cards in your H8 and install the front panel 2MHz adapter (link above).
 
 Playing MSX games is achieved with my [MSX8](https://github.com/lesbird/MSX8#msx8) CP/M program.
 
