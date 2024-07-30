@@ -38,6 +38,6 @@ MSX8 will load and launch the game. It should be visible on your HDMI monitor th
 
 ![MSX8LAUNCHED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-MSX-GRAPHICS-KIT/Screenshot%202024-07-30%20065856.png)
 
-#### SYNC GAME CONTROLLERS
+### SYNC GAME CONTROLLERS
 
 To sync your game controllers just put them in discovery mode and it should sync with the ESP32 bluetooth module automatically. It could take up to a minute or so to be discovered so just wait until it connects.
