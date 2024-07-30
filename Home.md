@@ -14,6 +14,7 @@ Mission is to extend the life of the original Heathkit computers by:
 [H8D UTILITY](https://github.com/sebhc/sebhc/wiki#h8dutility) - the H8D disk image manager
 
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
+Les Bird's [H8 MSX GRAPHICS KIT](https://github.com/sebhc/sebhc/wiki/H8-MSX-GRAPHICS-KIT)<br>
 Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0)<br>
 Les Bird's [H8 Z80 PLUS PLUS](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024)<br>
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
