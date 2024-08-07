@@ -41,7 +41,6 @@ These are the same images. One requires HDDRawCopy and the other requires Win32D
 [HCF for Z80++](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80PLUSPLUS-HCFIMAGE.zip) - use [Win32DiskImager (EXE download)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) to copy to compact flash<br>
 
 [GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/H8-Z80-PLUS-PLUS-V10R1.zip) for 1.0R1<br>
-For the <b>V1.0R1</b> board you should install a <b>Pololu 5V regulator</b> [S13V10F5](https://www.pololu.com/product/4083) in place of the TO-220 at the top of the board. The draw on a standard TO-220 regulator is too much and the board will randomly reset itself. By using a Pololu regulator you'll get a solid voltage out and the board will be stable. You can use a standard TO-220 5V regulator on the bottom.
 
 ### H8 Z80++ CONFIGURED FOR H8 MODE
 ![Z80PLUSPLUS-FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-PLUS-PLUS-2024/Z80PLUSPLUS-FRONT.jpg)<br>
