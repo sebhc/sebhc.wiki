@@ -23,6 +23,22 @@ Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
 
 ESP32 Bluepad32 project is here [BLUEPAD32 GITHUB](https://github.com/lesbird/bluepad32) - follow directions for ESP-IDF to flash to the ESP32 WROOM dev board
 
+#### CHIPS
+
+```
+5x  74LVC245  DIP 20
+3x  74LS540   DIP 20
+1x  74LS640   DIP 20
+2x  74LS02    DIP 14
+1x  74LS74    DIP 14
+1x  74LS32    DIP 14
+1x  74LS139   DIP 16
+1x  74LS138   DIP 16
+1x  74LS08    DIP 14
+1x  74LS07    DIP 14
+2x  LM7805    5V REGULATOR
+```
+
 #### INSTALLED
 ![INSTALLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8MSX1INSTALLED.jpg)
 
