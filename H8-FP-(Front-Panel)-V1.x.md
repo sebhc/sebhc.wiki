@@ -2,6 +2,29 @@ V1.3R1 2023 version with flex cable to backplane and onboard 2MHz oscillator<br>
 ![H8-FP-V13R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1.png)<br>
 [H8-FP-V1.3R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1-Gerbers.zip)<br>
 
+```
+CHIPS
+
+2x  74LS540
+1x  74LS02
+1x  74LS03
+1x  74LS30
+1x  74LS00
+2x  74LS148
+1x  MC14040
+1x  MC14028
+1x  74LS123
+2x  74LS74
+4x  74LS175
+1x  2.048MHZ OSC DIP8 (HALF CAN)
+3x  7805 5V REGULATOR
+8x  2N3906 TRANSISTOR
+1x  2N3904 TRANSISTOR
+9x  MPSA13 TRANSISTOR
+9x  LTS-6980HR 7-SEGMENT LEDS
+16x MX1A-11NW CHERRY KEY SWITCHES
+```
+
 Adapter board for the V1.3R1 front panel to backplane<br>
 ![H8-FP-V13R1 TO BACKPLANE ADAPTER](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V12-Adapter.png)<br>
 The flex cables from the V1.3R1 front panel plug into this adapter and then the adapter plugs into the backplane. This means you don't have to build a complicated cable with crimp pins/housings to plug into the backplane anymore. Just buy off-the-shelf flex cables for cheap and use those instead<br>
