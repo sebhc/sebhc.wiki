@@ -127,6 +127,40 @@ Write one of the following images to a CF card then boot by typing "2" and press
 
 [GERBERS RS232 V1.0R4 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-RS232-V10R4-GERBERS.zip)<br>
 
+```
+CHIPS
+
+3x  74LS540
+1x  74LS14
+1x  74LS640
+1x  74LS148
+1x  74188
+1x  74189
+1x  16C550
+2x  74LS32
+1x  74LS00
+2x  74LS138
+1x  74HCT138
+1x  74LS139
+2x  74LS74
+2x  74LS670
+1x  74HCT04
+1x  74LS393
+1x  74HCT4052
+1x  TL7705
+1x  Z80 (20MHZ)
+1x  AS6C4008 (512K RAM)
+1x  39SF040 (512K ROM)
+1x  82C55
+1x  1.8432MHZ OSC DIP8 (HALF CAN)
+1x  16.384MHZ OSC DIP14 (FULL CAN)
+2x  7805 5V REGULATOR
+1x  78L12 12V REGULATOR
+1x  79L12 -12V REGULATOR
+```
+
+<hr>
+
 RS232 VERSION FRONT VIEW ASSEMBLED<br>
 ![ROMWBW RS232 FRONT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/ROMWBW-RS232-FRONT-ASSEMBLED.jpg)<br>
 
