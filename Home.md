@@ -19,15 +19,20 @@ Mission is to extend the life of the original Heathkit computers by:
 
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
 Les Bird's [H8 MSX GRAPHICS KIT](https://github.com/sebhc/sebhc/wiki/H8-MSX-GRAPHICS-KIT)<br>
+Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
 Les Bird's [H8-Z80 ROMWBW CPU BOARD](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0)<br>
 Les Bird's [H8 Z80 PLUS PLUS](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024)<br>
-Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
 Les Bird's [H8-8-3-F18](https://github.com/sebhc/sebhc/wiki/HA-8-3) HA8-3 COLOR GRAPHICS CLONE<br>
 Les Bird's [H8-MSX-GRAPHICS CARD](https://github.com/sebhc/sebhc/wiki/H8%E2%80%90MSX) with Bluetooth wireless controller support<br>
 Les Bird's [H8-FD-RS232](https://github.com/sebhc/sebhc/wiki/H8%E2%80%90FD%E2%80%90RS232) H8 FLOPPY DISK/RS232 MULTI PORT CARD<br>
+
+<b>NABU</b><br>
 Les Bird's [NABU RomWBW Option Card](https://github.com/sebhc/sebhc/wiki/NABU#nabu-romwbw-option-card) to turn your NABU into a standalone PC<br>
+
+<b>RCBUS (RC2014)</b><br>
 Les Bird's [RCBUS MSX GRAPHICS MODULE](https://github.com/sebhc/sebhc/wiki/RCBUSMSX)<br>
 Les Bird's [RCBUS DUAL 16550 RS232 MODULE](https://github.com/sebhc/sebhc/wiki/RCBUSRS232)<br>
+
 ##### Want to build your very own H8 computer?
 To build a fully working H8 computer for yourself you will want to get the following boards:<br>
 [Z80++](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUS-PLUS-2024) - multipurpose Z80 CPU board (H8 and RomWBW supported)<br>
