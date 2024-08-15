@@ -13,7 +13,9 @@ Mission is to extend the life of the original Heathkit computers by:
 
 [H8D UTILITY](https://github.com/sebhc/sebhc/wiki#h8dutility) - the H8D disk image manager
 
-[TINDIE STORE](https://www.tindie.com/stores/lesbird/)
+<hr>
+
+<a href="https://www.tindie.com/stores/lesbird/?ref=offsite_badges&utm_source=sellers_lesbird&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
 
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
 Les Bird's [H8 MSX GRAPHICS KIT](https://github.com/sebhc/sebhc/wiki/H8-MSX-GRAPHICS-KIT)<br>
@@ -33,6 +35,8 @@ To build a fully working H8 computer for yourself you will want to get the follo
 [H8-FD-RS232](https://github.com/sebhc/sebhc/wiki/H8%E2%80%90FD%E2%80%90RS232) - H17 hard sector, soft sector and 3 RS232 serial ports<br>
 [H8-BP](https://github.com/sebhc/sebhc/wiki/H8-BP-BACKPLANE) - H8 backplane with ATX power supply connector<br>
 [HSFE](https://github.com/sebhc/sebhc/wiki/HSFE-(Hard-Sector-Floppy-Emulator)) - hard sector floppy emulator so can use 3.5" disks<br>
+
+<hr>
 
 ### KEYCAP STICKERS
 ##### H8 FRONT PANEL
