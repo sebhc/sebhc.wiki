@@ -4,10 +4,10 @@ Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 512K ROM
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
-
-**RS232 VERSION**
 * Software selectable speed control (2MHZ, 4MHZ, 8MHZ or 16MHZ)
 * RS232 with 16C550 UART built-in
+
+[BOM](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#bom) and misc [PARTS](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#parts)
 
 **AUTOEXEC FOR CP/M**<br>
 RomWBW implements an AUTOEXEC batch file which is called PROFILE.SUB. If you want to auto execute commands when booting to a RomWBW supported CP/M OS you will need to create a file called <b>PROFILE.SUB</b> and add your commands to it.
