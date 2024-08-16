@@ -127,6 +127,7 @@ Write one of the following images to a CF card then boot by typing "2" and press
 
 [GERBERS RS232 V1.0R4 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-RS232-V10R4-GERBERS.zip)<br>
 
+#### BOM
 ```
 CHIPS
 
