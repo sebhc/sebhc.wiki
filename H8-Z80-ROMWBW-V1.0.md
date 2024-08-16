@@ -21,6 +21,7 @@ RomWBW implements an AUTOEXEC batch file which is called PROFILE.SUB. If you wan
 [RIGHT ANGLE FEMALE CONNECTORS](https://www.amazon.com/Right-Female-Header-2-54mm-Connector/dp/B00R1M3JRQ?th=1) 10 for $10 on Amazon - cut down to 25 pins for the PCB edge connectors<br>
 [2x40 HEADERS](https://www.amazon.com/Uxcell-Double-Straight-Header-Strip/dp/B00X77A472) 5 for $7 on Amazon<br>
 [1x40 HEADERS](https://www.amazon.com/2-54mm-Single-Female-Header-Connector/dp/B08Y8RTKXG) 40 for $9 on Amazon - cut to 2 and 3 pins as needed<br>
+[2x20 FEMALE HEADER](https://www.amazon.com/uxcell-2-54mm-40-Pin-Female-Connector/dp/B00R1LLM1M) 10 for $8 on Amazon - for the IDE connector soldered on back of CPU board<br>
 
 Also see the [BOM](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#bom) below
 
@@ -164,6 +165,21 @@ CHIPS
 2x  7805 5V REGULATOR
 1x  78L12 12V REGULATOR
 1x  79L12 -12V REGULATOR
+
+PASSIVES
+
+18x  1K 1/4w resistor
+ 4x  10K 1/4w resistor
+ 7x  470ohm 1/4w resistor
+ 3x  330ohm 1/4w resistor
+ 1x  1K bussed resistor array (9 pin)
+27x  0.1UF capacitor (filter caps)
+ 4x  2.2UF 50V electrolytic capacitor
+ 1x  RED LED 5mm
+ 1x  YELLOW LED 5mm
+ 2x  BLUE LED 5mm
+ 6x  GREEN LED 5mm
+ 3x  1N4149 DIODE
 ```
 
 Also see the [PARTS](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#parts) list above
