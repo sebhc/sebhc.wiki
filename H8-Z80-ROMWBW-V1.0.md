@@ -165,6 +165,8 @@ CHIPS
 1x  79L12 -12V REGULATOR
 ```
 
+Also see the [PARTS](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#parts) list above
+
 <hr>
 
 RS232 VERSION FRONT VIEW ASSEMBLED<br>
