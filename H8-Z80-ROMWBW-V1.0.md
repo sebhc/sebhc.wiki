@@ -18,6 +18,8 @@ RomWBW implements an AUTOEXEC batch file which is called PROFILE.SUB. If you wan
 [DB9 Gender Changer](https://www.amazon.com/abcGoodefg-DB9-Changer-Coupler-Adapter/dp/B087BFYZ8L?th=1) 10 for $11.50 from Amazon<br>
 [CF TO IDE Adapter](https://www.aliexpress.us/item/2251832737632935.html) $1.99/ea from AliExpress. Solder single header into pin 20 for power<br>
 [RIGHT ANGLE FEMALE CONNECTORS](https://www.amazon.com/Right-Female-Header-2-54mm-Connector/dp/B00R1M3JRQ?th=1) 10 for $10 on Amazon - cut down to 25 pins for the PCB edge connectors
+[2x40 HEADERS](https://www.amazon.com/Uxcell-Double-Straight-Header-Strip/dp/B00X77A472) 5 for $7 on Amazon
+[1x40 HEADERS](https://www.amazon.com/2-54mm-Single-Female-Header-Connector/dp/B08Y8RTKXG) 40 for $9 on Amazon - cut to 2 and 3 pins as needed
 
 Also see the [BOM](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#bom) below
 
