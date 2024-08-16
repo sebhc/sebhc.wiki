@@ -11,6 +11,13 @@ Play MSX games using my [MSX8](https://github.com/lesbird/MSX8) ROM launcher
 
 Playing [MSX Time Pilot](https://youtu.be/TU-SuUWWecc) (YouTube)
 
+#### SYNC GAME CONTROLLERS
+To sync your game controllers with the ESP32 just set your controller to discovery mode and the ESP32 should find it. It may take up to a minute so just be patient until it connects.
+
+On the XBOX controller there's a button on the rear of the controller. Hold it down until the Xbox logo starts rapidly flashing.
+
+![XBOX CONTROLLER SYNC](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/XBOX-SYNC.jpg)
+
 #### LAYOUT
 ![H8-MSX-V10R2](https://github.com/sebhc/sebhc/blob/master/wiki/H8MSX/H8-MSX-V10R2.png)
 
