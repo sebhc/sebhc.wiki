@@ -169,6 +169,7 @@ CHIPS
 PASSIVES
 
 18x  1K 1/4w resistor
+ 4x  4.7K 1/4w resistor (1K also works in place of 4.7K)
  4x  10K 1/4w resistor
  7x  470ohm 1/4w resistor
  3x  330ohm 1/4w resistor
