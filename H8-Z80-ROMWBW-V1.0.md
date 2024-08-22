@@ -68,7 +68,7 @@ Front panel keys:
 5 - view the HL register pair
 6 - view the PC (program counter) register
 7 - view the CPU speed register (use +/- to increase/decrease the CPU speed)
-8 - v3.2.1 - no action / v3.5 - show clock up time
+8 - v3.2.1 - no action / v3.5 - show clock timer since power up
 9 - v3.2.1 - enter debug mode (keep pressing to cycle through modes) / v3.5 - no action
 + - next register pair or increase CPU speed
 - - prev regsiter pair or decrease CPU speed
