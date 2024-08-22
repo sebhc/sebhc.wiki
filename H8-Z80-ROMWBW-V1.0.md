@@ -1,6 +1,6 @@
 Turn your H8 into a [RomWBW](https://github.com/wwarthen/RomWBW) CP/M computer
 * 16MHz
-* Up to 115,200 baud on a H8-4
+* Up to 115,200 baud
 * 512K ROM
 * 512K BANKED RAM (Z2 MMU)
 * IDE INTERFACE (PPIDE 82C55)
@@ -28,9 +28,6 @@ Also see the [BOM](https://github.com/sebhc/sebhc/wiki/H8-Z80-ROMWBW-V1.0#bom) b
 **H8 2MHZ FRONT PANEL ADAPTER**<br>
 Along with your RomWBW CPU board you should have also received a 2MHZ front panel adapter. This adapter will allow your H8 front panel to work at speeds higher then 2MHZ. See this page for more: https://github.com/sebhc/sebhc/wiki/H8-FP-2MHz-ADAPTER
 
-**LM555 TO TL7705 ADAPTER**<br>
-Your CPU board may include an adapter to convert the LM555 socket to a TL7705 reset controller. The reason for this is that the LM555 was unreliable when powering up the system. Most of the time you would need to do a front panel reset to get the CPU board to initialize properly. This adapter eliminates that issue by rerouting the traces to use a TL7705 as a reset controller. The TL7705 will always power up the CPU board properly. See this page for details: [TL7705 ADAPTER](https://github.com/sebhc/sebhc/wiki/CPU-TL7705-ADAPTER)<br>
-
 **SOFTWARE**<br>
 [Win32DiskImager](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/win32diskimager-1.0.0-install.exe) for writing disk images to a CF card (local copy)
 
@@ -45,6 +42,13 @@ H8 Z80 ROMWBW CPU card runs pretty much all of the standard CP/M software:<br>
 
 [C80 V3.1](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/C80V31.zip) for CP/M with long/float libraries<br>
 
+#### V3.5 ROM AND CF IMAGES
+NOTE: The V3.5 ROM requires a matching version of the compact flash disk image. If you were using V3.2.1 previously and want to boot your H8 with V3.5 then you will need to use a new RomWBW V3.5 compact flash disk image.
+
+[RomWBW V3.5 ROM image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_std-3.5.zip) at 9600 baud<br>
+[RomWBW V3.5 CF disk image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hd1k_msxcombo.zip) V3.5 with CP/M 2.2, ZSDOS 1.1 and CP/M 3 and all MSX ROMs. Write this image to a compact flash card using Win32DiskImager (linked above) and boot to any of the OSes on it<br>
+
+#### V3.2.1 ROM AND CF IMAGES (deprecated in favor of V3.5)
 [RomWBW ROM images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/HEATH_ROMWBW_IMAGES.zip) includes all V3.2.1 ROM images for the Heathkit H8 (FP, FP9600). See included TXT file for details<br>
 [RomWBW CF disk image](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/hd1k_combo.zip) V3.2.1 write this image to a compact flash card and boot to any of the OSes on it<br>
 
