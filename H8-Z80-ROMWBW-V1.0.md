@@ -68,13 +68,13 @@ Front panel keys:
 5 - view the HL register pair
 6 - view the PC (program counter) register
 7 - view the CPU speed register (use +/- to increase/decrease the CPU speed)
-8 - no action
-9 - enter debug mode (keep pressing to cycle through modes)
+8 - v3.2.1 - no action / v3.5 - show clock up time
+9 - v3.2.1 - enter debug mode (keep pressing to cycle through modes) / v3.5 - no action
 + - next register pair or increase CPU speed
 - - prev regsiter pair or decrease CPU speed
 * - toggle front panel display
 / - no action
-. - view a memory location (use keypad to enter a memory location in octal)
+. - view a memory location (use keypad to enter a memory location in split-octal)
 ```
 
 <b>SOFTWARE SPEED CONTROL</b>
