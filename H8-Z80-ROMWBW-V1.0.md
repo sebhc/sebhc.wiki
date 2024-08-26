@@ -131,9 +131,6 @@ Write one of the following images to a CF card then boot by typing "2" and press
 [IDE INTERFACE](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/RC2014-IDE-8255.pdf) from the RC2014 IDE schematic<br>
 
 ### PCB
-![H8-Z80-ROMWBW-V10R3](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-V10R1.png)
-
-<b>RS232 VERSION</b><br>
 ![ROMWBW RS232](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-IDE-RS232-V10R3-JUMPERS.png)
 
 [GERBERS RS232 V1.0R4 (ZIP)](https://github.com/sebhc/sebhc/blob/master/wiki/H8-Z80-ROMWBW/H8-Z80-ROMWBW-RS232-V10R4-GERBERS.zip)<br>
