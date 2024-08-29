@@ -26,6 +26,7 @@ On the XBOX controller there's a button on the rear of the controller. Hold it d
 [ESP32 WROOM DEV BOARD (30 PIN)](https://www.amazon.com/ESP-WROOM-32-Development-Microcontroller-Integrated-Compatible/dp/B08D5ZD528?th=1) AMAZON 3 for $15<br>
 [TANG NANO 9K](https://www.amazon.com/Sipeed-Development-Board-GW1NR-9-RISC-V/dp/B0BCXYWV3T?th=1) AMAZON $25<br>
 [AY-3-8910](https://www.ebay.com/itm/126295490916) sound chip on eBay $10<br>
+[YM-2149F QTY 5](https://www.aliexpress.us/item/3256804597914470.html) - AY-3-8910 compatible - lot 5 pcs for $4 from AliExpress<br>
 [3.5MM JACK](https://www.mouser.com/ProductDetail/490-SJ1-3533) MOUSER $1.55<br>
 
 ESP32 Bluepad32 project is here [BLUEPAD32 GITHUB](https://github.com/lesbird/bluepad32) - follow directions for ESP-IDF to flash to the ESP32 WROOM dev board
