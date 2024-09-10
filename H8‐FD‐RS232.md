@@ -7,8 +7,8 @@ Hard sector controller can be set to either 174Q for H8 mode or 274Q for RomWBW 
 
 Soft sector controller can be set to either 120Q or 270Q. Both ports will work in H8 or RomWBW. I recommend leaving the 4 jumpers in WBW mode at 120Q (0x50). Either port will work just fine in H8 or RomWBW modes.
 
-##### HUG 37 DRIVERS
-HUG Device Drivers for H37 to be converted to work with the WD37C65 disk controller (in progress): [H8D disk images](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/885-1127a_Soft_Sectored_Disk_Support.zip) / [Extracted Files for viewing on PC](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/HUG37ASM.zip)<br>
+##### FULLY ASSEMBLED BOARD
+![FD-RS232 FULLY ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/FDRS232ASSEMBLED.jpg)<br>
 <br>
 LAYOUT<br>
 V1.0R3 WITH DIP-40 WD37C65 CHIP<br>
