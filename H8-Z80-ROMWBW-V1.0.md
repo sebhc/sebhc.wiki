@@ -74,7 +74,8 @@ Front panel keys:
 - - prev regsiter pair or decrease CPU speed
 * - toggle front panel display
 / - no action
-. - view a memory location (use keypad to enter a memory location in split-octal)
+# - (MEM mode) view a memory location (use keypad to enter a memory location in split-octal)
+. - enter REG mode for viewing register values
 ```
 
 <b>SOFTWARE SPEED CONTROL</b>
