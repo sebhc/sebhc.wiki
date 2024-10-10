@@ -234,7 +234,7 @@ HDOS DATA DISK WITH SOURCE FILES 2S80T [1HDOS](https://github.com/sebhc/sebhc/bl
 Disk image utility by Dwight Elvey. Use this for systems with an H8-5. Works best with DOS based PCs.<br>
 [H89LDR.ZIP](https://sebhc.github.io/sebhc/software/Utilities/H89LDR9.zip) / [DOCUMENTATION](https://sebhc.github.io/sebhc/software/Utilities/H89LDR9_README.TXT)<br>
 ## H19/H89 EMULATOR
-H19 Emulator [Win x64](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-x64.zip) - [macOS](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-OSX.zip)<br>
+H19 Emulator [Win x64 3.0R11](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-x64.zip) - [macOS](https://github.com/sebhc/sebhc/blob/master/wiki/H19/H19EMU3-OSX.zip)<br>
 H89 Emulator [Win x64](https://drive.google.com/file/d/1YX8RkTjk5FoRBjb042UCOVTpVowaDEUS/view?usp=sharing) - [Linux x64](https://drive.google.com/file/d/1h3z85AhV4UQaVv7SxAS1h_maQks-7-NL/view?usp=sharing) - [macOS](https://drive.google.com/file/d/1oOrebWZIn25zHgRi1Q3yQLkxgjKuaLif/view?usp=drive_link)<br>
 ## SOFTWARE
 Complete archive (1 thru 9) all zipped up - [ZIP 35MB](https://drive.google.com/file/d/11MDbNs0bzWVMv7F4-unI8A9K6lTj8n7G/view?usp=sharing)
