@@ -26,8 +26,10 @@ V1.0R4 XRAY<br>
 ![V1.0R4 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-XRAY-1024.png)<br>
 <br>
 
+### BOM
+
 ```
-CHIPS
+SEMICONDUCTORS
 1x  74LS540
 2x  74LS14
 2x  74LS32
@@ -53,6 +55,9 @@ CHIPS
 3x  16C550
 1x  S2350P
 1x  WD37C65C PLL44 PACKAGE
+
+PASSIVES
+
 ```
 
 <hr>
