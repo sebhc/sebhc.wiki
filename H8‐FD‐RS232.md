@@ -11,18 +11,18 @@ Soft sector controller can be set to either 120Q or 270Q. Both ports will work i
 ![FD-RS232 FULLY ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/FDRS232ASSEMBLED.jpg)<br>
 <br>
 LAYOUT<br>
-V1.0R3 WITH DIP-40 WD37C65 CHIP<br>
+##### V1.0R3 WITH DIP-40 WD37C65 CHIP<br>
 [GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-V10R3-GERBERS.zip)<br>
 ![H8-FD-RS232 V1.0R3 LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R3-1024.png)<br>
 <br>
-V1.0R3 XRAY<br>
+##### V1.0R3 XRAY<br>
 ![H8-FD-RS232 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-XRAY.png)<br>
 <br>
-V1.0R4 WITH PLC44 WD37C65 CHIP<br>
+##### V1.0R4 WITH PLC44 WD37C65 CHIP<br>
 [GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-FD-RS232-V10R4-GERBERS.zip)<br>
 ![H8-FD-RS232 V1.0R4 LAYOUT](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-1024.png)<br>
 <br>
-V1.0R4 XRAY<br>
+##### V1.0R4 XRAY<br>
 ![V1.0R4 XRAY](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/H8-Z80-ROMWBW-FD-V10R4-XRAY-1024.png)<br>
 <br>
 
@@ -57,6 +57,21 @@ SEMICONDUCTORS
 1x  WD37C65C PLL44 PACKAGE
 
 PASSIVES
+13x 470ohm 1/4 watt resistor
+1x  150ohm bussed resistor pack (5 or 9 pin)
+1x  1K bussed resistor pack (9 pin)
+1x  220ohm 1/4 watt resistor
+1x  0.001uf capacitor
+1x  22pf capacitor
+3x  2.2uf 50v electrolytic or 35v tant capacitor
+25x 0.1uf filter caps
+13x 5mm LEDs
+
+MISC
+2x  34 pin male box headers
+10x 3 pin headers
+3x  2x7 pin headers
+6x  2x5 pin headers
 
 ```
 
