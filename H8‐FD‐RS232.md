@@ -28,6 +28,8 @@ LAYOUT<br>
 
 ### BOM
 
+[Right angle edge connectors](https://www.amazon.com/Right-Female-Header-2-54mm-Connector/dp/B00R1M3JRQ?th=1) for plugging into H8 buss. Cut down to 25 pins. (QTY 10 from Amazon)
+
 ```
 SEMICONDUCTORS
 1x  74LS540
