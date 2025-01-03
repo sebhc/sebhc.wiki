@@ -2,6 +2,8 @@ V1.3R1 2023 version with flex cable to backplane and onboard 2MHz oscillator<br>
 ![H8-FP-V13R1](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1.png)<br>
 [H8-FP-V1.3R1 GERBERS](https://github.com/sebhc/sebhc/blob/master/wiki/H8FP/H8-FP-V13R1-Gerbers.zip)<br>
 
+### BOM
+
 ```
 CHIPS
 
