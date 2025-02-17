@@ -17,8 +17,6 @@ Mission is to extend the life of the original Heathkit computers by:
 
 Darrell P created an [H8 3D PRINTABLE CASE](https://github.com/sebhc/sebhc/blob/master/wiki/H8CASE/README.MD)
 
-<a href="https://www.tindie.com/stores/lesbird/?ref=offsite_badges&utm_source=sellers_lesbird&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
-
 Les Bird's [H8-Z80 PLUG-N-PLAY KIT](https://github.com/sebhc/sebhc/wiki/H8-Z80-PLUG-N-PLAY-KIT)<br>
 Les Bird's [H8 MSX GRAPHICS KIT](https://github.com/sebhc/sebhc/wiki/H8-MSX-GRAPHICS-KIT)<br>
 Les Bird's [H8-COMPLETE-OPEN-AIR-KIT](https://github.com/sebhc/sebhc/tree/master/wiki/H8-OPEN-AIR-PnP)<br>
