@@ -68,6 +68,8 @@ To build a fully working H8 computer for yourself you will want to get the follo
 [REMark Magazines Archive](http://www.vtda.org/pubs/REMark/)
 ##### REMarks Newsletters
 [REMarks Newsletters by Glenn Roberts](https://sebhc.github.io/sebhc/REMarks/index.html)
+##### H8SCOOP Newsletters
+[H8SCOOP Newsletters by Henry Fale](https://github.com/sebhc/sebhc/tree/master/documentation/periodicals/H8SCOOP)
 ##### Programming
 [Stan's Programmer Aids](https://sebhc.github.io/sebhc/documentation/supplemental/Stans_Programming_Aids.pdf)<br>
 [Dazzle Star Disassembler](https://sebhc.github.io/sebhc/software/DZ/DazzleStar.zip) - [README](https://sebhc.github.io/sebhc/software/DZ/DZREADME.TXT)<br>
