@@ -7,6 +7,9 @@ Hard sector controller can be set to either 174Q for H8 mode or 274Q for RomWBW 
 
 Soft sector controller can be set to either 120Q or 270Q. Both ports will work in H8 or RomWBW. I recommend leaving the 4 jumpers in WBW mode at 120Q (0x50). Either port will work just fine in H8 or RomWBW modes.
 
+##### SOFTWARE SUPPORT
+See the H8FDT Github project [here](https://github.com/lesbird/h8fdt) for CP/M software support including a new CP/M BIOS that will boot directly from the soft sector controller.
+
 ##### FULLY ASSEMBLED BOARD
 ![FD-RS232 FULLY ASSEMBLED](https://github.com/sebhc/sebhc/blob/master/wiki/H8-FD-RS232/FDRS232ASSEMBLED.jpg)<br>
 <br>
