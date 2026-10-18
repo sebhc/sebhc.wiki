@@ -13,6 +13,10 @@ Mission is to extend the life of the original Heathkit computers by:
 
 [H8D UTILITY](https://github.com/sebhc/sebhc/wiki#h8dutility) - the H8D disk image manager
 
+[EMULATORS](https://github.com/sebhc/sebhc/wiki#h19h89-emulator) - H19 and H89
+
+[HCOS](https://github.com/lesbird/HCOS/blob/main/v2/README.md) - HDOS CP/M OPERATING SYSTEM
+
 <hr>
 
 Darrell P created an [H8 3D PRINTABLE CASE](https://github.com/sebhc/sebhc/blob/master/wiki/H8CASE/README.MD)
