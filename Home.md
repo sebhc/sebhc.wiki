@@ -17,7 +17,7 @@ Mission is to extend the life of the original Heathkit computers by:
 
 [HCOS](https://github.com/lesbird/HCOS/blob/main/v2/README.md) - HDOS CP/M OPERATING SYSTEM (Claude 2026)
 
-[AI PROJECTS]
+[AI PROJECTS](https://github.com/sebhc/sebhc/wiki#ai-projects) - AI built projects for Heathkit computers
 
 <hr>
 
