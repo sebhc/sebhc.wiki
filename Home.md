@@ -15,7 +15,9 @@ Mission is to extend the life of the original Heathkit computers by:
 
 [EMULATORS](https://github.com/sebhc/sebhc/wiki#h19h89-emulator) - H19 and H89
 
-[HCOS](https://github.com/lesbird/HCOS/blob/main/v2/README.md) - HDOS CP/M OPERATING SYSTEM
+[HCOS](https://github.com/lesbird/HCOS/blob/main/v2/README.md) - HDOS CP/M OPERATING SYSTEM (Claude 2026)
+
+[AI PROJECTS]
 
 <hr>
 
@@ -240,6 +242,18 @@ Disk image utility by Dwight Elvey. Use this for systems with an H8-5. Works bes
 ## H19/H89 EMULATOR
 H19/H89 Emulator [Win x64/macOS/Linux](https://github.com/lesbird/H89) - see Releases for downloadable versions<br>
 Virtual H89 by Mark Garlanger [macOS/Linux](https://github.com/mgarlanger/VirtualH89)<br>
+## AI PROJECTS
+[HCOS](https://github.com/lesbird/HCOS/blob/main/v2/README.md) - Claude built custom OS for H8/H89 which combines HDOS and CP/M into one lightweight OS<br>
+[H19/H89 EMULATOR](https://github.com/lesbird/H89) - Claude built accurate H19/H89 emulator. Boots all OSes and also can be used as an H19 emulator connected to a real Heathkit computer via USB-to-SERIAL adapter. In H19 mode supports uploading/downloading files via Xmodem and Zmodem.<br>
+[H8FDT](https://github.com/lesbird/h8fdt) - Claude built utility for formatting and copying files using the new [H8-FD-RS232](https://github.com/sebhc/sebhc/wiki/H8%E2%80%90FD%E2%80%90RS232) soft sector controller based on the WD37C65 controller chip.<br>
+
+<b>ROMAX GAMES (C)</b><br>
+DISK IMAGES (H17) H8D1 H8D2<br>
+CONNECT-4 CONNECT4.C<br>
+BATTLESHIP BSHIP.C<br>
+SUPER SNAKE SSNAKE.C<br>
+SUPER PENDU SPENDU.C<br>
+
 ## SOFTWARE
 Complete archive (1 thru 9) all zipped up - [ZIP 35MB](https://drive.google.com/file/d/11MDbNs0bzWVMv7F4-unI8A9K6lTj8n7G/view?usp=sharing)
 ### BOOTABLES
