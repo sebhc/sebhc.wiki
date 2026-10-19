@@ -247,7 +247,7 @@ Virtual H89 by Mark Garlanger [macOS/Linux](https://github.com/mgarlanger/Virtua
 [H19/H89 EMULATOR](https://github.com/lesbird/H89) - Claude built accurate H19/H89 emulator. Boots all OSes and also can be used as an H19 emulator connected to a real Heathkit computer via USB-to-SERIAL adapter. In H19 mode supports uploading/downloading files via Xmodem and Zmodem.<br>
 [H8FDT](https://github.com/lesbird/h8fdt) - Claude built utility for formatting and copying files using the new [H8-FD-RS232](https://github.com/sebhc/sebhc/wiki/H8%E2%80%90FD%E2%80%90RS232) soft sector controller based on the WD37C65 controller chip.<br>
 
-<b>ROMAX GAMES (C)</b><br>
+<b>ROMAX GAMES</b><br>
 DISK IMAGES (H17) [H8D1](https://github.com/sebhc/sebhc/blob/master/wiki/AI/ROMAX_GAMES_1.H8D) [H8D2](https://github.com/sebhc/sebhc/blob/master/wiki/AI/ROMAX_GAMES_2.H8D)<br>
 CONNECT-4 [CONNECT4.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/connect4.c)<br>
 BATTLESHIP [BSHIP.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/bship.c)<br>
