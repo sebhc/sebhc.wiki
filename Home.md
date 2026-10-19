@@ -253,6 +253,10 @@ CONNECT-4 [CONNECT4.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/connec
 BATTLESHIP [BSHIP.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/bship.c)<br>
 SUPER SNAKE [SSNAKE.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/ssnake.c)<br>
 SUPER PENDU [SPENDU.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/spendu.c)<br>
+
+<b>GLENN ROBERTS</b>
+[H19 TEST PATTERN](https://github.com/sebhc/sebhc/blob/master/wiki/AI/TESTPAT.H19)<br>
+
 <br>
 ## SOFTWARE
 Complete archive (1 thru 9) all zipped up - [ZIP 35MB](https://drive.google.com/file/d/11MDbNs0bzWVMv7F4-unI8A9K6lTj8n7G/view?usp=sharing)
