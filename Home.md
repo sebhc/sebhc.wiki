@@ -231,6 +231,8 @@ H8DUtility 4 - New as of 11/22/2023 [WinX64](https://github.com/sebhc/sebhc/blob
 * send/recv disk images to port 340Q
 * CP/M files managed by included CP/M tools utilities
 
+Lightweight frontend for H8DIMGR4 available for Mac, Linux and Windows [here](https://github.com/lesbird/H8DIMGR#h8dimgr-host-c-gui-and-command-line)<br>
+
 HDOS 2 H37IMGR and H8DIMGR4 [H17](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009DA131.H8D) - [H37](https://github.com/sebhc/sebhc/blob/master/wiki/H8DUtility/HDOS-2-H37IMGR-AND-H8DIMGR4_009940F8.H37) write this to an H17/H37 disk and boot it then run H37IMGR or H8DIMGR4<br>
 ## H8DIMGR
 H8DIMGR source code GitHub [8080 ASM](https://github.com/lesbird/H8DIMGR)<br>
