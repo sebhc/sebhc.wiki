@@ -258,6 +258,9 @@ SUPER PENDU [SPENDU.C](https://github.com/sebhc/sebhc/blob/master/wiki/AI/spendu
 [H19 TEST PATTERN](https://github.com/sebhc/sebhc/blob/master/wiki/AI/TESTPAT.H19)<br>
 <br>
 
+<b>H8DIMGR HOST FRONTEND</b><br>
+Claude built [H8DIMGR HOST](https://github.com/lesbird/H8DIMGR#h8dimgr-host-c-gui-and-command-line)<br>
+
 ## SOFTWARE
 Complete archive (1 thru 9) all zipped up - [ZIP 35MB](https://drive.google.com/file/d/11MDbNs0bzWVMv7F4-unI8A9K6lTj8n7G/view?usp=sharing)
 ### BOOTABLES
